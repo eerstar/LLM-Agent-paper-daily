@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 804,
-    "elapsed_seconds": 97.87,
-    "finished_at": 1795793831.6613216,
-    "found": 1,
+    "deferred": 830,
+    "elapsed_seconds": 93.063,
+    "finished_at": 1795876379.9245293,
+    "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 1
+    "updated_rows": 3
   },
-  "next_request_at": 1795793833.7518744,
+  "next_request_at": 1795876382.0176778,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -9064,6 +9064,246 @@
       "last_attempt": 1795793831.2781153,
       "result": null,
       "retry_after": 1798385831.6518717,
+      "status": "not_found"
+    },
+    "2602.22775": {
+      "last_attempt": 1795876287.8436706,
+      "result": null,
+      "retry_after": 1798468288.1372466,
+      "status": "not_found"
+    },
+    "2602.22786": {
+      "last_attempt": 1795876290.2373872,
+      "result": "https://github.com/MaoMaoLYJ/pymarl-qsim",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.22804": {
+      "last_attempt": 1795876292.6336248,
+      "result": null,
+      "retry_after": 1798468292.8404257,
+      "status": "not_found"
+    },
+    "2602.22805": {
+      "last_attempt": 1795876294.9405315,
+      "result": null,
+      "retry_after": 1798468295.171549,
+      "status": "not_found"
+    },
+    "2602.22809": {
+      "last_attempt": 1795876297.271659,
+      "result": null,
+      "retry_after": 1798468297.499375,
+      "status": "not_found"
+    },
+    "2602.22829": {
+      "last_attempt": 1795876299.5995173,
+      "result": null,
+      "retry_after": 1798468299.9411032,
+      "status": "not_found"
+    },
+    "2602.22832": {
+      "last_attempt": 1795876302.0412288,
+      "result": null,
+      "retry_after": 1798468302.253481,
+      "status": "not_found"
+    },
+    "2602.22838": {
+      "last_attempt": 1795876304.353599,
+      "result": null,
+      "retry_after": 1798468304.5211833,
+      "status": "not_found"
+    },
+    "2602.22847": {
+      "last_attempt": 1795876306.6212912,
+      "result": null,
+      "retry_after": 1798468306.8641324,
+      "status": "not_found"
+    },
+    "2602.22870": {
+      "last_attempt": 1795876308.9642522,
+      "result": null,
+      "retry_after": 1798468309.2121127,
+      "status": "not_found"
+    },
+    "2602.22871": {
+      "last_attempt": 1795876311.3122404,
+      "result": null,
+      "retry_after": 1798468311.6860938,
+      "status": "not_found"
+    },
+    "2602.22900": {
+      "last_attempt": 1795876313.7862232,
+      "result": null,
+      "retry_after": 1798468313.947082,
+      "status": "not_found"
+    },
+    "2602.22901": {
+      "last_attempt": 1795876316.0471923,
+      "result": null,
+      "retry_after": 1798468316.261886,
+      "status": "not_found"
+    },
+    "2602.22914": {
+      "last_attempt": 1795876318.362054,
+      "result": null,
+      "retry_after": 1798468318.5638554,
+      "status": "not_found"
+    },
+    "2602.22915": {
+      "last_attempt": 1795876320.6639698,
+      "result": null,
+      "retry_after": 1798468320.9314065,
+      "status": "not_found"
+    },
+    "2602.22923": {
+      "last_attempt": 1795876323.0315487,
+      "result": null,
+      "retry_after": 1798468323.3215342,
+      "status": "not_found"
+    },
+    "2602.22942": {
+      "last_attempt": 1795876325.421644,
+      "result": null,
+      "retry_after": 1798468325.6210666,
+      "status": "not_found"
+    },
+    "2602.22963": {
+      "last_attempt": 1795876327.721202,
+      "result": null,
+      "retry_after": 1798468327.941722,
+      "status": "not_found"
+    },
+    "2602.22964": {
+      "last_attempt": 1795876330.0418322,
+      "result": null,
+      "retry_after": 1798468330.272676,
+      "status": "not_found"
+    },
+    "2602.22967": {
+      "last_attempt": 1795876332.3727863,
+      "result": null,
+      "retry_after": 1798468332.7167451,
+      "status": "not_found"
+    },
+    "2602.22978": {
+      "last_attempt": 1795876334.8168535,
+      "result": null,
+      "retry_after": 1798468335.1246185,
+      "status": "not_found"
+    },
+    "2602.22983": {
+      "last_attempt": 1795876337.2247126,
+      "result": null,
+      "retry_after": 1798468337.6472354,
+      "status": "not_found"
+    },
+    "2602.23004": {
+      "last_attempt": 1795876339.7473416,
+      "result": null,
+      "retry_after": 1798468340.004401,
+      "status": "not_found"
+    },
+    "2602.23005": {
+      "last_attempt": 1795876342.104518,
+      "result": null,
+      "retry_after": 1798468342.426493,
+      "status": "not_found"
+    },
+    "2602.23008": {
+      "last_attempt": 1795876344.5266316,
+      "result": null,
+      "retry_after": 1798468344.780434,
+      "status": "not_found"
+    },
+    "2602.23024": {
+      "last_attempt": 1795876346.880542,
+      "result": "https://github.com/liujiahao2077/InCoM",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23025": {
+      "last_attempt": 1795876349.2899616,
+      "result": null,
+      "retry_after": 1798468349.6182587,
+      "status": "not_found"
+    },
+    "2602.23027": {
+      "last_attempt": 1795876351.718371,
+      "result": null,
+      "retry_after": 1798468351.9300914,
+      "status": "not_found"
+    },
+    "2602.23037": {
+      "last_attempt": 1795876354.0302007,
+      "result": null,
+      "retry_after": 1798468354.2297382,
+      "status": "not_found"
+    },
+    "2602.23038": {
+      "last_attempt": 1795876356.3298507,
+      "result": null,
+      "retry_after": 1798468356.6303184,
+      "status": "not_found"
+    },
+    "2602.23039": {
+      "last_attempt": 1795876358.730434,
+      "result": null,
+      "retry_after": 1798468358.9496367,
+      "status": "not_found"
+    },
+    "2602.23049": {
+      "last_attempt": 1795876361.0497725,
+      "result": null,
+      "retry_after": 1798468361.2493546,
+      "status": "not_found"
+    },
+    "2602.23054": {
+      "last_attempt": 1795876363.34954,
+      "result": null,
+      "retry_after": 1798468363.5479984,
+      "status": "not_found"
+    },
+    "2602.23056": {
+      "last_attempt": 1795876365.6481078,
+      "result": null,
+      "retry_after": 1798468365.958304,
+      "status": "not_found"
+    },
+    "2602.23061": {
+      "last_attempt": 1795876368.0584135,
+      "result": null,
+      "retry_after": 1798468368.2771788,
+      "status": "not_found"
+    },
+    "2602.23063": {
+      "last_attempt": 1795876370.3773115,
+      "result": null,
+      "retry_after": 1798468370.6046312,
+      "status": "not_found"
+    },
+    "2602.23065": {
+      "last_attempt": 1795876372.7047348,
+      "result": null,
+      "retry_after": 1798468372.9369638,
+      "status": "not_found"
+    },
+    "2602.23073": {
+      "last_attempt": 1795876375.0371447,
+      "result": null,
+      "retry_after": 1798468375.2384892,
+      "status": "not_found"
+    },
+    "2602.23075": {
+      "last_attempt": 1795876377.3385956,
+      "result": null,
+      "retry_after": 1798468377.5672748,
+      "status": "not_found"
+    },
+    "2602.23079": {
+      "last_attempt": 1795876379.667373,
+      "result": null,
+      "retry_after": 1798468379.9176753,
       "status": "not_found"
     }
   },
