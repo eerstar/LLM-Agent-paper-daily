@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 830,
-    "elapsed_seconds": 93.063,
-    "finished_at": 1795876379.9245293,
+    "deferred": 840,
+    "elapsed_seconds": 95.808,
+    "finished_at": 1795962896.3264604,
     "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 3
+    "updated_rows": 4
   },
-  "next_request_at": 1795876382.0176778,
+  "next_request_at": 1795962898.4158597,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -9304,6 +9304,246 @@
       "last_attempt": 1795876379.667373,
       "result": null,
       "retry_after": 1798468379.9176753,
+      "status": "not_found"
+    },
+    "2602.23084": {
+      "last_attempt": 1795962802.1190293,
+      "result": null,
+      "retry_after": 1798554802.5218885,
+      "status": "not_found"
+    },
+    "2602.23088": {
+      "last_attempt": 1795962804.6220093,
+      "result": null,
+      "retry_after": 1798554804.9844587,
+      "status": "not_found"
+    },
+    "2602.23090": {
+      "last_attempt": 1795962807.0845659,
+      "result": null,
+      "retry_after": 1798554807.3199885,
+      "status": "not_found"
+    },
+    "2602.23092": {
+      "last_attempt": 1795962809.4200969,
+      "result": null,
+      "retry_after": 1798554809.7431335,
+      "status": "not_found"
+    },
+    "2602.23093": {
+      "last_attempt": 1795962811.843222,
+      "result": null,
+      "retry_after": 1798554812.0501323,
+      "status": "not_found"
+    },
+    "2602.23098": {
+      "last_attempt": 1795962814.1502535,
+      "result": null,
+      "retry_after": 1798554814.4335952,
+      "status": "not_found"
+    },
+    "2602.23105": {
+      "last_attempt": 1795962816.533713,
+      "result": null,
+      "retry_after": 1798554816.8498697,
+      "status": "not_found"
+    },
+    "2602.23111": {
+      "last_attempt": 1795962818.9499896,
+      "result": "https://github.com/fabfish/prac",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23121": {
+      "last_attempt": 1795962821.3744798,
+      "result": null,
+      "retry_after": 1798554821.6279316,
+      "status": "not_found"
+    },
+    "2602.23123": {
+      "last_attempt": 1795962823.72803,
+      "result": null,
+      "retry_after": 1798554823.9624727,
+      "status": "not_found"
+    },
+    "2602.23129": {
+      "last_attempt": 1795962826.0625982,
+      "result": null,
+      "retry_after": 1798554826.278428,
+      "status": "not_found"
+    },
+    "2602.23132": {
+      "last_attempt": 1795962828.3785448,
+      "result": null,
+      "retry_after": 1798554828.64521,
+      "status": "not_found"
+    },
+    "2602.23147": {
+      "last_attempt": 1795962830.7453296,
+      "result": null,
+      "retry_after": 1798554830.9926288,
+      "status": "not_found"
+    },
+    "2602.23152": {
+      "last_attempt": 1795962833.0927486,
+      "result": null,
+      "retry_after": 1798554833.454912,
+      "status": "not_found"
+    },
+    "2602.23153": {
+      "last_attempt": 1795962835.5550387,
+      "result": null,
+      "retry_after": 1798554835.9296956,
+      "status": "not_found"
+    },
+    "2602.23160": {
+      "last_attempt": 1795962838.0298193,
+      "result": null,
+      "retry_after": 1798554838.2607436,
+      "status": "not_found"
+    },
+    "2602.23163": {
+      "last_attempt": 1795962840.360859,
+      "result": null,
+      "retry_after": 1798554840.6610005,
+      "status": "not_found"
+    },
+    "2602.23170": {
+      "last_attempt": 1795962842.7611284,
+      "result": null,
+      "retry_after": 1798554843.122518,
+      "status": "not_found"
+    },
+    "2602.23172": {
+      "last_attempt": 1795962845.2226639,
+      "result": null,
+      "retry_after": 1798554845.5008228,
+      "status": "not_found"
+    },
+    "2602.23174": {
+      "last_attempt": 1795962847.6009147,
+      "result": null,
+      "retry_after": 1798554847.8546934,
+      "status": "not_found"
+    },
+    "2602.23175": {
+      "last_attempt": 1795962849.9548287,
+      "result": null,
+      "retry_after": 1798554850.2713532,
+      "status": "not_found"
+    },
+    "2602.23181": {
+      "last_attempt": 1795962852.3714623,
+      "result": null,
+      "retry_after": 1798554852.7952032,
+      "status": "not_found"
+    },
+    "2602.23184": {
+      "last_attempt": 1795962854.8953278,
+      "result": null,
+      "retry_after": 1798554855.1806288,
+      "status": "not_found"
+    },
+    "2602.23193": {
+      "last_attempt": 1795962857.2807882,
+      "result": null,
+      "retry_after": 1798554857.8525789,
+      "status": "not_found"
+    },
+    "2602.23198": {
+      "last_attempt": 1795962859.9527035,
+      "result": null,
+      "retry_after": 1798554860.2184935,
+      "status": "not_found"
+    },
+    "2602.23200": {
+      "last_attempt": 1795962862.318611,
+      "result": null,
+      "retry_after": 1798554862.654415,
+      "status": "not_found"
+    },
+    "2602.23201": {
+      "last_attempt": 1795962864.7545278,
+      "result": "https://github.com/maxbennett/Generalized-Neural-Memory",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23204": {
+      "last_attempt": 1795962867.2461593,
+      "result": null,
+      "retry_after": 1798554867.6500208,
+      "status": "not_found"
+    },
+    "2602.23205": {
+      "last_attempt": 1795962869.7501523,
+      "result": null,
+      "retry_after": 1798554870.060948,
+      "status": "not_found"
+    },
+    "2602.23206": {
+      "last_attempt": 1795962872.1610417,
+      "result": null,
+      "retry_after": 1798554872.4296775,
+      "status": "not_found"
+    },
+    "2602.23212": {
+      "last_attempt": 1795962874.5297956,
+      "result": null,
+      "retry_after": 1798554874.8173065,
+      "status": "not_found"
+    },
+    "2602.23214": {
+      "last_attempt": 1795962876.9174159,
+      "result": null,
+      "retry_after": 1798554877.2900126,
+      "status": "not_found"
+    },
+    "2602.23216": {
+      "last_attempt": 1795962879.3901298,
+      "result": null,
+      "retry_after": 1798554879.6554816,
+      "status": "not_found"
+    },
+    "2602.23220": {
+      "last_attempt": 1795962881.7555985,
+      "result": null,
+      "retry_after": 1798554882.0314922,
+      "status": "not_found"
+    },
+    "2602.23224": {
+      "last_attempt": 1795962884.1315994,
+      "result": null,
+      "retry_after": 1798554884.3912723,
+      "status": "not_found"
+    },
+    "2602.23228": {
+      "last_attempt": 1795962886.4913871,
+      "result": null,
+      "retry_after": 1798554886.8067374,
+      "status": "not_found"
+    },
+    "2602.23233": {
+      "last_attempt": 1795962888.906866,
+      "result": null,
+      "retry_after": 1798554889.1465342,
+      "status": "not_found"
+    },
+    "2602.23234": {
+      "last_attempt": 1795962891.2466695,
+      "result": null,
+      "retry_after": 1798554891.5545626,
+      "status": "not_found"
+    },
+    "2602.23237": {
+      "last_attempt": 1795962893.6546783,
+      "result": null,
+      "retry_after": 1798554893.9624634,
+      "status": "not_found"
+    },
+    "2602.23239": {
+      "last_attempt": 1795962896.0625818,
+      "result": null,
+      "retry_after": 1798554896.3158572,
       "status": "not_found"
     }
   },
