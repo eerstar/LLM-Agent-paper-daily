@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 840,
-    "elapsed_seconds": 95.808,
-    "finished_at": 1795962896.3264604,
-    "found": 2,
+    "deferred": 847,
+    "elapsed_seconds": 97.114,
+    "finished_at": 1796059650.5737207,
+    "found": 4,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 4
+    "updated_rows": 12
   },
-  "next_request_at": 1795962898.4158597,
+  "next_request_at": 1796059652.6652043,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -9544,6 +9544,246 @@
       "last_attempt": 1795962896.0625818,
       "result": null,
       "retry_after": 1798554896.3158572,
+      "status": "not_found"
+    },
+    "2602.23242": {
+      "last_attempt": 1796059554.783534,
+      "result": null,
+      "retry_after": 1798651555.2092586,
+      "status": "not_found"
+    },
+    "2602.23246": {
+      "last_attempt": 1796059557.3093781,
+      "result": null,
+      "retry_after": 1798651557.689009,
+      "status": "not_found"
+    },
+    "2602.23248": {
+      "last_attempt": 1796059559.7891335,
+      "result": null,
+      "retry_after": 1798651560.04144,
+      "status": "not_found"
+    },
+    "2602.23250": {
+      "last_attempt": 1796059562.1415334,
+      "result": null,
+      "retry_after": 1798651562.5373204,
+      "status": "not_found"
+    },
+    "2602.23253": {
+      "last_attempt": 1796059564.6374316,
+      "result": "https://github.com/NVlabs/SPARR",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23255": {
+      "last_attempt": 1796059567.1182458,
+      "result": null,
+      "retry_after": 1798651567.390592,
+      "status": "not_found"
+    },
+    "2602.23258": {
+      "last_attempt": 1796059569.490703,
+      "result": null,
+      "retry_after": 1798651569.9180923,
+      "status": "not_found"
+    },
+    "2602.23259": {
+      "last_attempt": 1796059572.0182064,
+      "result": null,
+      "retry_after": 1798651572.4446185,
+      "status": "not_found"
+    },
+    "2602.23260": {
+      "last_attempt": 1796059574.544736,
+      "result": null,
+      "retry_after": 1798651574.8798032,
+      "status": "not_found"
+    },
+    "2602.23263": {
+      "last_attempt": 1796059576.9799414,
+      "result": null,
+      "retry_after": 1798651577.2658417,
+      "status": "not_found"
+    },
+    "2602.23266": {
+      "last_attempt": 1796059579.3659525,
+      "result": null,
+      "retry_after": 1798651579.7748477,
+      "status": "not_found"
+    },
+    "2602.23270": {
+      "last_attempt": 1796059581.8749623,
+      "result": null,
+      "retry_after": 1798651582.1228192,
+      "status": "not_found"
+    },
+    "2602.23271": {
+      "last_attempt": 1796059584.2229388,
+      "result": null,
+      "retry_after": 1798651584.5908356,
+      "status": "not_found"
+    },
+    "2602.23272": {
+      "last_attempt": 1796059586.6909447,
+      "result": null,
+      "retry_after": 1798651586.9966261,
+      "status": "not_found"
+    },
+    "2602.23276": {
+      "last_attempt": 1796059589.0967555,
+      "result": null,
+      "retry_after": 1798651589.4539948,
+      "status": "not_found"
+    },
+    "2602.23277": {
+      "last_attempt": 1796059591.5541053,
+      "result": null,
+      "retry_after": 1798651591.8097627,
+      "status": "not_found"
+    },
+    "2602.23278": {
+      "last_attempt": 1796059593.9098883,
+      "result": null,
+      "retry_after": 1798651594.2247427,
+      "status": "not_found"
+    },
+    "2602.23279": {
+      "last_attempt": 1796059596.3248625,
+      "result": null,
+      "retry_after": 1798651596.6488805,
+      "status": "not_found"
+    },
+    "2602.23280": {
+      "last_attempt": 1796059598.7489693,
+      "result": null,
+      "retry_after": 1798651599.1196597,
+      "status": "not_found"
+    },
+    "2602.23281": {
+      "last_attempt": 1796059601.2197697,
+      "result": null,
+      "retry_after": 1798651601.5322227,
+      "status": "not_found"
+    },
+    "2602.23283": {
+      "last_attempt": 1796059603.6323316,
+      "result": null,
+      "retry_after": 1798651603.9994006,
+      "status": "not_found"
+    },
+    "2602.23285": {
+      "last_attempt": 1796059606.0995176,
+      "result": null,
+      "retry_after": 1798651606.358203,
+      "status": "not_found"
+    },
+    "2602.23286": {
+      "last_attempt": 1796059608.4583106,
+      "result": null,
+      "retry_after": 1798651608.7860386,
+      "status": "not_found"
+    },
+    "2602.23287": {
+      "last_attempt": 1796059610.8861713,
+      "result": null,
+      "retry_after": 1798651611.1505728,
+      "status": "not_found"
+    },
+    "2602.23288": {
+      "last_attempt": 1796059613.2506638,
+      "result": null,
+      "retry_after": 1798651613.5465193,
+      "status": "not_found"
+    },
+    "2602.23289": {
+      "last_attempt": 1796059615.646634,
+      "result": null,
+      "retry_after": 1798651615.8991377,
+      "status": "not_found"
+    },
+    "2602.23290": {
+      "last_attempt": 1796059617.9992642,
+      "result": null,
+      "retry_after": 1798651618.4204261,
+      "status": "not_found"
+    },
+    "2602.23294": {
+      "last_attempt": 1796059620.5205488,
+      "result": null,
+      "retry_after": 1798651620.832764,
+      "status": "not_found"
+    },
+    "2602.23295": {
+      "last_attempt": 1796059622.9328957,
+      "result": "https://github.com/AyushRoy2001/ManifoldGD",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23296": {
+      "last_attempt": 1796059625.642362,
+      "result": null,
+      "retry_after": 1798651625.8900547,
+      "status": "not_found"
+    },
+    "2602.23297": {
+      "last_attempt": 1796059627.990169,
+      "result": "https://github.com/yqwang01/PRIMA",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23298": {
+      "last_attempt": 1796059630.3847203,
+      "result": null,
+      "retry_after": 1798651630.9659455,
+      "status": "not_found"
+    },
+    "2602.23301": {
+      "last_attempt": 1796059633.0660462,
+      "result": null,
+      "retry_after": 1798651633.4303396,
+      "status": "not_found"
+    },
+    "2602.23303": {
+      "last_attempt": 1796059635.5304596,
+      "result": null,
+      "retry_after": 1798651635.896112,
+      "status": "not_found"
+    },
+    "2602.23304": {
+      "last_attempt": 1796059637.996229,
+      "result": null,
+      "retry_after": 1798651638.3022015,
+      "status": "not_found"
+    },
+    "2602.23305": {
+      "last_attempt": 1796059640.4023287,
+      "result": null,
+      "retry_after": 1798651640.8773897,
+      "status": "not_found"
+    },
+    "2602.23306": {
+      "last_attempt": 1796059642.9775157,
+      "result": "https://github.com/1ranGuan/thinkomni",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23309": {
+      "last_attempt": 1796059645.3796668,
+      "result": null,
+      "retry_after": 1798651645.6876497,
+      "status": "not_found"
+    },
+    "2602.23312": {
+      "last_attempt": 1796059647.7877648,
+      "result": null,
+      "retry_after": 1798651648.04729,
+      "status": "not_found"
+    },
+    "2602.23313": {
+      "last_attempt": 1796059650.1474159,
+      "result": null,
+      "retry_after": 1798651650.5652025,
       "status": "not_found"
     }
   },
