@@ -1,12 +1,7 @@
 {
   "last_run": {
     "failed_topics": [
-      "LLM (General)"
-    ],
-    "finished_at": "2026-12-01T03:52:49.512981+00:00",
-    "new_papers": 447,
-    "status": "partial",
-    "succeeded_topics": [
+      "LLM (General)",
       "LLM Reasoning & Planning",
       "LLM Agents (Core)",
       "Tool Use & Function Calling",
@@ -16,23 +11,41 @@
       "GUI / Computer Use Agents",
       "Multimodal Agents (VLM)",
       "Evaluation / Benchmarks (Agents)"
-    ]
+    ],
+    "finished_at": "2026-12-02T11:47:48.065069+00:00",
+    "new_papers": 0,
+    "status": "failed",
+    "succeeded_topics": []
   },
   "last_success_at": "2026-10-20T13:16:49.327991+00:00",
   "topics": {
     "Evaluation / Benchmarks (Agents)": {
       "covered_through": "2026-12-01",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28Benchmark+OR+Evaluation+OR+Evals+OR+%22Agent+Benchmark%22+OR+%22Tool+Benchmark%22+OR+WebArena+OR+MiniWoB+OR+AgentBench+OR+SWE-bench+OR+SWE-Bench%29%29+AND+submittedDate%3A%5B202611290000+TO+202612022359%5D&id_li",
       "last_success_at": "2026-12-01T03:52:48.612329+00:00",
-      "papers": 257
+      "papers": 257,
+      "pending": {
+        "end": "2026-12-02",
+        "offset": 0,
+        "query": "(Benchmark OR Evaluation OR Evals OR \"Agent Benchmark\" OR \"Tool Benchmark\" OR WebArena OR MiniWoB OR AgentBench OR SWE-bench OR SWE-Bench)",
+        "start": "2026-11-29"
+      }
     },
     "GUI / Computer Use Agents": {
       "covered_through": "2026-12-01",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28%22GUI+Agent%22+OR+%22Computer+Use%22+OR+%22UI+Automation%22+OR+%22Web+UI%22+OR+%22Mobile+UI%22+OR+%22Visual+Grounding%22+OR+Screen%29%29+AND+submittedDate%3A%5B202611290000+TO+202612022359%5D&id_list=&sortBy=su",
       "last_success_at": "2026-12-01T03:52:28.636813+00:00",
-      "papers": 23
+      "papers": 23,
+      "pending": {
+        "end": "2026-12-02",
+        "offset": 0,
+        "query": "(\"GUI Agent\" OR \"Computer Use\" OR \"UI Automation\" OR \"Web UI\" OR \"Mobile UI\" OR \"Visual Grounding\" OR Screen)",
+        "start": "2026-11-29"
+      }
     },
     "LLM (General)": {
       "covered_through": "2026-10-20",
-      "last_error": "arXiv transient response after 3 attempts: 503",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28LLM+OR+LLMs+OR+%22Large+Language+Model%22+OR+%22Large+Language+Models%22+OR+%22Large-Language+Model%22+OR+%22Large-Language+Models%22+OR+%22Language+Model%22+OR+%22Language+Models%22+OR+%22Foundation+Model%22+OR",
       "last_success_at": "2026-10-20T13:05:49.707503+00:00",
       "papers": 602,
       "pending": {
@@ -44,38 +57,87 @@
     },
     "LLM Agents (Core)": {
       "covered_through": "2026-12-01",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28%22LLM+Agent%22+OR+LLM-Agent+OR+%22Language+Agent%22+OR+%22Language+Agents%22+OR+Agentic+OR+Agent+OR+%22Agent+Framework%22+OR+%22Agent+System%22+OR+%22Agent+Systems%22+OR+%22Autonomous+Agent%22+OR+%22Autonomous+",
       "last_success_at": "2026-12-01T03:51:55.547912+00:00",
-      "papers": 94
+      "papers": 94,
+      "pending": {
+        "end": "2026-12-02",
+        "offset": 0,
+        "query": "(\"LLM Agent\" OR LLM-Agent OR \"Language Agent\" OR \"Language Agents\" OR Agentic OR Agent OR \"Agent Framework\" OR \"Agent System\" OR \"Agent Systems\" OR \"Autonomous Agent\" OR \"Autonomous Agents\")",
+        "start": "2026-11-29"
+      }
     },
     "LLM Reasoning & Planning": {
       "covered_through": "2026-12-01",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28Reasoning+OR+Chain-of-Thought+OR+CoT+OR+Tree-of-Thought+OR+ToT+OR+Self-Consistency+OR+Planning+OR+%22Task+Planning%22+OR+Reflection+OR+Verifier+OR+%22Process+Reward+Model%22+OR+PRM%29%29+AND+submittedDate%3A%5B2",
       "last_success_at": "2026-12-01T03:51:48.489630+00:00",
-      "papers": 162
+      "papers": 162,
+      "pending": {
+        "end": "2026-12-02",
+        "offset": 0,
+        "query": "(Reasoning OR Chain-of-Thought OR CoT OR Tree-of-Thought OR ToT OR Self-Consistency OR Planning OR \"Task Planning\" OR Reflection OR Verifier OR \"Process Reward Model\" OR PRM)",
+        "start": "2026-11-29"
+      }
     },
     "Multi-Agent / Collaboration": {
       "covered_through": "2026-12-01",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28Multi-Agent+OR+%22Multi+Agent%22+OR+Multiagent+OR+%22Agent+Collaboration%22+OR+%22Agent+Coordination%22+OR+Swarm+OR+Debate+OR+%22Society+of+Agents%22%29%29+AND+submittedDate%3A%5B202611290000+TO+202612022359%5D&",
       "last_success_at": "2026-12-01T03:52:16.957623+00:00",
-      "papers": 33
+      "papers": 33,
+      "pending": {
+        "end": "2026-12-02",
+        "offset": 0,
+        "query": "(Multi-Agent OR \"Multi Agent\" OR Multiagent OR \"Agent Collaboration\" OR \"Agent Coordination\" OR Swarm OR Debate OR \"Society of Agents\")",
+        "start": "2026-11-29"
+      }
     },
     "Multimodal Agents (VLM)": {
       "covered_through": "2026-12-01",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28Multimodal+OR+Vision-Language+OR+%22Vision+Language%22+OR+VLM+OR+LMM+OR+Embodied+OR+Robotics+OR+Robot+OR+Navigation+OR+Manipulation%29%29+AND+submittedDate%3A%5B202611290000+TO+202612022359%5D&id_list=&sortBy=su",
       "last_success_at": "2026-12-01T03:52:37.101995+00:00",
-      "papers": 122
+      "papers": 122,
+      "pending": {
+        "end": "2026-12-02",
+        "offset": 0,
+        "query": "(Multimodal OR Vision-Language OR \"Vision Language\" OR VLM OR LMM OR Embodied OR Robotics OR Robot OR Navigation OR Manipulation)",
+        "start": "2026-11-29"
+      }
     },
     "RAG / Memory / Long Context for Agents": {
       "covered_through": "2026-12-01",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28RAG+OR+Retrieval-Augmented+OR+%22Retrieval+Augmented%22+OR+Retrieval+OR+Memory+OR+%22Long+Context%22+OR+%22Context+Window%22+OR+%22Vector+Database%22+OR+%22Knowledge+Base%22+OR+%22Tool+Memory%22%29%29+AND+submit",
       "last_success_at": "2026-12-01T03:52:11.223777+00:00",
-      "papers": 68
+      "papers": 68,
+      "pending": {
+        "end": "2026-12-02",
+        "offset": 0,
+        "query": "(RAG OR Retrieval-Augmented OR \"Retrieval Augmented\" OR Retrieval OR Memory OR \"Long Context\" OR \"Context Window\" OR \"Vector Database\" OR \"Knowledge Base\" OR \"Tool Memory\")",
+        "start": "2026-11-29"
+      }
     },
     "Tool Use & Function Calling": {
       "covered_through": "2026-12-01",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28%22Tool+Use%22+OR+Tool-Use+OR+Toolformer+OR+%22Function+Calling%22+OR+Function-Calling+OR+%22API+Calling%22+OR+%22API+Call%22+OR+Tools+OR+%22External+Tools%22+OR+%22Program+of+Thoughts%22+OR+PoT+OR+ReAct+OR+MRKL",
       "last_success_at": "2026-12-01T03:52:04.186794+00:00",
-      "papers": 54
+      "papers": 54,
+      "pending": {
+        "end": "2026-12-02",
+        "offset": 0,
+        "query": "(\"Tool Use\" OR Tool-Use OR Toolformer OR \"Function Calling\" OR Function-Calling OR \"API Calling\" OR \"API Call\" OR Tools OR \"External Tools\" OR \"Program of Thoughts\" OR PoT OR ReAct OR MRKL)",
+        "start": "2026-11-29"
+      }
     },
     "Web / Search / Browsing Agents": {
       "covered_through": "2026-12-01",
+      "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28%22Web+Agent%22+OR+Browsing+OR+Search+OR+%22Web+Navigation%22+OR+%22Information+Seeking%22+OR+Search-Augmented%29%29+AND+submittedDate%3A%5B202611290000+TO+202612022359%5D&id_list=&sortBy=submittedDate&sortOrder",
       "last_success_at": "2026-12-01T03:52:22.901582+00:00",
-      "papers": 33
+      "papers": 33,
+      "pending": {
+        "end": "2026-12-02",
+        "offset": 0,
+        "query": "(\"Web Agent\" OR Browsing OR Search OR \"Web Navigation\" OR \"Information Seeking\" OR Search-Augmented)",
+        "start": "2026-11-29"
+      }
     }
   }
 }
