@@ -6,7 +6,7 @@ layout: default
 
 [Pipeline operation and recovery](https://github.com/eerstar/LLM-Agent-paper-daily/blob/main/docs/operations.md)
 
-## Updated on 2026-12-01
+## Updated on 2026-12-02
 
 ## Agent
 
@@ -63810,7 +63810,7 @@ layout: default
 |**2026-02-27**|**Real-Time Formation of a Landau Polaron**|Priya Nagpal et.al.|[2602.24113](http://arxiv.org/abs/2602.24113)|null|null|
 |**2026-02-27**|**Toward Guarantees for Clinical Reasoning in Vision Language Models via Formal Verification**|Vikash Singh et.al.|[2602.24111](http://arxiv.org/abs/2602.24111)|null|null|
 |**2026-02-26**|**MediX-R1: Open Ended Medical Reinforcement Learning**|Sahal Shaji Mullappilly et.al.|[2602.23363](http://arxiv.org/abs/2602.23363)|null|null|
-|**2026-02-26**|**SeeThrough3D: Occlusion Aware 3D Control in Text-to-Image Generation**|Vaibhav Agrawal et.al.|[2602.23359](http://arxiv.org/abs/2602.23359)|null|**[link](https://huggingface.co/va1bhavagrawa1/seethrough3d)**|
+|**2026-02-26**|**SeeThrough3D: Occlusion Aware 3D Control in Text-to-Image Generation**|Vaibhav Agrawal et.al.|[2602.23359](http://arxiv.org/abs/2602.23359)|**[link](https://github.com/va1bhavagrawal/seethrough3d)**|**[link](https://huggingface.co/va1bhavagrawa1/seethrough3d)**|
 |**2026-02-26**|**Scale Can't Overcome Pragmatics: The Impact of Reporting Bias on Vision-Language Reasoning**|Amita Kamath et.al.|[2602.23351](http://arxiv.org/abs/2602.23351)|**[link](https://github.com/amitakamath/reporting_bias)**|null|
 |**2026-02-26**|**FlashOptim: Optimizers for Memory Efficient Training**|Jose Javier Gonzalez Ortiz et.al.|[2602.23349](http://arxiv.org/abs/2602.23349)|null|null|
 |**2026-02-26**|**Temporal metamaterials with passive switching as impedance-matched absorbers**|Suat Barış İplikçioğlu et.al.|[2602.23347](http://arxiv.org/abs/2602.23347)|null|null|
@@ -68813,7 +68813,7 @@ layout: default
 |**2026-02-27**|**The Auton Agentic AI Framework**|Sheng Cao et.al.|[2602.23720](http://arxiv.org/abs/2602.23720)|null|null|
 |**2026-02-27**|**ProductResearch: Training E-Commerce Deep Research Agents via Multi-Agent Synthetic Trajectory Distillation**|Jiangyuan Wang et.al.|[2602.23716](http://arxiv.org/abs/2602.23716)|null|null|
 |**2026-02-27**|**From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems**|Yawen Wang et.al.|[2602.23701](http://arxiv.org/abs/2602.23701)|null|null|
-|**2026-02-27**|**PseudoAct: Leveraging Pseudocode Synthesis for Flexible Planning and Action Control in Large Language Model Agents**|Yihan et.al.|[2602.23668](http://arxiv.org/abs/2602.23668)|null|null|
+|**2026-02-27**|**PseudoAct: Leveraging Pseudocode Synthesis for Flexible Planning and Action Control in Large Language Model Agents**|Yihan et.al.|[2602.23668](http://arxiv.org/abs/2602.23668)|**[link](https://github.com/ccrngd1/pseudoact)**|null|
 |**2026-02-27**|**Blockchain-Enabled Routing for Zero-Trust Low-Altitude Intelligent Networks**|Ziye Jia et.al.|[2602.23667](http://arxiv.org/abs/2602.23667)|null|null|
 |**2026-02-27**|**SGAgent: Suggestion-Guided LLM-Based Multi-Agent Framework for Repository-Level Software Repair**|Quanjun Zhang et.al.|[2602.23647](http://arxiv.org/abs/2602.23647)|null|null|
 |**2026-02-27**|**Multi-Agent Causal Reasoning for Suicide Ideation Detection Through Online Conversations**|Jun Li et.al.|[2602.23577](http://arxiv.org/abs/2602.23577)|null|null|

@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 847,
-    "elapsed_seconds": 97.114,
-    "finished_at": 1796059650.5737207,
-    "found": 4,
+    "deferred": 853,
+    "elapsed_seconds": 95.78,
+    "finished_at": 1796170965.3675318,
+    "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 12
+    "updated_rows": 2
   },
-  "next_request_at": 1796059652.6652043,
+  "next_request_at": 1796170967.456625,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -9785,6 +9785,246 @@
       "result": null,
       "retry_after": 1798651650.5652025,
       "status": "not_found"
+    },
+    "2602.23314": {
+      "last_attempt": 1796170871.3625932,
+      "result": null,
+      "retry_after": 1798762871.8665698,
+      "status": "not_found"
+    },
+    "2602.23318": {
+      "last_attempt": 1796170873.9666946,
+      "result": null,
+      "retry_after": 1798762874.184325,
+      "status": "not_found"
+    },
+    "2602.23320": {
+      "last_attempt": 1796170876.2844434,
+      "result": null,
+      "retry_after": 1798762876.572537,
+      "status": "not_found"
+    },
+    "2602.23321": {
+      "last_attempt": 1796170878.672657,
+      "result": null,
+      "retry_after": 1798762878.9906065,
+      "status": "not_found"
+    },
+    "2602.23323": {
+      "last_attempt": 1796170881.0907013,
+      "result": null,
+      "retry_after": 1798762881.3514287,
+      "status": "not_found"
+    },
+    "2602.23324": {
+      "last_attempt": 1796170883.4515533,
+      "result": null,
+      "retry_after": 1798762883.875266,
+      "status": "not_found"
+    },
+    "2602.23327": {
+      "last_attempt": 1796170885.975395,
+      "result": null,
+      "retry_after": 1798762886.331057,
+      "status": "not_found"
+    },
+    "2602.23328": {
+      "last_attempt": 1796170888.4311981,
+      "result": null,
+      "retry_after": 1798762888.6254442,
+      "status": "not_found"
+    },
+    "2602.23329": {
+      "last_attempt": 1796170890.7255857,
+      "result": null,
+      "retry_after": 1798762890.977088,
+      "status": "not_found"
+    },
+    "2602.23330": {
+      "last_attempt": 1796170893.0772028,
+      "result": null,
+      "retry_after": 1798762893.4345598,
+      "status": "not_found"
+    },
+    "2602.23331": {
+      "last_attempt": 1796170895.5346797,
+      "result": null,
+      "retry_after": 1798762895.7683709,
+      "status": "not_found"
+    },
+    "2602.23332": {
+      "last_attempt": 1796170897.8685408,
+      "result": null,
+      "retry_after": 1798762898.2111974,
+      "status": "not_found"
+    },
+    "2602.23334": {
+      "last_attempt": 1796170900.3113081,
+      "result": null,
+      "retry_after": 1798762900.7204714,
+      "status": "not_found"
+    },
+    "2602.23335": {
+      "last_attempt": 1796170902.8206007,
+      "result": null,
+      "retry_after": 1798762903.0564554,
+      "status": "not_found"
+    },
+    "2602.23342": {
+      "last_attempt": 1796170905.1565762,
+      "result": null,
+      "retry_after": 1798762905.396374,
+      "status": "not_found"
+    },
+    "2602.23344": {
+      "last_attempt": 1796170907.4964976,
+      "result": null,
+      "retry_after": 1798762907.7246468,
+      "status": "not_found"
+    },
+    "2602.23347": {
+      "last_attempt": 1796170909.8247824,
+      "result": null,
+      "retry_after": 1798762910.0723586,
+      "status": "not_found"
+    },
+    "2602.23349": {
+      "last_attempt": 1796170912.1725633,
+      "result": null,
+      "retry_after": 1798762912.497918,
+      "status": "not_found"
+    },
+    "2602.23353": {
+      "last_attempt": 1796170914.59807,
+      "result": null,
+      "retry_after": 1798762915.0421727,
+      "status": "not_found"
+    },
+    "2602.23354": {
+      "last_attempt": 1796170917.1422734,
+      "result": null,
+      "retry_after": 1798762917.3952372,
+      "status": "not_found"
+    },
+    "2602.23358": {
+      "last_attempt": 1796170919.4953578,
+      "result": null,
+      "retry_after": 1798762919.8530548,
+      "status": "not_found"
+    },
+    "2602.23359": {
+      "last_attempt": 1796170921.9531784,
+      "result": "https://github.com/va1bhavagrawal/seethrough3d",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23360": {
+      "last_attempt": 1796170924.4781296,
+      "result": null,
+      "retry_after": 1798762924.7635667,
+      "status": "not_found"
+    },
+    "2602.23361": {
+      "last_attempt": 1796170926.8637004,
+      "result": null,
+      "retry_after": 1798762927.2668712,
+      "status": "not_found"
+    },
+    "2602.23363": {
+      "last_attempt": 1796170929.3669937,
+      "result": null,
+      "retry_after": 1798762929.7415729,
+      "status": "not_found"
+    },
+    "2602.23364": {
+      "last_attempt": 1796170931.841699,
+      "result": null,
+      "retry_after": 1798762932.1564286,
+      "status": "not_found"
+    },
+    "2602.23493": {
+      "last_attempt": 1796170934.2565491,
+      "result": null,
+      "retry_after": 1798762934.4712784,
+      "status": "not_found"
+    },
+    "2602.23556": {
+      "last_attempt": 1796170936.5714126,
+      "result": null,
+      "retry_after": 1798762937.0256422,
+      "status": "not_found"
+    },
+    "2602.23565": {
+      "last_attempt": 1796170939.1257617,
+      "result": null,
+      "retry_after": 1798762939.4142706,
+      "status": "not_found"
+    },
+    "2602.23577": {
+      "last_attempt": 1796170941.514393,
+      "result": null,
+      "retry_after": 1798762941.7842138,
+      "status": "not_found"
+    },
+    "2602.23620": {
+      "last_attempt": 1796170943.8843412,
+      "result": null,
+      "retry_after": 1798762944.2528718,
+      "status": "not_found"
+    },
+    "2602.23630": {
+      "last_attempt": 1796170946.352993,
+      "result": null,
+      "retry_after": 1798762946.6561408,
+      "status": "not_found"
+    },
+    "2602.23634": {
+      "last_attempt": 1796170948.7562733,
+      "result": null,
+      "retry_after": 1798762948.9766192,
+      "status": "not_found"
+    },
+    "2602.23639": {
+      "last_attempt": 1796170951.076739,
+      "result": null,
+      "retry_after": 1798762951.2900298,
+      "status": "not_found"
+    },
+    "2602.23647": {
+      "last_attempt": 1796170953.3901262,
+      "result": null,
+      "retry_after": 1798762953.6010635,
+      "status": "not_found"
+    },
+    "2602.23658": {
+      "last_attempt": 1796170955.7011764,
+      "result": null,
+      "retry_after": 1798762955.9176047,
+      "status": "not_found"
+    },
+    "2602.23663": {
+      "last_attempt": 1796170958.017735,
+      "result": null,
+      "retry_after": 1798762958.3305898,
+      "status": "not_found"
+    },
+    "2602.23665": {
+      "last_attempt": 1796170960.4307086,
+      "result": null,
+      "retry_after": 1798762960.6725671,
+      "status": "not_found"
+    },
+    "2602.23667": {
+      "last_attempt": 1796170962.7726636,
+      "result": null,
+      "retry_after": 1798762962.9633043,
+      "status": "not_found"
+    },
+    "2602.23668": {
+      "last_attempt": 1796170965.063428,
+      "result": "https://github.com/ccrngd1/pseudoact",
+      "retry_after": 0,
+      "status": "found"
     }
   },
   "retry_after": 1795622751.1325839,
