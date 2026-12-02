@@ -2,7 +2,7 @@
   "complete": false,
   "day": "2026-06-02",
   "end_date": "2026-10-20",
-  "last_error": null,
+  "last_error": "Page request resulted in HTTP 403 (https://export.arxiv.org/api/query?search_query=%28%28Benchmark+OR+Evaluation+OR+Evals+OR+%22Agent+Benchmark%22+OR+%22Tool+Benchmark%22+OR+WebArena+OR+MiniWoB+OR+AgentBench+OR+SWE-bench+OR+SWE-Bench%29%29+AND+submittedDate%3A%5B202606020000+TO+202606022359%5D&id_list=&sortBy=submittedDate&sortOrder=ascending&start=471&max_results=500)",
   "offset": 471,
   "published": false,
   "queries": {
@@ -31,5 +31,5 @@
     "Multimodal Agents (VLM)",
     "Evaluation / Benchmarks (Agents)"
   ],
-  "updated_at": "2026-11-30T20:32:50.537298+00:00"
+  "updated_at": "2026-12-02T05:02:10.637957+00:00"
 }
