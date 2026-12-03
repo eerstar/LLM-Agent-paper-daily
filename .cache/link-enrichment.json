@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 853,
-    "elapsed_seconds": 95.78,
-    "finished_at": 1796170965.3675318,
-    "found": 2,
+    "deferred": 862,
+    "elapsed_seconds": 96.313,
+    "finished_at": 1796276246.6426544,
+    "found": 3,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 2
+    "updated_rows": 3
   },
-  "next_request_at": 1796170967.456625,
+  "next_request_at": 1796276248.7346966,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -10025,6 +10025,246 @@
       "result": "https://github.com/ccrngd1/pseudoact",
       "retry_after": 0,
       "status": "found"
+    },
+    "2602.23685": {
+      "last_attempt": 1796276151.446037,
+      "result": null,
+      "retry_after": 1798868151.8112242,
+      "status": "not_found"
+    },
+    "2602.23686": {
+      "last_attempt": 1796276153.9113386,
+      "result": null,
+      "retry_after": 1798868154.189152,
+      "status": "not_found"
+    },
+    "2602.23701": {
+      "last_attempt": 1796276156.289273,
+      "result": null,
+      "retry_after": 1798868156.537706,
+      "status": "not_found"
+    },
+    "2602.23706": {
+      "last_attempt": 1796276158.6378422,
+      "result": null,
+      "retry_after": 1798868158.8406522,
+      "status": "not_found"
+    },
+    "2602.23708": {
+      "last_attempt": 1796276160.940804,
+      "result": null,
+      "retry_after": 1798868161.1957731,
+      "status": "not_found"
+    },
+    "2602.23716": {
+      "last_attempt": 1796276163.2959468,
+      "result": null,
+      "retry_after": 1798868163.7007535,
+      "status": "not_found"
+    },
+    "2602.23717": {
+      "last_attempt": 1796276165.800923,
+      "result": null,
+      "retry_after": 1798868166.1370342,
+      "status": "not_found"
+    },
+    "2602.23720": {
+      "last_attempt": 1796276168.2371655,
+      "result": null,
+      "retry_after": 1798868168.6922958,
+      "status": "not_found"
+    },
+    "2602.23724": {
+      "last_attempt": 1796276170.7924461,
+      "result": null,
+      "retry_after": 1798868171.0641496,
+      "status": "not_found"
+    },
+    "2602.23734": {
+      "last_attempt": 1796276173.1642559,
+      "result": "https://github.com/EIT-NLP/UTPTrack",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23754": {
+      "last_attempt": 1796276175.6120067,
+      "result": null,
+      "retry_after": 1798868175.8528137,
+      "status": "not_found"
+    },
+    "2602.23783": {
+      "last_attempt": 1796276177.952912,
+      "result": "https://github.com/Alibaba-VELLDEPTH/DiffusionProbe",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23784": {
+      "last_attempt": 1796276180.4745781,
+      "result": null,
+      "retry_after": 1798868181.0387166,
+      "status": "not_found"
+    },
+    "2602.23789": {
+      "last_attempt": 1796276183.1388762,
+      "result": null,
+      "retry_after": 1798868183.4461699,
+      "status": "not_found"
+    },
+    "2602.23800": {
+      "last_attempt": 1796276185.5463066,
+      "result": null,
+      "retry_after": 1798868185.7727604,
+      "status": "not_found"
+    },
+    "2602.23806": {
+      "last_attempt": 1796276187.8728547,
+      "result": null,
+      "retry_after": 1798868188.2413576,
+      "status": "not_found"
+    },
+    "2602.23807": {
+      "last_attempt": 1796276190.3414855,
+      "result": null,
+      "retry_after": 1798868190.6915967,
+      "status": "not_found"
+    },
+    "2602.23810": {
+      "last_attempt": 1796276192.7917185,
+      "result": null,
+      "retry_after": 1798868193.2943685,
+      "status": "not_found"
+    },
+    "2602.23816": {
+      "last_attempt": 1796276195.3945315,
+      "result": null,
+      "retry_after": 1798868195.978322,
+      "status": "not_found"
+    },
+    "2602.23826": {
+      "last_attempt": 1796276198.078478,
+      "result": null,
+      "retry_after": 1798868198.3445852,
+      "status": "not_found"
+    },
+    "2602.23828": {
+      "last_attempt": 1796276200.4447072,
+      "result": null,
+      "retry_after": 1798868200.7997391,
+      "status": "not_found"
+    },
+    "2602.23831": {
+      "last_attempt": 1796276202.899851,
+      "result": null,
+      "retry_after": 1798868203.2879944,
+      "status": "not_found"
+    },
+    "2602.23845": {
+      "last_attempt": 1796276205.3881748,
+      "result": "https://github.com/jiu2021/CLFEC-Dataset",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23848": {
+      "last_attempt": 1796276207.8978932,
+      "result": null,
+      "retry_after": 1798868208.250784,
+      "status": "not_found"
+    },
+    "2602.23855": {
+      "last_attempt": 1796276210.3508785,
+      "result": null,
+      "retry_after": 1798868210.5818324,
+      "status": "not_found"
+    },
+    "2602.23864": {
+      "last_attempt": 1796276212.681928,
+      "result": null,
+      "retry_after": 1798868212.991797,
+      "status": "not_found"
+    },
+    "2602.23876": {
+      "last_attempt": 1796276215.0919297,
+      "result": null,
+      "retry_after": 1798868215.4898221,
+      "status": "not_found"
+    },
+    "2602.23879": {
+      "last_attempt": 1796276217.5899646,
+      "result": null,
+      "retry_after": 1798868218.1353185,
+      "status": "not_found"
+    },
+    "2602.23896": {
+      "last_attempt": 1796276220.235438,
+      "result": null,
+      "retry_after": 1798868220.5998955,
+      "status": "not_found"
+    },
+    "2602.23899": {
+      "last_attempt": 1796276222.7000537,
+      "result": null,
+      "retry_after": 1798868222.9718769,
+      "status": "not_found"
+    },
+    "2602.23905": {
+      "last_attempt": 1796276225.0720217,
+      "result": null,
+      "retry_after": 1798868225.3586438,
+      "status": "not_found"
+    },
+    "2602.23918": {
+      "last_attempt": 1796276227.4587626,
+      "result": null,
+      "retry_after": 1798868227.72743,
+      "status": "not_found"
+    },
+    "2602.23920": {
+      "last_attempt": 1796276229.8275952,
+      "result": null,
+      "retry_after": 1798868230.0821369,
+      "status": "not_found"
+    },
+    "2602.23927": {
+      "last_attempt": 1796276232.1822553,
+      "result": null,
+      "retry_after": 1798868232.4122708,
+      "status": "not_found"
+    },
+    "2602.23937": {
+      "last_attempt": 1796276234.512432,
+      "result": null,
+      "retry_after": 1798868234.7159262,
+      "status": "not_found"
+    },
+    "2602.23944": {
+      "last_attempt": 1796276236.8160923,
+      "result": null,
+      "retry_after": 1798868237.2112274,
+      "status": "not_found"
+    },
+    "2602.23946": {
+      "last_attempt": 1796276239.3113382,
+      "result": null,
+      "retry_after": 1798868239.5238929,
+      "status": "not_found"
+    },
+    "2602.23948": {
+      "last_attempt": 1796276241.6240287,
+      "result": null,
+      "retry_after": 1798868241.8747306,
+      "status": "not_found"
+    },
+    "2602.23949": {
+      "last_attempt": 1796276243.9748755,
+      "result": null,
+      "retry_after": 1798868244.237607,
+      "status": "not_found"
+    },
+    "2602.23955": {
+      "last_attempt": 1796276246.3377526,
+      "result": null,
+      "retry_after": 1798868246.6346939,
+      "status": "not_found"
     }
   },
   "retry_after": 1795622751.1325839,

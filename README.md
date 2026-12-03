@@ -6,7 +6,7 @@
 
 [Pipeline operation and recovery](https://github.com/eerstar/LLM-Agent-paper-daily/blob/main/docs/operations.md)
 
-## Updated on 2026-12-02
+## Updated on 2026-12-03
 
 ## Agent
 
@@ -68806,10 +68806,10 @@
 |**2026-02-27**|**TSC: Topology-Conditioned Stackelberg Coordination for Multi-Agent Reinforcement Learning in Interactive Driving**|Xiaotong Zhang et.al.|[2602.23896](http://arxiv.org/abs/2602.23896)|null|null|
 |**2026-02-27**|**RF-Agent: Automated Reward Function Design via Language Agent Tree Search**|Ning Gao et.al.|[2602.23876](http://arxiv.org/abs/2602.23876)|null|null|
 |**2026-02-27**|**RUMAD: Reinforcement-Unifying Multi-Agent Debate**|Chao Wang et.al.|[2602.23864](http://arxiv.org/abs/2602.23864)|null|null|
-|**2026-02-27**|**CLFEC: A New Task for Unified Linguistic and Factual Error Correction in paragraph-level Chinese Professional Writing**|Jian Kai et.al.|[2602.23845](http://arxiv.org/abs/2602.23845)|null|null|
+|**2026-02-27**|**CLFEC: A New Task for Unified Linguistic and Factual Error Correction in paragraph-level Chinese Professional Writing**|Jian Kai et.al.|[2602.23845](http://arxiv.org/abs/2602.23845)|**[link](https://github.com/jiu2021/CLFEC-Dataset)**|null|
 |**2026-02-27**|**Learning to maintain safety through expert demonstrations in settings with unknown constraints: A Q-learning perspective**|George Papadopoulos et.al.|[2602.23816](http://arxiv.org/abs/2602.23816)|null|null|
 |**2026-02-27**|**TradeFM: A Generative Foundation Model for Trade-flow and Market Microstructure**|Maxime Kawawa-Beaudan et.al.|[2602.23784](http://arxiv.org/abs/2602.23784)|null|null|
-|**2026-02-27**|**Diffusion Probe: Generated Image Result Prediction Using CNN Probes**|Benlei Cui et.al.|[2602.23783](http://arxiv.org/abs/2602.23783)|null|null|
+|**2026-02-27**|**Diffusion Probe: Generated Image Result Prediction Using CNN Probes**|Benlei Cui et.al.|[2602.23783](http://arxiv.org/abs/2602.23783)|**[link](https://github.com/Alibaba-VELLDEPTH/DiffusionProbe)**|null|
 |**2026-02-27**|**The Auton Agentic AI Framework**|Sheng Cao et.al.|[2602.23720](http://arxiv.org/abs/2602.23720)|null|null|
 |**2026-02-27**|**ProductResearch: Training E-Commerce Deep Research Agents via Multi-Agent Synthetic Trajectory Distillation**|Jiangyuan Wang et.al.|[2602.23716](http://arxiv.org/abs/2602.23716)|null|null|
 |**2026-02-27**|**From Flat Logs to Causal Graphs: Hierarchical Failure Attribution for LLM-based Multi-Agent Systems**|Yawen Wang et.al.|[2602.23701](http://arxiv.org/abs/2602.23701)|null|null|
@@ -102221,7 +102221,7 @@
 |**2026-02-27**|**Antenna Coding Optimization for Pixel Antenna Empowered Wireless Communication Using Deep Learning with Heterogeneous Multi-Head Selection**|Binzhou Zuo et.al.|[2602.23831](http://arxiv.org/abs/2602.23831)|null|null|
 |**2026-02-27**|**GenDRAM:Hardware-Software Co-Design of General Platform in DRAM**|Tsung-Han Lu et.al.|[2602.23828](http://arxiv.org/abs/2602.23828)|null|null|
 |**2026-02-27**|**UPath: Universal Planner Across Topological Heterogeneity For Grid-Based Pathfinding**|Aleksandr Ananikian et.al.|[2602.23789](http://arxiv.org/abs/2602.23789)|null|null|
-|**2026-02-27**|**UTPTrack: Towards Simple and Unified Token Pruning for Visual Tracking**|Hao Wu et.al.|[2602.23734](http://arxiv.org/abs/2602.23734)|null|null|
+|**2026-02-27**|**UTPTrack: Towards Simple and Unified Token Pruning for Visual Tracking**|Hao Wu et.al.|[2602.23734](http://arxiv.org/abs/2602.23734)|**[link](https://github.com/EIT-NLP/UTPTrack)**|null|
 |**2026-02-27**|**X-ray Quasi-Periodic Oscillations in Active Galactic Nuclei and Their Implications for the Changing Look Phenomenon**|Mouyuan Sun et.al.|[2602.23724](http://arxiv.org/abs/2602.23724)|null|null|
 |**2026-02-27**|**Recommending Search Filters To Improve Conversions At Airbnb**|Hao Li et.al.|[2602.23717](http://arxiv.org/abs/2602.23717)|null|null|
 |**2026-02-27**|**ProductResearch: Training E-Commerce Deep Research Agents via Multi-Agent Synthetic Trajectory Distillation**|Jiangyuan Wang et.al.|[2602.23716](http://arxiv.org/abs/2602.23716)|null|null|
