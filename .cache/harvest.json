@@ -6,22 +6,23 @@
       "LLM Agents (Core)",
       "Tool Use & Function Calling",
       "RAG / Memory / Long Context for Agents",
-      "Multi-Agent / Collaboration",
-      "Web / Search / Browsing Agents",
-      "GUI / Computer Use Agents",
       "Multimodal Agents (VLM)",
       "Evaluation / Benchmarks (Agents)"
     ],
-    "finished_at": "2026-12-03T15:58:39.373470+00:00",
-    "new_papers": 3475,
-    "status": "failed",
-    "succeeded_topics": []
+    "finished_at": "2026-12-04T13:47:44.946608+00:00",
+    "new_papers": 200,
+    "status": "partial",
+    "succeeded_topics": [
+      "Multi-Agent / Collaboration",
+      "Web / Search / Browsing Agents",
+      "GUI / Computer Use Agents"
+    ]
   },
   "last_success_at": "2026-10-20T13:16:49.327991+00:00",
   "topics": {
     "Evaluation / Benchmarks (Agents)": {
       "covered_through": "2026-12-01",
-      "last_error": "Evaluation / Benchmarks (Agents): per-topic cap reached; next run resumes saved offset",
+      "last_error": "harvest time budget reached",
       "last_success_at": "2026-12-01T03:52:48.612329+00:00",
       "papers": 257,
       "pending": {
@@ -32,14 +33,13 @@
       }
     },
     "GUI / Computer Use Agents": {
-      "covered_through": "2026-12-02",
-      "last_error": "GUI / Computer Use Agents: recovery window complete; next run fetches remaining recent days",
-      "last_success_at": "2026-12-01T03:52:28.636813+00:00",
-      "papers": 23
+      "covered_through": "2026-12-04",
+      "last_success_at": "2026-12-04T13:47:10.623969+00:00",
+      "papers": 124
     },
     "LLM (General)": {
       "covered_through": "2026-10-20",
-      "last_error": "arXiv transient response after 3 attempts: 500",
+      "last_error": "arXiv transient response after 3 attempts: 429",
       "last_success_at": "2026-10-20T13:05:49.707503+00:00",
       "papers": 602,
       "pending": {
@@ -51,45 +51,73 @@
     },
     "LLM Agents (Core)": {
       "covered_through": "2026-12-02",
-      "last_error": "LLM Agents (Core): recovery window complete; next run fetches remaining recent days",
+      "last_error": "arXiv transient response after 3 attempts: 429",
       "last_success_at": "2026-12-01T03:51:55.547912+00:00",
-      "papers": 94
+      "papers": 94,
+      "pending": {
+        "end": "2026-12-04",
+        "offset": 0,
+        "query": "(\"LLM Agent\" OR LLM-Agent OR \"Language Agent\" OR \"Language Agents\" OR Agentic OR Agent OR \"Agent Framework\" OR \"Agent System\" OR \"Agent Systems\" OR \"Autonomous Agent\" OR \"Autonomous Agents\")",
+        "start": "2026-12-01"
+      }
     },
     "LLM Reasoning & Planning": {
       "covered_through": "2026-12-02",
-      "last_error": "LLM Reasoning & Planning: recovery window complete; next run fetches remaining recent days",
+      "last_error": "arXiv transient response after 3 attempts: 503",
       "last_success_at": "2026-12-01T03:51:48.489630+00:00",
-      "papers": 162
+      "papers": 162,
+      "pending": {
+        "end": "2026-12-04",
+        "offset": 0,
+        "query": "(Reasoning OR Chain-of-Thought OR CoT OR Tree-of-Thought OR ToT OR Self-Consistency OR Planning OR \"Task Planning\" OR Reflection OR Verifier OR \"Process Reward Model\" OR PRM)",
+        "start": "2026-12-01"
+      }
     },
     "Multi-Agent / Collaboration": {
-      "covered_through": "2026-12-02",
-      "last_error": "Multi-Agent / Collaboration: recovery window complete; next run fetches remaining recent days",
-      "last_success_at": "2026-12-01T03:52:16.957623+00:00",
-      "papers": 33
+      "covered_through": "2026-12-04",
+      "last_success_at": "2026-12-04T13:46:42.495914+00:00",
+      "papers": 179
     },
     "Multimodal Agents (VLM)": {
       "covered_through": "2026-12-02",
-      "last_error": "Multimodal Agents (VLM): recovery window complete; next run fetches remaining recent days",
+      "last_error": "source cooldown exceeds remaining budget",
       "last_success_at": "2026-12-01T03:52:37.101995+00:00",
-      "papers": 122
+      "papers": 122,
+      "pending": {
+        "end": "2026-12-04",
+        "offset": 0,
+        "query": "(Multimodal OR Vision-Language OR \"Vision Language\" OR VLM OR LMM OR Embodied OR Robotics OR Robot OR Navigation OR Manipulation)",
+        "start": "2026-12-01"
+      }
     },
     "RAG / Memory / Long Context for Agents": {
       "covered_through": "2026-12-02",
-      "last_error": "RAG / Memory / Long Context for Agents: recovery window complete; next run fetches remaining recent days",
+      "last_error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=60)",
       "last_success_at": "2026-12-01T03:52:11.223777+00:00",
-      "papers": 68
+      "papers": 68,
+      "pending": {
+        "end": "2026-12-04",
+        "offset": 0,
+        "query": "(RAG OR Retrieval-Augmented OR \"Retrieval Augmented\" OR Retrieval OR Memory OR \"Long Context\" OR \"Context Window\" OR \"Vector Database\" OR \"Knowledge Base\" OR \"Tool Memory\")",
+        "start": "2026-12-01"
+      }
     },
     "Tool Use & Function Calling": {
       "covered_through": "2026-12-02",
-      "last_error": "Tool Use & Function Calling: recovery window complete; next run fetches remaining recent days",
+      "last_error": "arXiv transient response after 3 attempts: 429",
       "last_success_at": "2026-12-01T03:52:04.186794+00:00",
-      "papers": 54
+      "papers": 54,
+      "pending": {
+        "end": "2026-12-04",
+        "offset": 0,
+        "query": "(\"Tool Use\" OR Tool-Use OR Toolformer OR \"Function Calling\" OR Function-Calling OR \"API Calling\" OR \"API Call\" OR Tools OR \"External Tools\" OR \"Program of Thoughts\" OR PoT OR ReAct OR MRKL)",
+        "start": "2026-12-01"
+      }
     },
     "Web / Search / Browsing Agents": {
-      "covered_through": "2026-12-02",
-      "last_error": "Web / Search / Browsing Agents: recovery window complete; next run fetches remaining recent days",
-      "last_success_at": "2026-12-01T03:52:22.901582+00:00",
-      "papers": 33
+      "covered_through": "2026-12-04",
+      "last_success_at": "2026-12-04T13:46:57.925323+00:00",
+      "papers": 327
     }
   }
 }
