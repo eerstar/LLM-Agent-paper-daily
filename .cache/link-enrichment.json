@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 862,
-    "elapsed_seconds": 96.313,
-    "finished_at": 1796276246.6426544,
+    "deferred": 871,
+    "elapsed_seconds": 96.025,
+    "finished_at": 1796365356.6966012,
     "found": 3,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 3
+    "updated_rows": 10
   },
-  "next_request_at": 1796276248.7346966,
+  "next_request_at": 1796365358.7872608,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -10264,6 +10264,246 @@
       "last_attempt": 1796276246.3377526,
       "result": null,
       "retry_after": 1798868246.6346939,
+      "status": "not_found"
+    },
+    "2602.23963": {
+      "last_attempt": 1796365262.2503572,
+      "result": "https://github.com/faicaiwawa/SpikeTrack",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.23964": {
+      "last_attempt": 1796365264.7595968,
+      "result": null,
+      "retry_after": 1798957265.1358745,
+      "status": "not_found"
+    },
+    "2602.23972": {
+      "last_attempt": 1796365267.2359908,
+      "result": null,
+      "retry_after": 1798957267.5472813,
+      "status": "not_found"
+    },
+    "2602.23974": {
+      "last_attempt": 1796365269.6473694,
+      "result": null,
+      "retry_after": 1798957269.9055688,
+      "status": "not_found"
+    },
+    "2602.23975": {
+      "last_attempt": 1796365272.0056798,
+      "result": null,
+      "retry_after": 1798957272.279433,
+      "status": "not_found"
+    },
+    "2602.23976": {
+      "last_attempt": 1796365274.379545,
+      "result": null,
+      "retry_after": 1798957275.0862377,
+      "status": "not_found"
+    },
+    "2602.23977": {
+      "last_attempt": 1796365277.1863692,
+      "result": null,
+      "retry_after": 1798957277.5941296,
+      "status": "not_found"
+    },
+    "2602.23978": {
+      "last_attempt": 1796365279.694259,
+      "result": null,
+      "retry_after": 1798957279.9266493,
+      "status": "not_found"
+    },
+    "2602.23979": {
+      "last_attempt": 1796365282.0267758,
+      "result": null,
+      "retry_after": 1798957282.3583803,
+      "status": "not_found"
+    },
+    "2602.23980": {
+      "last_attempt": 1796365284.458491,
+      "result": null,
+      "retry_after": 1798957284.8213365,
+      "status": "not_found"
+    },
+    "2602.23982": {
+      "last_attempt": 1796365286.9214668,
+      "result": null,
+      "retry_after": 1798957287.1780221,
+      "status": "not_found"
+    },
+    "2602.23984": {
+      "last_attempt": 1796365289.278169,
+      "result": null,
+      "retry_after": 1798957289.527044,
+      "status": "not_found"
+    },
+    "2602.23985": {
+      "last_attempt": 1796365291.6271546,
+      "result": null,
+      "retry_after": 1798957291.8934345,
+      "status": "not_found"
+    },
+    "2602.23988": {
+      "last_attempt": 1796365293.9935558,
+      "result": null,
+      "retry_after": 1798957294.2456408,
+      "status": "not_found"
+    },
+    "2602.23991": {
+      "last_attempt": 1796365296.3457496,
+      "result": null,
+      "retry_after": 1798957296.602791,
+      "status": "not_found"
+    },
+    "2602.23994": {
+      "last_attempt": 1796365298.7029042,
+      "result": null,
+      "retry_after": 1798957298.9957986,
+      "status": "not_found"
+    },
+    "2602.23997": {
+      "last_attempt": 1796365301.0959141,
+      "result": null,
+      "retry_after": 1798957301.3842578,
+      "status": "not_found"
+    },
+    "2602.23999": {
+      "last_attempt": 1796365303.484369,
+      "result": null,
+      "retry_after": 1798957303.7221653,
+      "status": "not_found"
+    },
+    "2602.24009": {
+      "last_attempt": 1796365305.8222795,
+      "result": null,
+      "retry_after": 1798957306.125141,
+      "status": "not_found"
+    },
+    "2602.24011": {
+      "last_attempt": 1796365308.225268,
+      "result": null,
+      "retry_after": 1798957308.5988483,
+      "status": "not_found"
+    },
+    "2602.24014": {
+      "last_attempt": 1796365310.69898,
+      "result": "https://github.com/namin-an/DeBiasLens",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.24024": {
+      "last_attempt": 1796365313.3061626,
+      "result": null,
+      "retry_after": 1798957313.5860908,
+      "status": "not_found"
+    },
+    "2602.24027": {
+      "last_attempt": 1796365315.6862173,
+      "result": null,
+      "retry_after": 1798957315.9622555,
+      "status": "not_found"
+    },
+    "2602.24030": {
+      "last_attempt": 1796365318.062403,
+      "result": "https://github.com/SJTU-ViSYS-team/CRL-Drone-Racing",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.24037": {
+      "last_attempt": 1796365320.5066717,
+      "result": null,
+      "retry_after": 1798957320.735794,
+      "status": "not_found"
+    },
+    "2602.24039": {
+      "last_attempt": 1796365322.8359225,
+      "result": null,
+      "retry_after": 1798957323.0729456,
+      "status": "not_found"
+    },
+    "2602.24041": {
+      "last_attempt": 1796365325.1730719,
+      "result": null,
+      "retry_after": 1798957325.524093,
+      "status": "not_found"
+    },
+    "2602.24044": {
+      "last_attempt": 1796365327.6241863,
+      "result": null,
+      "retry_after": 1798957327.985252,
+      "status": "not_found"
+    },
+    "2602.24059": {
+      "last_attempt": 1796365330.0853667,
+      "result": null,
+      "retry_after": 1798957330.4592686,
+      "status": "not_found"
+    },
+    "2602.24066": {
+      "last_attempt": 1796365332.5594006,
+      "result": null,
+      "retry_after": 1798957332.8327978,
+      "status": "not_found"
+    },
+    "2602.24067": {
+      "last_attempt": 1796365334.9329093,
+      "result": null,
+      "retry_after": 1798957335.195232,
+      "status": "not_found"
+    },
+    "2602.24068": {
+      "last_attempt": 1796365337.2953742,
+      "result": null,
+      "retry_after": 1798957337.6149087,
+      "status": "not_found"
+    },
+    "2602.24073": {
+      "last_attempt": 1796365339.715032,
+      "result": null,
+      "retry_after": 1798957339.96267,
+      "status": "not_found"
+    },
+    "2602.24074": {
+      "last_attempt": 1796365342.0627944,
+      "result": null,
+      "retry_after": 1798957342.3145838,
+      "status": "not_found"
+    },
+    "2602.24080": {
+      "last_attempt": 1796365344.4146898,
+      "result": null,
+      "retry_after": 1798957344.649607,
+      "status": "not_found"
+    },
+    "2602.24081": {
+      "last_attempt": 1796365346.7497196,
+      "result": null,
+      "retry_after": 1798957347.0065918,
+      "status": "not_found"
+    },
+    "2602.24082": {
+      "last_attempt": 1796365349.1067204,
+      "result": null,
+      "retry_after": 1798957349.3401597,
+      "status": "not_found"
+    },
+    "2602.24085": {
+      "last_attempt": 1796365351.440284,
+      "result": null,
+      "retry_after": 1798957351.6990352,
+      "status": "not_found"
+    },
+    "2602.24089": {
+      "last_attempt": 1796365353.7991562,
+      "result": null,
+      "retry_after": 1798957354.0040622,
+      "status": "not_found"
+    },
+    "2602.24096": {
+      "last_attempt": 1796365356.1041574,
+      "result": null,
+      "retry_after": 1798957356.6872587,
       "status": "not_found"
     }
   },

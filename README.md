@@ -6,7 +6,7 @@
 
 [Pipeline operation and recovery](https://github.com/eerstar/LLM-Agent-paper-daily/blob/main/docs/operations.md)
 
-## Updated on 2026-12-03
+## Updated on 2026-12-04
 
 ## Agent
 
@@ -12882,7 +12882,7 @@
 |**2026-10-27**|**GARDEN: Generalist Autonomous Reward Design Through Evidence Navigation for Cooperative Multi-Agent Reinforcement Learning**|Dogan Urgun et.al.|[2610.37926](https://arxiv.org/abs/2610.37926)|**[link](https://github.com/DoganUrgun/GARDEN)**|null|
 |**2026-10-27**|**FAD-KV: Adaptive Dictionary KV Caching for Efficient Reasoning Decoding**|Yuxuan Zhu et.al.|[2610.37921](https://arxiv.org/abs/2610.37921)|null|null|
 |**2026-10-27**|**SciGame: Let Agents Play the Scientific Discovery Games in the Real and Counterfactual World**|Yusheng Zhao et.al.|[2610.37919](https://arxiv.org/abs/2610.37919)|null|null|
-|**2026-10-27**|**Venus-DefakerOne2: A Vision-Forensics Foundation Model with Broader Coverage**|Chenfan Qu et.al.|[2610.37918](https://arxiv.org/abs/2610.37918)|null|null|
+|**2026-10-27**|**Venus-DefakerOne2: A Vision-Forensics Foundation Model with Broader Coverage**|Chenfan Qu et.al.|[2610.37918](https://arxiv.org/abs/2610.37918)|**[link](https://github.com/inclusionAI/DefakerOne2)**|null|
 |**2026-10-27**|**What Actually Matters? A Paired Evaluation of Inference Settings for $π_{0.5}$ on BEHAVIOR-1K**|Ruben Hammele et.al.|[2610.37917](https://arxiv.org/abs/2610.37917)|null|null|
 |**2026-10-27**|**Beyond Utterance-Level Speaker Similarity: Perception-Aligned Segmental Evaluation of Accent in Speech Generation**|Jinzuomu Zhong et.al.|[2610.37912](https://arxiv.org/abs/2610.37912)|null|null|
 |**2026-10-27**|**Generative modeling for fusion: a large-scale benchmark of stellarator fast-ion simulations**|Misha Padidar et.al.|[2610.37910](https://arxiv.org/abs/2610.37910)|null|null|
@@ -13230,7 +13230,7 @@
 |**2026-10-27**|**Rethinking Channel Estimation for Fluid Antenna Systems: A Physics-Informed Operator Learning**|Zixin Wang et.al.|[2610.36787](https://arxiv.org/abs/2610.36787)|null|null|
 |**2026-10-27**|**OmniGlimpse: Asymmetric Identity Memory for Online Multi-View Tracking**|Rangya Zhang et.al.|[2610.36785](https://arxiv.org/abs/2610.36785)|null|null|
 |**2026-10-27**|**Sensitivity of RMS Delay Spread Estimation to Power Delay Profile Thresholding in Time-Varying Channels at 33 GHz**|Jarosław Wojtuń et.al.|[2610.36783](https://arxiv.org/abs/2610.36783)|null|null|
-|**2026-10-27**|**S3-S2ST: Semantically Supervised Streaming Speech-to-Speech Translation**|Yuxiang Zhao et.al.|[2610.36777](https://arxiv.org/abs/2610.36777)|null|null|
+|**2026-10-27**|**S3-S2ST: Semantically Supervised Streaming Speech-to-Speech Translation**|Yuxiang Zhao et.al.|[2610.36777](https://arxiv.org/abs/2610.36777)|**[link](https://github.com/zhaoyx239/S3-S2ST)**|null|
 |**2026-10-27**|**Dependency Graphs of Mathematical Arguments: Representation, Structural Measurement, and Proof Review**|Eunji Park et.al.|[2610.36776](https://arxiv.org/abs/2610.36776)|null|null|
 |**2026-10-27**|**Batching the Reflective Optimization Loop: Parallel Proposals Make GEPA Faster and Better**|Jialin Zhang et.al.|[2610.36774](https://arxiv.org/abs/2610.36774)|**[link](https://github.com/gepa-ai/gepa)**|null|
 |**2026-10-27**|**Bayesian Treed Vecchia Gaussian Process Emulation via Sequential Monte Carlo**|Cong Ye et.al.|[2610.36770](https://arxiv.org/abs/2610.36770)|null|null|
@@ -59167,7 +59167,7 @@
 |**2026-10-28**|**V-CAPE: Visual Consistency Assessment for Product Image Editing**|Iaroslav Melekhov et.al.|[2610.38611](https://arxiv.org/abs/2610.38611)|null|null|
 |**2026-10-28**|**Repairs for Whom? Evaluator-Executor Mismatch in Selecting Repairs for Failed LLM Agents**|Yijun Liao et.al.|[2610.38610](https://arxiv.org/abs/2610.38610)|null|null|
 |**2026-10-28**|**Swimming versus Screening: How Activity Reshapes the Ionic Cloud of a Charged Particle**|Tanmoy Chakraborty et.al.|[2610.38594](https://arxiv.org/abs/2610.38594)|null|null|
-|**2026-10-28**|**SpectralTF-MAE: A Pre-trained Spectral Foundation Model for Tokamak Fusion Plasma Diagnostics**|Xiao Wang et.al.|[2610.38593](https://arxiv.org/abs/2610.38593)|null|null|
+|**2026-10-28**|**SpectralTF-MAE: A Pre-trained Spectral Foundation Model for Tokamak Fusion Plasma Diagnostics**|Xiao Wang et.al.|[2610.38593](https://arxiv.org/abs/2610.38593)|**[link](https://github.com/Event-AHU/OpenFusion)**|null|
 |**2026-10-28**|**RoSAMDepth: Robust Self-supervised Depth Estimation Leveraging Segment Anything Model**|Xuanang Gao et.al.|[2610.38587](https://arxiv.org/abs/2610.38587)|**[link](https://github.com/xagao/RoSAMDepth)**|null|
 |**2026-10-28**|**Session-Bound Behavioral Watermarking for Autonomous LLM Agents**|Md Facklasur Rahaman et.al.|[2610.38579](https://arxiv.org/abs/2610.38579)|null|null|
 |**2026-10-28**|**CALM: Conflict-Aware Lifecycle Memory Governance for Long-Horizon Language Agents**|Chang Li et.al.|[2610.38573](https://arxiv.org/abs/2610.38573)|null|null|
@@ -59468,7 +59468,7 @@
 |**2026-10-27**|**Static Multipath Suppression in Power Delay Profile of Time-Varying Channel at 28 GHz**|Jarosław Wojtuń et.al.|[2610.36792](https://arxiv.org/abs/2610.36792)|null|null|
 |**2026-10-27**|**OmniGlimpse: Asymmetric Identity Memory for Online Multi-View Tracking**|Rangya Zhang et.al.|[2610.36785](https://arxiv.org/abs/2610.36785)|null|null|
 |**2026-10-27**|**Existence of a third self-similar solution of the Yang--Mills equation in high odd dimensions**|Piotr Bizoń et.al.|[2610.36784](https://arxiv.org/abs/2610.36784)|null|null|
-|**2026-10-27**|**S3-S2ST: Semantically Supervised Streaming Speech-to-Speech Translation**|Yuxiang Zhao et.al.|[2610.36777](https://arxiv.org/abs/2610.36777)|null|null|
+|**2026-10-27**|**S3-S2ST: Semantically Supervised Streaming Speech-to-Speech Translation**|Yuxiang Zhao et.al.|[2610.36777](https://arxiv.org/abs/2610.36777)|**[link](https://github.com/zhaoyx239/S3-S2ST)**|null|
 |**2026-10-27**|**Batching the Reflective Optimization Loop: Parallel Proposals Make GEPA Faster and Better**|Jialin Zhang et.al.|[2610.36774](https://arxiv.org/abs/2610.36774)|**[link](https://github.com/gepa-ai/gepa)**|null|
 |**2026-10-27**|**Verifying Control Invariance of H-Polytopes is coNP-Complete**|Mario Eduardo Villanueva et.al.|[2610.36773](https://arxiv.org/abs/2610.36773)|null|null|
 |**2026-10-27**|**Testing the Gaussian Ansatz for TMD PDFs Through CMS Measurements**|Shuailiang Yang et.al.|[2610.36772](https://arxiv.org/abs/2610.36772)|null|null|
@@ -79362,7 +79362,7 @@
 |**2026-10-27**|**Statistical Detectability of Coordination**|Letizia Iannucci et.al.|[2610.37970](https://arxiv.org/abs/2610.37970)|null|null|
 |**2026-10-27**|**3D Occupancy-Language Fields from mmWave Radar**|Haowen Lai et.al.|[2610.37929](https://arxiv.org/abs/2610.37929)|null|null|
 |**2026-10-27**|**GARDEN: Generalist Autonomous Reward Design Through Evidence Navigation for Cooperative Multi-Agent Reinforcement Learning**|Dogan Urgun et.al.|[2610.37926](https://arxiv.org/abs/2610.37926)|**[link](https://github.com/DoganUrgun/GARDEN)**|null|
-|**2026-10-27**|**Venus-DefakerOne2: A Vision-Forensics Foundation Model with Broader Coverage**|Chenfan Qu et.al.|[2610.37918](https://arxiv.org/abs/2610.37918)|null|null|
+|**2026-10-27**|**Venus-DefakerOne2: A Vision-Forensics Foundation Model with Broader Coverage**|Chenfan Qu et.al.|[2610.37918](https://arxiv.org/abs/2610.37918)|**[link](https://github.com/inclusionAI/DefakerOne2)**|null|
 |**2026-10-27**|**What Actually Matters? A Paired Evaluation of Inference Settings for $π_{0.5}$ on BEHAVIOR-1K**|Ruben Hammele et.al.|[2610.37917](https://arxiv.org/abs/2610.37917)|null|null|
 |**2026-10-27**|**Grounding Long Financial Text with Semantically-Enriched Tables via Multimodal Learning**|Xiaoyu Hu et.al.|[2610.37913](https://arxiv.org/abs/2610.37913)|null|null|
 |**2026-10-27**|**When More Planning Hurts: Learned Planners for World Models**|Josef Chen et.al.|[2610.37891](https://arxiv.org/abs/2610.37891)|null|null|
@@ -85726,10 +85726,10 @@
 |**2026-02-27**|**DiffusionHarmonizer: Bridging Neural Reconstruction and Photorealistic Simulation with Online Diffusion Enhancer**|Yuxuan Zhang et.al.|[2602.24096](http://arxiv.org/abs/2602.24096)|null|null|
 |**2026-02-27**|**Quant Experts: Token-aware Adaptive Error Reconstruction with Mixture of Experts for Large Vision-Language Models Quantization**|Chenwei Jia et.al.|[2602.24059](http://arxiv.org/abs/2602.24059)|null|null|
 |**2026-02-27**|**Look Carefully: Adaptive Visual Reinforcements in Multimodal Large Language Models for Hallucination Mitigation**|Xingyu Zhu et.al.|[2602.24041](http://arxiv.org/abs/2602.24041)|null|null|
-|**2026-02-27**|**Curriculum Reinforcement Learning for Quadrotor Racing with Random Obstacles**|Fangyu Sun et.al.|[2602.24030](http://arxiv.org/abs/2602.24030)|null|null|
+|**2026-02-27**|**Curriculum Reinforcement Learning for Quadrotor Racing with Random Obstacles**|Fangyu Sun et.al.|[2602.24030](http://arxiv.org/abs/2602.24030)|**[link](https://github.com/SJTU-ViSYS-team/CRL-Drone-Racing)**|null|
 |**2026-02-27**|**GuardAlign: Test-time Safety Alignment in Multimodal Large Language Models**|Xingyu Zhu et.al.|[2602.24027](http://arxiv.org/abs/2602.24027)|null|null|
 |**2026-02-27**|**Breaking the Illusion of Artificial Consensus: Clone-Robust Weighting for Arbitrary Metric Spaces**|Damien Berriaud et.al.|[2602.24024](http://arxiv.org/abs/2602.24024)|null|null|
-|**2026-02-27**|**Interpretable Debiasing of Vision-Language Models for Social Fairness**|Na Min An et.al.|[2602.24014](http://arxiv.org/abs/2602.24014)|null|null|
+|**2026-02-27**|**Interpretable Debiasing of Vision-Language Models for Social Fairness**|Na Min An et.al.|[2602.24014](http://arxiv.org/abs/2602.24014)|**[link](https://github.com/namin-an/DeBiasLens)**|null|
 |**2026-02-27**|**Autonomous Inspection of Power Line Insulators with UAV on an Unmapped Transmission Tower**|Václav Riss et.al.|[2602.24011](http://arxiv.org/abs/2602.24011)|null|null|
 |**2026-02-27**|**MINT: Multimodal Imaging-to-Speech Knowledge Transfer for Early Alzheimer's Screening**|Vrushank Ahire et.al.|[2602.23994](http://arxiv.org/abs/2602.23994)|null|null|
 |**2026-02-27**|**Information bound on navigation speed in smart active matter**|Kristian Stølevik Olsen et.al.|[2602.23988](http://arxiv.org/abs/2602.23988)|null|null|
@@ -89981,7 +89981,7 @@
 |**2026-10-28**|**ParaTTT: Parallelizing Test-Time Training Layers with Deep Memories**|Noel Loo et.al.|[2610.38255](https://arxiv.org/abs/2610.38255)|**[link](https://github.com/ntumm120/paraTTT)**|null|
 |**2026-10-28**|**MATCH: Execution-Aware Hierarchical Reinforcement Learning for Vision-and-Language Navigation in Continuous Environment**|Shuhao Ye et.al.|[2610.38248](https://arxiv.org/abs/2610.38248)|null|null|
 |**2026-10-28**|**The Endgame of FSDP Communication: Layout-Aware Collectives on Copy Engines, RDMA, and NVSwitch**|Zejian Wang et.al.|[2610.38228](https://arxiv.org/abs/2610.38228)|null|null|
-|**2026-10-28**|**GAAC: Lossless KV Compression for Bandwidth-Efficient LLM Inference on Personal Devices**|Yipin Guo et.al.|[2610.38210](https://arxiv.org/abs/2610.38210)|null|null|
+|**2026-10-28**|**GAAC: Lossless KV Compression for Bandwidth-Efficient LLM Inference on Personal Devices**|Yipin Guo et.al.|[2610.38210](https://arxiv.org/abs/2610.38210)|**[link](https://github.com/Intelligent-Microsystems-Lab/GAAC)**|null|
 |**2026-10-28**|**Is it my preference? Role Grounding Attack against Agent's Memory via Social Interaction**|Haoran Bu et.al.|[2610.38209](https://arxiv.org/abs/2610.38209)|null|null|
 |**2026-10-28**|**Two Birds with One Stone: Skill-Augmented Generation via Unified Retrieval and Utilization**|Zihan Luo et.al.|[2610.38204](https://arxiv.org/abs/2610.38204)|null|null|
 |**2026-10-28**|**GearUp: DAG-aware Acceleration for Serverless Inference Serving via Slack-guided Pre-loading**|Qi Qi et.al.|[2610.38196](https://arxiv.org/abs/2610.38196)|null|null|
@@ -95681,7 +95681,7 @@
 |**2026-02-27**|**Robust Aggregation for Federated Sequential Recommendation with Sparse and Poisoned Data**|Minh Hieu Nguyen et.al.|[2602.23982](http://arxiv.org/abs/2602.23982)|null|null|
 |**2026-02-27**|**Towards Efficient and Generalizable Retrieval: Adaptive Semantic Quantization and Residual Knowledge Transfer**|Huimu Wang et.al.|[2602.23978](http://arxiv.org/abs/2602.23978)|null|null|
 |**2026-02-27**|**RAD-DPO: Robust Adaptive Denoising Direct Preference Optimization for Generative Retrieval in E-commerce**|Zhiguo Chen et.al.|[2602.23964](http://arxiv.org/abs/2602.23964)|null|null|
-|**2026-02-27**|**SpikeTrack: A Spike-driven Framework for Efficient Visual Tracking**|Qiuyang Zhang et.al.|[2602.23963](http://arxiv.org/abs/2602.23963)|null|**[link](https://huggingface.co/facaiwawa/SpikeTrack)**|
+|**2026-02-27**|**SpikeTrack: A Spike-driven Framework for Efficient Visual Tracking**|Qiuyang Zhang et.al.|[2602.23963](http://arxiv.org/abs/2602.23963)|**[link](https://github.com/faicaiwawa/SpikeTrack)**|**[link](https://huggingface.co/facaiwawa/SpikeTrack)**|
 |**2026-02-26**|**VGG-T$^3$: Offline Feed-Forward 3D Reconstruction at Scale**|Sven Elflein et.al.|[2602.23361](http://arxiv.org/abs/2602.23361)|null|null|
 |**2026-02-26**|**FlashOptim: Optimizers for Memory Efficient Training**|Jose Javier Gonzalez Ortiz et.al.|[2602.23349](http://arxiv.org/abs/2602.23349)|null|null|
 |**2026-02-26**|**AlayaLaser: Efficient Index Layout and Search Strategy for Large-scale High-dimensional Vector Similarity Search**|Weijian Chen et.al.|[2602.23342](http://arxiv.org/abs/2602.23342)|null|null|
@@ -103435,7 +103435,7 @@
 |**2026-02-27**|**Artificial Agency Program: Curiosity, compression, and communication in agents**|Richard Csaky et.al.|[2602.24100](http://arxiv.org/abs/2602.24100)|null|null|
 |**2026-02-27**|**Human or Machine? A Preliminary Turing Test for Speech-to-Speech Interaction**|Xiang Li et.al.|[2602.24080](http://arxiv.org/abs/2602.24080)|null|null|
 |**2026-02-27**|**Degree heterogeneity shapes escape mechanisms in networks of diffusively coupled bistable elements**|Hidemasa Ishii et.al.|[2602.24039](http://arxiv.org/abs/2602.24039)|null|null|
-|**2026-02-27**|**Interpretable Debiasing of Vision-Language Models for Social Fairness**|Na Min An et.al.|[2602.24014](http://arxiv.org/abs/2602.24014)|null|null|
+|**2026-02-27**|**Interpretable Debiasing of Vision-Language Models for Social Fairness**|Na Min An et.al.|[2602.24014](http://arxiv.org/abs/2602.24014)|**[link](https://github.com/namin-an/DeBiasLens)**|null|
 |**2026-02-27**|**Particle Dobble -- Exploring the Particle Zoo**|Lukas Mientus et.al.|[2602.23955](http://arxiv.org/abs/2602.23955)|null|null|
 |**2026-02-27**|**HotelQuEST: Balancing Quality and Efficiency in Agentic Search**|Guy Hadad et.al.|[2602.23949](http://arxiv.org/abs/2602.23949)|null|null|
 |**2026-02-27**|**High-Modularity Graph Partitioning Through NLP Techniques and Maximal Clique Enumeration**|Marco D'Elia et.al.|[2602.23948](http://arxiv.org/abs/2602.23948)|null|null|
