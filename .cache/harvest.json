@@ -1,30 +1,29 @@
 {
   "last_run": {
     "failed_topics": [
-      "LLM (General)",
+      "LLM (General)"
+    ],
+    "finished_at": "2026-12-05T21:19:22.781206+00:00",
+    "new_papers": 315,
+    "status": "partial",
+    "succeeded_topics": [
       "LLM Reasoning & Planning",
       "LLM Agents (Core)",
       "Tool Use & Function Calling",
       "RAG / Memory / Long Context for Agents",
-      "Multimodal Agents (VLM)",
-      "Evaluation / Benchmarks (Agents)"
-    ],
-    "finished_at": "2026-12-05T09:05:49.990160+00:00",
-    "new_papers": 900,
-    "status": "partial",
-    "succeeded_topics": [
       "Multi-Agent / Collaboration",
       "Web / Search / Browsing Agents",
-      "GUI / Computer Use Agents"
+      "GUI / Computer Use Agents",
+      "Multimodal Agents (VLM)",
+      "Evaluation / Benchmarks (Agents)"
     ]
   },
   "last_success_at": "2026-10-20T13:16:49.327991+00:00",
   "topics": {
     "Evaluation / Benchmarks (Agents)": {
-      "covered_through": "2026-12-02",
-      "last_error": "Evaluation / Benchmarks (Agents): recovery window complete; next run fetches remaining recent days",
-      "last_success_at": "2026-12-01T03:52:48.612329+00:00",
-      "papers": 257
+      "covered_through": "2026-12-05",
+      "last_success_at": "2026-12-05T21:19:21.785428+00:00",
+      "papers": 1062
     },
     "GUI / Computer Use Agents": {
       "covered_through": "2026-12-05",
@@ -32,28 +31,20 @@
       "papers": 66
     },
     "LLM (General)": {
-      "covered_through": "2026-10-20",
-      "last_error": "arXiv transient response after 3 attempts: 500",
+      "covered_through": "2026-10-29",
+      "last_error": "LLM (General): recovery window complete; next run fetches remaining recent days",
       "last_success_at": "2026-10-20T13:05:49.707503+00:00",
-      "papers": 602,
-      "pending": {
-        "end": "2026-10-29",
-        "offset": 2500,
-        "query": "(LLM OR LLMs OR \"Large Language Model\" OR \"Large Language Models\" OR \"Large-Language Model\" OR \"Large-Language Models\" OR \"Language Model\" OR \"Language Models\" OR \"Foundation Model\" OR \"Foundation Models\" OR \"Instruction Tuning\" OR Instruct OR SFT OR RLHF OR DPO OR Alignment)",
-        "start": "2026-10-20"
-      }
+      "papers": 602
     },
     "LLM Agents (Core)": {
-      "covered_through": "2026-12-04",
-      "last_error": "LLM Agents (Core): recovery window complete; next run fetches remaining recent days",
-      "last_success_at": "2026-12-01T03:51:55.547912+00:00",
-      "papers": 94
+      "covered_through": "2026-12-05",
+      "last_success_at": "2026-12-05T21:17:59.867425+00:00",
+      "papers": 317
     },
     "LLM Reasoning & Planning": {
-      "covered_through": "2026-12-04",
-      "last_error": "LLM Reasoning & Planning: recovery window complete; next run fetches remaining recent days",
-      "last_success_at": "2026-12-01T03:51:48.489630+00:00",
-      "papers": 162
+      "covered_through": "2026-12-05",
+      "last_success_at": "2026-12-05T21:17:49.299252+00:00",
+      "papers": 615
     },
     "Multi-Agent / Collaboration": {
       "covered_through": "2026-12-05",
@@ -61,22 +52,19 @@
       "papers": 106
     },
     "Multimodal Agents (VLM)": {
-      "covered_through": "2026-12-04",
-      "last_error": "Multimodal Agents (VLM): recovery window complete; next run fetches remaining recent days",
-      "last_success_at": "2026-12-01T03:52:37.101995+00:00",
-      "papers": 122
+      "covered_through": "2026-12-05",
+      "last_success_at": "2026-12-05T21:18:48.605515+00:00",
+      "papers": 478
     },
     "RAG / Memory / Long Context for Agents": {
-      "covered_through": "2026-12-04",
-      "last_error": "RAG / Memory / Long Context for Agents: recovery window complete; next run fetches remaining recent days",
-      "last_success_at": "2026-12-01T03:52:11.223777+00:00",
-      "papers": 68
+      "covered_through": "2026-12-05",
+      "last_success_at": "2026-12-05T21:18:21.224589+00:00",
+      "papers": 309
     },
     "Tool Use & Function Calling": {
-      "covered_through": "2026-12-04",
-      "last_error": "Tool Use & Function Calling: recovery window complete; next run fetches remaining recent days",
-      "last_success_at": "2026-12-01T03:52:04.186794+00:00",
-      "papers": 54
+      "covered_through": "2026-12-05",
+      "last_success_at": "2026-12-05T21:18:10.112043+00:00",
+      "papers": 213
     },
     "Web / Search / Browsing Agents": {
       "covered_through": "2026-12-05",
