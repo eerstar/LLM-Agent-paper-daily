@@ -88940,7 +88940,7 @@ layout: default
 |**2026-02-27**|**Channel Estimation for Beyond Diagonal RIS Exploiting Core Tensor Sparsity**|Daniel Costa Araújo et.al.|[2602.24150](http://arxiv.org/abs/2602.24150)|null|null|
 |**2026-02-27**|**Robust Skills, Brittle Grounding: Diagnosing Restricted Generalization in Vision-Language Action Policies via Multi-Object Picking**|David Emukpere et.al.|[2602.24143](http://arxiv.org/abs/2602.24143)|null|null|
 |**2026-02-27**|**Multimodal Optimal Transport for Unsupervised Temporal Segmentation in Surgical Robotics**|Omar Mohamed et.al.|[2602.24138](http://arxiv.org/abs/2602.24138)|null|null|
-|**2026-02-27**|**AgenticOCR: Parsing Only What You Need for Efficient Retrieval-Augmented Generation**|Zhengren Wang et.al.|[2602.24134](http://arxiv.org/abs/2602.24134)|null|null|
+|**2026-02-27**|**AgenticOCR: Parsing Only What You Need for Efficient Retrieval-Augmented Generation**|Zhengren Wang et.al.|[2602.24134](http://arxiv.org/abs/2602.24134)|**[link](https://github.com/opendatalab/AgenticOCR)**|null|
 |**2026-02-27**|**Planning from Observation and Interaction**|Tyler Han et.al.|[2602.24121](http://arxiv.org/abs/2602.24121)|null|null|
 |**2026-02-27**|**Toward Guarantees for Clinical Reasoning in Vision Language Models via Formal Verification**|Vikash Singh et.al.|[2602.24111](http://arxiv.org/abs/2602.24111)|null|null|
 |**2026-02-27**|**Geometry-based pneumatic actuators for soft robotics**|Rui Chen et.al.|[2602.24104](http://arxiv.org/abs/2602.24104)|null|null|
@@ -99194,7 +99194,7 @@ layout: default
 |**2026-02-27**|**Effective Three-Boson Interactions using a Separable Potential**|Corinne Beckers et.al.|[2602.24226](http://arxiv.org/abs/2602.24226)|null|null|
 |**2026-02-27**|**Current pulse generator: A circuit for programming RRAM in current mode**|Bojian Zhang et.al.|[2602.24163](http://arxiv.org/abs/2602.24163)|null|null|
 |**2026-02-27**|**Fixed Anchors Are Not Enough: Dynamic Retrieval and Persistent Homology for Dataset Distillation**|Muquan Li et.al.|[2602.24144](http://arxiv.org/abs/2602.24144)|null|null|
-|**2026-02-27**|**AgenticOCR: Parsing Only What You Need for Efficient Retrieval-Augmented Generation**|Zhengren Wang et.al.|[2602.24134](http://arxiv.org/abs/2602.24134)|null|null|
+|**2026-02-27**|**AgenticOCR: Parsing Only What You Need for Efficient Retrieval-Augmented Generation**|Zhengren Wang et.al.|[2602.24134](http://arxiv.org/abs/2602.24134)|**[link](https://github.com/opendatalab/AgenticOCR)**|null|
 |**2026-02-27**|**Recommendation Algorithms: A Comparative Study in Movie Domain**|Rohit Chivukula et.al.|[2602.24125](http://arxiv.org/abs/2602.24125)|null|null|
 |**2026-02-27**|**Agentic AI-RAN: Enabling Intent-Driven, Explainable and Self-Evolving Open RAN Intelligence**|Zhizhou He et.al.|[2602.24115](http://arxiv.org/abs/2602.24115)|null|null|
 |**2026-02-27**|**Toward Guarantees for Clinical Reasoning in Vision Language Models via Formal Verification**|Vikash Singh et.al.|[2602.24111](http://arxiv.org/abs/2602.24111)|null|null|
