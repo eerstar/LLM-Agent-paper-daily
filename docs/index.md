@@ -33050,7 +33050,7 @@ layout: default
 |**2026-10-29**|**Raincheck: Deferred Multimodal Prefill for Efficient Multi-Turn MLLM Inference**|Wenjie Huang et.al.|[2610.39562](https://arxiv.org/abs/2610.39562)|null|null|
 |**2026-10-29**|**Non-Zero Radius: The Missing Component of Neural Networks**|Tiansi Dong et.al.|[2610.39559](https://arxiv.org/abs/2610.39559)|null|null|
 |**2026-10-29**|**TabCUQ: Context-Uncertainty Quantification for Tabular Foundation Models**|Yuebei Shi et.al.|[2610.39558](https://arxiv.org/abs/2610.39558)|null|null|
-|**2026-10-29**|**LatentWeave: Test-Time Latent Optimization for Multimodal Reasoning**|Fanci Meng et.al.|[2610.39557](https://arxiv.org/abs/2610.39557)|null|null|
+|**2026-10-29**|**LatentWeave: Test-Time Latent Optimization for Multimodal Reasoning**|Fanci Meng et.al.|[2610.39557](https://arxiv.org/abs/2610.39557)|**[link](https://github.com/jins7/LatentWeave)**|null|
 |**2026-10-29**|**BEACON: Distilled Begin/End-Aware Structured Decoding for Continuous Sign Language Segmentation**|Guohou Zhang et.al.|[2610.39553](https://arxiv.org/abs/2610.39553)|null|null|
 |**2026-10-29**|**Beyond Preference Following: Benchmarking Profile-Query Arbitration in Personalized Text Transformation**|Tenghao Ji et.al.|[2610.39550](https://arxiv.org/abs/2610.39550)|null|null|
 |**2026-10-29**|**Assuring Learning-Enabled Cyber-Physical Systems with Foundation Models: A Neuro-Symbolic Agenda for Testing, Verification, and Runtime Assurance**|Xi Zheng et.al.|[2610.39547](https://arxiv.org/abs/2610.39547)|null|null|
@@ -45711,7 +45711,7 @@ layout: default
 |**2026-02-27**|**Chunk-wise Attention Transducers for Fast and Accurate Streaming Speech-to-Text**|Hainan Xu et.al.|[2602.24245](http://arxiv.org/abs/2602.24245)|null|null|
 |**2026-02-27**|**Principal Component Analysis for ACS/WFC Superbias Temporal Variation**|Alyssa M. Guzman et.al.|[2602.24244](http://arxiv.org/abs/2602.24244)|null|null|
 |**2026-02-27**|**UXSim: Towards a Hybrid User Search Simulation**|Saber Zerhoudi et.al.|[2602.24241](http://arxiv.org/abs/2602.24241)|null|null|
-|**2026-02-27**|**Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Super-Resolution**|Chengyan Deng et.al.|[2602.24240](http://arxiv.org/abs/2602.24240)|null|null|
+|**2026-02-27**|**Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Super-Resolution**|Chengyan Deng et.al.|[2602.24240](http://arxiv.org/abs/2602.24240)|**[link](https://github.com/Blazedengcy/GTASR)**|null|
 |**2026-02-27**|**Time Series Foundation Models as Strong Baselines in Transportation Forecasting: A Large-Scale Benchmark Analysis**|Javier Pulido et.al.|[2602.24238](http://arxiv.org/abs/2602.24238)|null|null|
 |**2026-02-27**|**SafeGen-LLM: Enhancing Safety Generalization in Task Planning for Robotic Systems**|Jialiang Fan et.al.|[2602.24235](http://arxiv.org/abs/2602.24235)|null|null|
 |**2026-02-27**|**A Variational Estimator for $L_p$ Calibration Errors**|Eugène Berta et.al.|[2602.24230](http://arxiv.org/abs/2602.24230)|null|null|
@@ -63595,7 +63595,7 @@ layout: default
 |**2026-10-31**|**Reasoning Across Scales: Learning Challenges and Opportunities for Immersive Technologies in Chip Design Education**|Satya Kamala Immidisetty et.al.|[2611.01361](https://arxiv.org/abs/2611.01361)|null|null|
 |**2026-10-31**|**Logical-Class Diagnostic Layer for Stabilizer Codes and Decoders via Supercharge Structures**|Hai Lin et.al.|[2611.01360](https://arxiv.org/abs/2611.01360)|null|null|
 |**2026-10-31**|**MAPLE: A Multimodal Mobile Agent with Playbook-Learned Experience**|Jun Wang et.al.|[2611.01351](https://arxiv.org/abs/2611.01351)|null|null|
-|**2026-10-31**|**J-Anchor: Defending Against Prefill Attacks via J-Space Selective Refusal Restoration**|Running Yang et.al.|[2611.01342](https://arxiv.org/abs/2611.01342)|null|null|
+|**2026-10-31**|**J-Anchor: Defending Against Prefill Attacks via J-Space Selective Refusal Restoration**|Running Yang et.al.|[2611.01342](https://arxiv.org/abs/2611.01342)|**[link](https://github.com/ubc-tea/J-Anchor)**|null|
 |**2026-10-31**|**Graceful supertrees with at most $2m-\mathrm{diam}(T)$ edges**|Obinna Okechukwu et.al.|[2611.01340](https://arxiv.org/abs/2611.01340)|null|null|
 |**2026-10-31**|**Bilinear Hulls for Support Splitting: Characterization, Optimization, and Applications**|Yusuke Aikawa et.al.|[2611.01337](https://arxiv.org/abs/2611.01337)|null|null|
 |**2026-10-31**|**The Verifier Is Part of the Simulator: Evidence-View Gaming in Agentic Equation Discovery**|Orestis Oikonomou et.al.|[2611.01334](https://arxiv.org/abs/2611.01334)|**[link](https://github.com/oroikono/kagamaya)**|null|
@@ -74143,7 +74143,7 @@ layout: default
 |**2026-02-27**|**Efficient Discovery of Approximate Causal Abstractions via Neural Mechanism Sparsification**|Amir Asiaee et.al.|[2602.24266](http://arxiv.org/abs/2602.24266)|null|null|
 |**2026-02-27**|**From Efficiency to Meaning: Adolescents' Envisioned Role of AI in Health Management**|Jamie Lee et.al.|[2602.24249](http://arxiv.org/abs/2602.24249)|null|null|
 |**2026-02-27**|**UXSim: Towards a Hybrid User Search Simulation**|Saber Zerhoudi et.al.|[2602.24241](http://arxiv.org/abs/2602.24241)|null|null|
-|**2026-02-27**|**Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Super-Resolution**|Chengyan Deng et.al.|[2602.24240](http://arxiv.org/abs/2602.24240)|null|null|
+|**2026-02-27**|**Joint Geometric and Trajectory Consistency Learning for One-Step Real-World Super-Resolution**|Chengyan Deng et.al.|[2602.24240](http://arxiv.org/abs/2602.24240)|**[link](https://github.com/Blazedengcy/GTASR)**|null|
 |**2026-02-27**|**Time Series Foundation Models as Strong Baselines in Transportation Forecasting: A Large-Scale Benchmark Analysis**|Javier Pulido et.al.|[2602.24238](http://arxiv.org/abs/2602.24238)|null|null|
 |**2026-02-27**|**Relativistic Complete Active Space Self-consistent-Field Method with a Hierarchy of Exact Two-Component Hamiltonians**|Xubo Wang et.al.|[2602.24236](http://arxiv.org/abs/2602.24236)|null|null|
 |**2026-02-27**|**SafeGen-LLM: Enhancing Safety Generalization in Task Planning for Robotic Systems**|Jialiang Fan et.al.|[2602.24235](http://arxiv.org/abs/2602.24235)|null|null|
