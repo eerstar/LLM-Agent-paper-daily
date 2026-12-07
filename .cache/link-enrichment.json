@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 871,
-    "elapsed_seconds": 95.665,
-    "finished_at": 1796568172.775762,
-    "found": 1,
+    "deferred": 883,
+    "elapsed_seconds": 96.912,
+    "finished_at": 1796664865.3130739,
+    "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 4
+    "updated_rows": 10
   },
-  "next_request_at": 1796568174.8640776,
+  "next_request_at": 1796664867.406189,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -10984,6 +10984,246 @@
       "last_attempt": 1796568172.524824,
       "result": null,
       "retry_after": 1799160172.7640753,
+      "status": "not_found"
+    },
+    "2602.24264": {
+      "last_attempt": 1796664769.600526,
+      "result": "https://github.com/oshapio/necessary-compositionality",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2602.24265": {
+      "last_attempt": 1796664772.0767252,
+      "result": null,
+      "retry_after": 1799256772.3063133,
+      "status": "not_found"
+    },
+    "2602.24266": {
+      "last_attempt": 1796664774.4064138,
+      "result": null,
+      "retry_after": 1799256774.6584306,
+      "status": "not_found"
+    },
+    "2602.24269": {
+      "last_attempt": 1796664776.7585318,
+      "result": null,
+      "retry_after": 1799256777.0889442,
+      "status": "not_found"
+    },
+    "2602.24270": {
+      "last_attempt": 1796664779.1890435,
+      "result": null,
+      "retry_after": 1799256779.5797422,
+      "status": "not_found"
+    },
+    "2602.24275": {
+      "last_attempt": 1796664781.6798406,
+      "result": null,
+      "retry_after": 1799256782.1027243,
+      "status": "not_found"
+    },
+    "2602.24277": {
+      "last_attempt": 1796664784.2028232,
+      "result": null,
+      "retry_after": 1799256784.638268,
+      "status": "not_found"
+    },
+    "2602.24278": {
+      "last_attempt": 1796664786.7383657,
+      "result": null,
+      "retry_after": 1799256786.9924982,
+      "status": "not_found"
+    },
+    "2602.24281": {
+      "last_attempt": 1796664789.0925953,
+      "result": null,
+      "retry_after": 1796665689.8133616,
+      "status": "transient_error"
+    },
+    "2602.24287": {
+      "last_attempt": 1796664791.9134655,
+      "result": null,
+      "retry_after": 1799256792.3094594,
+      "status": "not_found"
+    },
+    "2602.24288": {
+      "last_attempt": 1796664794.4095585,
+      "result": null,
+      "retry_after": 1799256794.6706443,
+      "status": "not_found"
+    },
+    "2602.24289": {
+      "last_attempt": 1796664796.7707438,
+      "result": null,
+      "retry_after": 1799256797.1443179,
+      "status": "not_found"
+    },
+    "2602.24290": {
+      "last_attempt": 1796664799.244417,
+      "result": null,
+      "retry_after": 1799256799.6274972,
+      "status": "not_found"
+    },
+    "2603.00383": {
+      "last_attempt": 1796664801.7275925,
+      "result": null,
+      "retry_after": 1799256802.0456035,
+      "status": "not_found"
+    },
+    "2603.00437": {
+      "last_attempt": 1796664804.1456919,
+      "result": null,
+      "retry_after": 1799256804.5079198,
+      "status": "not_found"
+    },
+    "2603.00462": {
+      "last_attempt": 1796664806.6080036,
+      "result": "https://github.com/Zhaolin-Yu/OPGAgent",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.00488": {
+      "last_attempt": 1796664809.022483,
+      "result": null,
+      "retry_after": 1799256809.4507833,
+      "status": "not_found"
+    },
+    "2603.00691": {
+      "last_attempt": 1796664811.5508804,
+      "result": null,
+      "retry_after": 1799256811.947953,
+      "status": "not_found"
+    },
+    "2603.00761": {
+      "last_attempt": 1796664814.048051,
+      "result": null,
+      "retry_after": 1799256814.3332868,
+      "status": "not_found"
+    },
+    "2603.00977": {
+      "last_attempt": 1796664816.4333837,
+      "result": null,
+      "retry_after": 1799256816.7328498,
+      "status": "not_found"
+    },
+    "2603.01024": {
+      "last_attempt": 1796664818.8329468,
+      "result": null,
+      "retry_after": 1799256819.0281518,
+      "status": "not_found"
+    },
+    "2603.01104": {
+      "last_attempt": 1796664821.128248,
+      "result": null,
+      "retry_after": 1799256821.3860672,
+      "status": "not_found"
+    },
+    "2603.01187": {
+      "last_attempt": 1796664823.4861655,
+      "result": null,
+      "retry_after": 1799256823.7258513,
+      "status": "not_found"
+    },
+    "2603.01311": {
+      "last_attempt": 1796664825.8259532,
+      "result": null,
+      "retry_after": 1799256826.230374,
+      "status": "not_found"
+    },
+    "2603.01351": {
+      "last_attempt": 1796664828.3304725,
+      "result": null,
+      "retry_after": 1799256828.593218,
+      "status": "not_found"
+    },
+    "2603.01467": {
+      "last_attempt": 1796664830.6933165,
+      "result": null,
+      "retry_after": 1799256831.0789847,
+      "status": "not_found"
+    },
+    "2603.01481": {
+      "last_attempt": 1796664833.1790738,
+      "result": null,
+      "retry_after": 1799256833.5591722,
+      "status": "not_found"
+    },
+    "2603.01486": {
+      "last_attempt": 1796664835.6592693,
+      "result": null,
+      "retry_after": 1799256835.9749966,
+      "status": "not_found"
+    },
+    "2603.01490": {
+      "last_attempt": 1796664838.0750945,
+      "result": null,
+      "retry_after": 1799256838.3969133,
+      "status": "not_found"
+    },
+    "2603.01493": {
+      "last_attempt": 1796664840.4970102,
+      "result": null,
+      "retry_after": 1799256840.8840053,
+      "status": "not_found"
+    },
+    "2603.01541": {
+      "last_attempt": 1796664842.9841096,
+      "result": null,
+      "retry_after": 1799256843.225916,
+      "status": "not_found"
+    },
+    "2603.01586": {
+      "last_attempt": 1796664845.3260026,
+      "result": null,
+      "retry_after": 1799256845.5305653,
+      "status": "not_found"
+    },
+    "2603.01620": {
+      "last_attempt": 1796664847.6306634,
+      "result": null,
+      "retry_after": 1799256847.8839223,
+      "status": "not_found"
+    },
+    "2603.01637": {
+      "last_attempt": 1796664849.9840214,
+      "result": null,
+      "retry_after": 1799256850.4755638,
+      "status": "not_found"
+    },
+    "2603.01654": {
+      "last_attempt": 1796664852.5756764,
+      "result": null,
+      "retry_after": 1799256852.8672066,
+      "status": "not_found"
+    },
+    "2603.01661": {
+      "last_attempt": 1796664854.9672973,
+      "result": null,
+      "retry_after": 1799256855.2296028,
+      "status": "not_found"
+    },
+    "2603.01667": {
+      "last_attempt": 1796664857.3297112,
+      "result": null,
+      "retry_after": 1799256857.570337,
+      "status": "not_found"
+    },
+    "2603.01687": {
+      "last_attempt": 1796664859.670426,
+      "result": null,
+      "retry_after": 1799256860.0660055,
+      "status": "not_found"
+    },
+    "2603.01692": {
+      "last_attempt": 1796664862.1661053,
+      "result": null,
+      "retry_after": 1799256862.825843,
+      "status": "not_found"
+    },
+    "2603.01694": {
+      "last_attempt": 1796664864.925927,
+      "result": null,
+      "retry_after": 1799256865.3061867,
       "status": "not_found"
     }
   },
