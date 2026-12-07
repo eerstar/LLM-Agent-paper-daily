@@ -2,7 +2,7 @@
   "complete": false,
   "day": "2026-06-07",
   "end_date": "2026-10-20",
-  "last_error": null,
+  "last_error": "arXiv transient response after 3 attempts: 429",
   "offset": 23,
   "published": false,
   "queries": {
@@ -31,5 +31,5 @@
     "Multimodal Agents (VLM)",
     "Evaluation / Benchmarks (Agents)"
   ],
-  "updated_at": "2026-12-06T16:39:05.552090+00:00"
+  "updated_at": "2026-12-07T01:32:09.926943+00:00"
 }
