@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 900,
-    "elapsed_seconds": 96.344,
-    "finished_at": 1796749954.9982805,
-    "found": 2,
+    "deferred": 912,
+    "elapsed_seconds": 96.694,
+    "finished_at": 1796844475.2325292,
+    "found": 4,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 14
+    "updated_rows": 5
   },
-  "next_request_at": 1796749957.0856566,
+  "next_request_at": 1796844477.3239896,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -11464,6 +11464,246 @@
       "last_attempt": 1796749954.7527828,
       "result": null,
       "retry_after": 1799341954.9856548,
+      "status": "not_found"
+    },
+    "2603.01940": {
+      "last_attempt": 1796844379.990602,
+      "result": null,
+      "retry_after": 1799436380.4375696,
+      "status": "not_found"
+    },
+    "2603.01952": {
+      "last_attempt": 1796844382.5376763,
+      "result": null,
+      "retry_after": 1799436382.7733798,
+      "status": "not_found"
+    },
+    "2603.01960": {
+      "last_attempt": 1796844384.8734925,
+      "result": null,
+      "retry_after": 1799436385.208179,
+      "status": "not_found"
+    },
+    "2603.01965": {
+      "last_attempt": 1796844387.3082855,
+      "result": null,
+      "retry_after": 1799436387.6006608,
+      "status": "not_found"
+    },
+    "2603.01966": {
+      "last_attempt": 1796844389.7007747,
+      "result": null,
+      "retry_after": 1799436390.0280027,
+      "status": "not_found"
+    },
+    "2603.01967": {
+      "last_attempt": 1796844392.1280932,
+      "result": null,
+      "retry_after": 1799436392.3879118,
+      "status": "not_found"
+    },
+    "2603.01976": {
+      "last_attempt": 1796844394.4880126,
+      "result": null,
+      "retry_after": 1799436394.8400395,
+      "status": "not_found"
+    },
+    "2603.01980": {
+      "last_attempt": 1796844396.940285,
+      "result": null,
+      "retry_after": 1799436397.2274528,
+      "status": "not_found"
+    },
+    "2603.01981": {
+      "last_attempt": 1796844399.3275511,
+      "result": null,
+      "retry_after": 1799436399.6408005,
+      "status": "not_found"
+    },
+    "2603.01987": {
+      "last_attempt": 1796844401.7409031,
+      "result": null,
+      "retry_after": 1799436402.0031567,
+      "status": "not_found"
+    },
+    "2603.01989": {
+      "last_attempt": 1796844404.1033022,
+      "result": null,
+      "retry_after": 1799436404.5397122,
+      "status": "not_found"
+    },
+    "2603.01990": {
+      "last_attempt": 1796844406.6398206,
+      "result": "https://github.com/JingbiaoMei/ATM-Bench",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.01991": {
+      "last_attempt": 1796844409.2998996,
+      "result": null,
+      "retry_after": 1799436409.5296078,
+      "status": "not_found"
+    },
+    "2603.01993": {
+      "last_attempt": 1796844411.6297183,
+      "result": null,
+      "retry_after": 1799436412.0361292,
+      "status": "not_found"
+    },
+    "2603.01997": {
+      "last_attempt": 1796844414.1362283,
+      "result": null,
+      "retry_after": 1799436414.4891198,
+      "status": "not_found"
+    },
+    "2603.01998": {
+      "last_attempt": 1796844416.5892475,
+      "result": null,
+      "retry_after": 1799436416.9360785,
+      "status": "not_found"
+    },
+    "2603.01999": {
+      "last_attempt": 1796844419.0361822,
+      "result": null,
+      "retry_after": 1799436419.40856,
+      "status": "not_found"
+    },
+    "2603.02004": {
+      "last_attempt": 1796844421.5086513,
+      "result": null,
+      "retry_after": 1799436421.8667367,
+      "status": "not_found"
+    },
+    "2603.02006": {
+      "last_attempt": 1796844423.9668682,
+      "result": null,
+      "retry_after": 1799436424.2326887,
+      "status": "not_found"
+    },
+    "2603.02008": {
+      "last_attempt": 1796844426.3328164,
+      "result": null,
+      "retry_after": 1799436426.655964,
+      "status": "not_found"
+    },
+    "2603.02019": {
+      "last_attempt": 1796844428.7560744,
+      "result": null,
+      "retry_after": 1799436429.0345814,
+      "status": "not_found"
+    },
+    "2603.02024": {
+      "last_attempt": 1796844431.1346781,
+      "result": "https://github.com/BugMakerzzz/MMR-Life",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.02026": {
+      "last_attempt": 1796844433.5931866,
+      "result": null,
+      "retry_after": 1799436433.9496021,
+      "status": "not_found"
+    },
+    "2603.02030": {
+      "last_attempt": 1796844436.0497038,
+      "result": null,
+      "retry_after": 1799436436.2838552,
+      "status": "not_found"
+    },
+    "2603.02032": {
+      "last_attempt": 1796844438.3839612,
+      "result": null,
+      "retry_after": 1799436438.6393116,
+      "status": "not_found"
+    },
+    "2603.02034": {
+      "last_attempt": 1796844440.7394128,
+      "result": null,
+      "retry_after": 1799436441.029693,
+      "status": "not_found"
+    },
+    "2603.02035": {
+      "last_attempt": 1796844443.1298313,
+      "result": "https://github.com/iis-esslingen/LAD-Drive",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.02040": {
+      "last_attempt": 1796844445.626136,
+      "result": null,
+      "retry_after": 1799436445.8975134,
+      "status": "not_found"
+    },
+    "2603.02042": {
+      "last_attempt": 1796844447.9976244,
+      "result": null,
+      "retry_after": 1799436448.3825183,
+      "status": "not_found"
+    },
+    "2603.02045": {
+      "last_attempt": 1796844450.4826453,
+      "result": null,
+      "retry_after": 1799436450.8835795,
+      "status": "not_found"
+    },
+    "2603.02047": {
+      "last_attempt": 1796844452.9837003,
+      "result": null,
+      "retry_after": 1799436453.2303014,
+      "status": "not_found"
+    },
+    "2603.02048": {
+      "last_attempt": 1796844455.3304117,
+      "result": null,
+      "retry_after": 1799436455.6354816,
+      "status": "not_found"
+    },
+    "2603.02049": {
+      "last_attempt": 1796844457.7355988,
+      "result": "https://github.com/FuchengSu/WorldStereo",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.02050": {
+      "last_attempt": 1796844460.3236392,
+      "result": null,
+      "retry_after": 1799436460.6291509,
+      "status": "not_found"
+    },
+    "2603.02052": {
+      "last_attempt": 1796844462.729422,
+      "result": null,
+      "retry_after": 1799436462.9716449,
+      "status": "not_found"
+    },
+    "2603.02056": {
+      "last_attempt": 1796844465.071756,
+      "result": null,
+      "retry_after": 1799436465.351659,
+      "status": "not_found"
+    },
+    "2603.02057": {
+      "last_attempt": 1796844467.4517658,
+      "result": null,
+      "retry_after": 1799436467.8874185,
+      "status": "not_found"
+    },
+    "2603.02059": {
+      "last_attempt": 1796844469.9875228,
+      "result": null,
+      "retry_after": 1799436470.3330138,
+      "status": "not_found"
+    },
+    "2603.02062": {
+      "last_attempt": 1796844472.4331102,
+      "result": null,
+      "retry_after": 1799436472.8657706,
+      "status": "not_found"
+    },
+    "2603.02070": {
+      "last_attempt": 1796844474.9658778,
+      "result": null,
+      "retry_after": 1799436475.223987,
       "status": "not_found"
     }
   },

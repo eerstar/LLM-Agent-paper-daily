@@ -101425,15 +101425,15 @@
 |**2026-03-02**|**NICO-RAG: Multimodal Hypergraph Retrieval-Augmented Generation for Understanding the Nicotine Public Health Crisis**|Manuel Serna-Aguilera et.al.|[2603.02047](http://arxiv.org/abs/2603.02047)|null|null|
 |**2026-03-02**|**Expanding LLM Agent Boundaries with Strategy-Guided Exploration**|Andrew Szot et.al.|[2603.02045](http://arxiv.org/abs/2603.02045)|null|null|
 |**2026-03-02**|**On-surface synthesis and aromaticity of large cyclocarbons**|Lisanne Sellies et.al.|[2603.02040](http://arxiv.org/abs/2603.02040)|null|null|
-|**2026-03-02**|**LAD-Drive: Bridging Language and Trajectory with Action-Aware Diffusion Transformers**|Fabian Schmidt et.al.|[2603.02035](http://arxiv.org/abs/2603.02035)|null|null|
+|**2026-03-02**|**LAD-Drive: Bridging Language and Trajectory with Action-Aware Diffusion Transformers**|Fabian Schmidt et.al.|[2603.02035](http://arxiv.org/abs/2603.02035)|**[link](https://github.com/iis-esslingen/LAD-Drive)**|null|
 |**2026-03-02**|**Learning to Read Where to Look: Disease-Aware Vision-Language Pretraining for 3D CT**|Simon Ging et.al.|[2603.02026](http://arxiv.org/abs/2603.02026)|null|null|
-|**2026-03-02**|**MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning**|Jiachun Li et.al.|[2603.02024](http://arxiv.org/abs/2603.02024)|null|null|
+|**2026-03-02**|**MMR-Life: Piecing Together Real-life Scenes for Multimodal Multi-image Reasoning**|Jiachun Li et.al.|[2603.02024](http://arxiv.org/abs/2603.02024)|**[link](https://github.com/BugMakerzzz/MMR-Life)**|null|
 |**2026-03-02**|**Temporal Representations for Exploration: Learning Complex Exploratory Behavior without Extrinsic Rewards**|Faisal Mohamed et.al.|[2603.02008](http://arxiv.org/abs/2603.02008)|null|null|
 |**2026-03-02**|**CHOP: Counterfactual Human Preference Labels Improve Obstacle Avoidance in Visuomotor Navigation Policies**|Gershom Seneviratne et.al.|[2603.02004](http://arxiv.org/abs/2603.02004)|null|null|
 |**2026-03-02**|**Learning Vision-Based Omnidirectional Navigation: A Teacher-Student Approach Using Monocular Depth Estimation**|Jan Finke et.al.|[2603.01999](http://arxiv.org/abs/2603.01999)|null|null|
 |**2026-03-02**|**Event-Only Drone Trajectory Forecasting with RPM-Modulated Kalman Filtering**|Hari Prasanth S. M. et.al.|[2603.01997](http://arxiv.org/abs/2603.01997)|null|null|
 |**2026-03-02**|**Process Over Outcome: Cultivating Forensic Reasoning for Generalizable Multimodal Manipulation Detection**|Yuchen Zhang et.al.|[2603.01993](http://arxiv.org/abs/2603.01993)|null|null|
-|**2026-03-02**|**According to Me: Long-Term Personalized Referential Memory QA**|Jingbiao Mei et.al.|[2603.01990](http://arxiv.org/abs/2603.01990)|null|null|
+|**2026-03-02**|**According to Me: Long-Term Personalized Referential Memory QA**|Jingbiao Mei et.al.|[2603.01990](http://arxiv.org/abs/2603.01990)|**[link](https://github.com/JingbiaoMei/ATM-Bench)**|null|
 |**2026-02-27**|**Neural Luenberger state observer for nonautonomous nonlinear systems**|Moritz Woelk et.al.|[2602.24252](http://arxiv.org/abs/2602.24252)|null|null|
 |**2026-02-27**|**SafeGen-LLM: Enhancing Safety Generalization in Task Planning for Robotic Systems**|Jialiang Fan et.al.|[2602.24235](http://arxiv.org/abs/2602.24235)|null|null|
 |**2026-02-27**|**Evaluating Accuracy of Vine Robot Shape Sensing with Distributed Inertial Measurement Units**|Alexis E. Laudenslager et.al.|[2602.24202](http://arxiv.org/abs/2602.24202)|null|null|
@@ -112432,13 +112432,13 @@
 |**2026-03-02**|**Cognitive Prosthetic: An AI-Enabled Multimodal System for Episodic Recall in Knowledge Work**|Lawrence Obiuwevwi et.al.|[2603.02072](http://arxiv.org/abs/2603.02072)|null|null|
 |**2026-03-02**|**TRAKNN: Efficient Trajectory Aware Spatiotemporal kNN for Rare Meteorological Trajectory Detection**|Guillaume Coulaud et.al.|[2603.02059](http://arxiv.org/abs/2603.02059)|null|null|
 |**2026-03-02**|**A Resource-Rational Principle for Modeling Visual Attention Control**|Yunpeng Bai et.al.|[2603.02056](http://arxiv.org/abs/2603.02056)|null|null|
-|**2026-03-02**|**WorldStereo: Bridging Camera-Guided Video Generation and Scene Reconstruction via 3D Geometric Memories**|Yisu Zhang et.al.|[2603.02049](http://arxiv.org/abs/2603.02049)|null|null|
+|**2026-03-02**|**WorldStereo: Bridging Camera-Guided Video Generation and Scene Reconstruction via 3D Geometric Memories**|Yisu Zhang et.al.|[2603.02049](http://arxiv.org/abs/2603.02049)|**[link](https://github.com/FuchengSu/WorldStereo)**|null|
 |**2026-03-02**|**NICO-RAG: Multimodal Hypergraph Retrieval-Augmented Generation for Understanding the Nicotine Public Health Crisis**|Manuel Serna-Aguilera et.al.|[2603.02047](http://arxiv.org/abs/2603.02047)|null|null|
 |**2026-03-02**|**MetaRCA: A Generalizable Root Cause Analysis Framework for Cloud-Native Systems Powered by Meta Causal Knowledge**|Shuai Liang et.al.|[2603.02032](http://arxiv.org/abs/2603.02032)|null|null|
 |**2026-03-02**|**TCG CREST System Description for the DISPLACE-M Challenge**|Nikhil Raghav et.al.|[2603.02030](http://arxiv.org/abs/2603.02030)|null|null|
 |**2026-03-02**|**Learning to Read Where to Look: Disease-Aware Vision-Language Pretraining for 3D CT**|Simon Ging et.al.|[2603.02026](http://arxiv.org/abs/2603.02026)|null|null|
 |**2026-03-02**|**Temporal Representations for Exploration: Learning Complex Exploratory Behavior without Extrinsic Rewards**|Faisal Mohamed et.al.|[2603.02008](http://arxiv.org/abs/2603.02008)|null|null|
-|**2026-03-02**|**According to Me: Long-Term Personalized Referential Memory QA**|Jingbiao Mei et.al.|[2603.01990](http://arxiv.org/abs/2603.01990)|null|null|
+|**2026-03-02**|**According to Me: Long-Term Personalized Referential Memory QA**|Jingbiao Mei et.al.|[2603.01990](http://arxiv.org/abs/2603.01990)|**[link](https://github.com/JingbiaoMei/ATM-Bench)**|null|
 |**2026-03-02**|**Cavity-enhanced optical readout and control of nuclear spin qubits**|Alexander Ulanowski et.al.|[2603.01987](http://arxiv.org/abs/2603.01987)|null|null|
 |**2026-03-02**|**AMemGym: Interactive Memory Benchmarking for Assistants in Long-Horizon Conversations**|Cheng Jiayang et.al.|[2603.01966](http://arxiv.org/abs/2603.01966)|null|null|
 |**2026-03-02**|**TiledAttention: a CUDA Tile SDPA Kernel for PyTorch**|Taimur Khan et.al.|[2603.01960](http://arxiv.org/abs/2603.01960)|null|null|
