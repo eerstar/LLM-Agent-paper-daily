@@ -1105,7 +1105,7 @@ layout: default
 |**2026-12-08**|**OmniVol: Cross-Modal Budget Allocation for Omni-LLMs**|Chaeyoung Jung et.al.|[2612.12505](https://arxiv.org/abs/2612.12505)|null|null|
 |**2026-12-08**|**FalOTS: Orthogonal Target-Aware SAM for Federated Active Learning Under Global Class Imbalance**|Dinh Phu Tran et.al.|[2612.12503](https://arxiv.org/abs/2612.12503)|null|null|
 |**2026-12-08**|**Learning Expert Rating Distributions for Parkinson's Disease Motor Assessment**|Isha Chakraborty et.al.|[2612.12501](https://arxiv.org/abs/2612.12501)|null|null|
-|**2026-12-08**|**Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution**|Rahul Chandelkar et.al.|[2612.12500](https://arxiv.org/abs/2612.12500)|null|null|
+|**2026-12-08**|**Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution**|Rahul Chandelkar et.al.|[2612.12500](https://arxiv.org/abs/2612.12500)|**[link](https://github.com/HACKE-RC/rosetta)**|null|
 |**2026-12-08**|**Beyond Holdout Geometry: Graph-Context Profiling for Spatial GNN Validation**|Minwei Zhao et.al.|[2612.12496](https://arxiv.org/abs/2612.12496)|null|null|
 |**2026-12-08**|**Looped Foundation Transformer for Video Geometry**|Zequn Chen et.al.|[2612.12494](https://arxiv.org/abs/2612.12494)|null|null|
 |**2026-12-08**|**Recoverable Context Compression for Long-Horizon LLM Agents**|Sungyeon Kim et.al.|[2612.12493](https://arxiv.org/abs/2612.12493)|null|null|
@@ -31868,7 +31868,7 @@ layout: default
 |**2026-03-02**|**Stereo-Inertial Poser: Towards Metric-Accurate Shape-Aware Motion Capture Using Sparse IMUs and a Single Stereo Camera**|Tutian Tang et.al.|[2603.02130](http://arxiv.org/abs/2603.02130)|null|null|
 |**2026-03-02**|**LLMs as Strategic Actors: Behavioral Alignment, Risk Calibration, and Argumentation Framing in Geopolitical Simulations**|Veronika Solopova et.al.|[2603.02128](http://arxiv.org/abs/2603.02128)|null|null|
 |**2026-03-02**|**Nano-EmoX: Unifying Multimodal Emotional Intelligence from Perception to Empathy**|Jiahao Huang et.al.|[2603.02123](http://arxiv.org/abs/2603.02123)|null|null|
-|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|null|null|
+|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|**[link](https://github.com/approximatelabs/pencil-puzzle-bench)**|null|
 |**2026-03-02**|**Robometer: Scaling General-Purpose Robotic Reward Models via Trajectory Comparisons**|Anthony Liang et.al.|[2603.02115](http://arxiv.org/abs/2603.02115)|**[link](https://github.com/robometer/robometer)**|null|
 |**2026-03-02**|**Recursive Models for Long-Horizon Reasoning**|Chenxiao Yang et.al.|[2603.02112](http://arxiv.org/abs/2603.02112)|null|null|
 |**2026-03-02**|**Milliscale: Fast Commit on Low-Latency Object Storage**|Jiatang Zhou et.al.|[2603.02108](http://arxiv.org/abs/2603.02108)|null|null|
@@ -52868,7 +52868,7 @@ layout: default
 |**2026-03-02**|**OmniLottie: Generating Vector Animations via Parameterized Lottie Tokens**|Yiying Yang et.al.|[2603.02138](http://arxiv.org/abs/2603.02138)|**[link](https://github.com/smthemex/ComfyUI_OmniLottie)**|**[link](https://huggingface.co/OmniLottie/OmniLottie)**|
 |**2026-03-02**|**LLMs as Strategic Actors: Behavioral Alignment, Risk Calibration, and Argumentation Framing in Geopolitical Simulations**|Veronika Solopova et.al.|[2603.02128](http://arxiv.org/abs/2603.02128)|null|null|
 |**2026-03-02**|**Nano-EmoX: Unifying Multimodal Emotional Intelligence from Perception to Empathy**|Jiahao Huang et.al.|[2603.02123](http://arxiv.org/abs/2603.02123)|null|null|
-|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|null|null|
+|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|**[link](https://github.com/approximatelabs/pencil-puzzle-bench)**|null|
 |**2026-03-02**|**Recursive Models for Long-Horizon Reasoning**|Chenxiao Yang et.al.|[2603.02112](http://arxiv.org/abs/2603.02112)|null|null|
 |**2026-03-02**|**ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation**|Xuerui Wang et.al.|[2603.02104](http://arxiv.org/abs/2603.02104)|null|null|
 |**2026-03-02**|**Political attitudes differ but share a common low-dimensional structure across social media and survey data**|Antoine Vendeville et.al.|[2603.02102](http://arxiv.org/abs/2603.02102)|**[link](https://github.com/AntoineVendeville/political-attitudes-socmed-survey)**|null|
@@ -52879,7 +52879,7 @@ layout: default
 |**2026-03-02**|**Learning from Synthetic Data Improves Multi-hop Reasoning**|Anmol Kabra et.al.|[2603.02091](http://arxiv.org/abs/2603.02091)|**[link](https://github.com/kilian-group/phantom-reasoning)**|null|
 |**2026-03-02**|**$π$-StepNFT: Wider Space Needs Finer Steps in Online RL for Flow-based VLAs**|Siting Wang et.al.|[2603.02083](http://arxiv.org/abs/2603.02083)|null|null|
 |**2026-03-02**|**What Exactly do Children Receive in Language Acquisition? A Case Study on CHILDES with Automated Detection of Filler-Gap Dependencies**|Zhenghao Herbert Zhou et.al.|[2603.02082](http://arxiv.org/abs/2603.02082)|null|null|
-|**2026-03-02**|**GenDB: The Next Generation of Query Processing -- Synthesized, Not Engineered**|Jiale Lao et.al.|[2603.02081](http://arxiv.org/abs/2603.02081)|null|null|
+|**2026-03-02**|**GenDB: The Next Generation of Query Processing -- Synthesized, Not Engineered**|Jiale Lao et.al.|[2603.02081](http://arxiv.org/abs/2603.02081)|**[link](https://github.com/SolidLao/GenDB)**|null|
 |**2026-03-02**|**From Pixels to Patches: Pooling Strategies for Earth Embeddings**|Isaac Corley et.al.|[2603.02080](http://arxiv.org/abs/2603.02080)|null|null|
 |**2026-03-02**|**When an AI Judges Your Work: The Hidden Costs of Algorithmic Assessment**|David Almog et.al.|[2603.02076](http://arxiv.org/abs/2603.02076)|null|null|
 |**2026-03-02**|**Trident: Adaptive Scheduling for Heterogeneous Multimodal Data Pipelines**|Ding Pan et.al.|[2603.02075](http://arxiv.org/abs/2603.02075)|null|**[link](https://huggingface.co/Sch88/Trident)**|
@@ -64351,12 +64351,12 @@ layout: default
 |**2026-03-02**|**Organizing, Orchestrating, and Benchmarking Agent Skills at Ecosystem Scale**|Hao Li et.al.|[2603.02176](http://arxiv.org/abs/2603.02176)|null|null|
 |**2026-03-02**|**Boltzmann-based Exploration for Robust Decentralized Multi-Agent Planning**|Nhat Nguyen et.al.|[2603.02154](http://arxiv.org/abs/2603.02154)|null|null|
 |**2026-03-02**|**LLMs as Strategic Actors: Behavioral Alignment, Risk Calibration, and Argumentation Framing in Geopolitical Simulations**|Veronika Solopova et.al.|[2603.02128](http://arxiv.org/abs/2603.02128)|null|null|
-|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|null|null|
+|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|**[link](https://github.com/approximatelabs/pencil-puzzle-bench)**|null|
 |**2026-03-02**|**In Search of Lost Correlation: Correlated Equilibrium via Marginal Actions**|Christopher P. Chambers et.al.|[2603.02113](http://arxiv.org/abs/2603.02113)|null|null|
 |**2026-03-02**|**Recursive Models for Long-Horizon Reasoning**|Chenxiao Yang et.al.|[2603.02112](http://arxiv.org/abs/2603.02112)|null|null|
 |**2026-03-02**|**ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation**|Xuerui Wang et.al.|[2603.02104](http://arxiv.org/abs/2603.02104)|null|null|
 |**2026-03-02**|**Reinforcement Learning-Based Filters for Convection-Dominated Flows: Reference-Free and Reference-Guided Training**|Anna Ivagnes et.al.|[2603.02086](http://arxiv.org/abs/2603.02086)|null|null|
-|**2026-03-02**|**GenDB: The Next Generation of Query Processing -- Synthesized, Not Engineered**|Jiale Lao et.al.|[2603.02081](http://arxiv.org/abs/2603.02081)|null|null|
+|**2026-03-02**|**GenDB: The Next Generation of Query Processing -- Synthesized, Not Engineered**|Jiale Lao et.al.|[2603.02081](http://arxiv.org/abs/2603.02081)|**[link](https://github.com/SolidLao/GenDB)**|null|
 |**2026-03-02**|**MMNavAgent: Multi-Magnification WSI Navigation Agent for Clinically Consistent Whole-Slide Analysis**|Zhengyang Xu et.al.|[2603.02079](http://arxiv.org/abs/2603.02079)|null|null|
 |**2026-03-02**|**Exploring Plan Space through Conversation: An Agentic Framework for LLM-Mediated Explanations in Planning**|Guilhem Fouilhé et.al.|[2603.02070](http://arxiv.org/abs/2603.02070)|null|null|
 |**2026-03-02**|**"When to Hand Off, When to Work Together": Expanding Human-Agent Co-Creative Collaboration through Concurrent Interaction**|Kihoon Son et.al.|[2603.02050](http://arxiv.org/abs/2603.02050)|null|null|
@@ -84431,7 +84431,7 @@ layout: default
 |**2026-03-02**|**Machine Learning (ML) library in Linux kernel**|Viacheslav Dubeyko et.al.|[2603.02145](http://arxiv.org/abs/2603.02145)|null|null|
 |**2026-03-02**|**LLMs as Strategic Actors: Behavioral Alignment, Risk Calibration, and Argumentation Framing in Geopolitical Simulations**|Veronika Solopova et.al.|[2603.02128](http://arxiv.org/abs/2603.02128)|null|null|
 |**2026-03-02**|**Nano-EmoX: Unifying Multimodal Emotional Intelligence from Perception to Empathy**|Jiahao Huang et.al.|[2603.02123](http://arxiv.org/abs/2603.02123)|null|null|
-|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|null|null|
+|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|**[link](https://github.com/approximatelabs/pencil-puzzle-bench)**|null|
 |**2026-03-02**|**Recursive Models for Long-Horizon Reasoning**|Chenxiao Yang et.al.|[2603.02112](http://arxiv.org/abs/2603.02112)|null|null|
 |**2026-03-02**|**ACDC: Adaptive Curriculum Planning with Dynamic Contrastive Control for Goal-Conditioned Reinforcement Learning in Robotic Manipulation**|Xuerui Wang et.al.|[2603.02104](http://arxiv.org/abs/2603.02104)|null|null|
 |**2026-03-02**|**Political attitudes differ but share a common low-dimensional structure across social media and survey data**|Antoine Vendeville et.al.|[2603.02102](http://arxiv.org/abs/2603.02102)|**[link](https://github.com/AntoineVendeville/political-attitudes-socmed-survey)**|null|
@@ -90287,8 +90287,8 @@ layout: default
 |**2026-03-03**|**Generalized Per-Agent Advantage Estimation for Multi-Agent Policy Optimization**|Seongmin Kim et.al.|[2603.02654](http://arxiv.org/abs/2603.02654)|null|null|
 |**2026-03-02**|**Sketch2Colab: Sketch-Conditioned Multi-Human Animation via Controllable Flow Distillation**|Divyanshu Daiya et.al.|[2603.02190](http://arxiv.org/abs/2603.02190)|null|null|
 |**2026-03-02**|**Boltzmann-based Exploration for Robust Decentralized Multi-Agent Planning**|Nhat Nguyen et.al.|[2603.02154](http://arxiv.org/abs/2603.02154)|null|null|
-|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|null|null|
-|**2026-03-02**|**GenDB: The Next Generation of Query Processing -- Synthesized, Not Engineered**|Jiale Lao et.al.|[2603.02081](http://arxiv.org/abs/2603.02081)|null|null|
+|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|**[link](https://github.com/approximatelabs/pencil-puzzle-bench)**|null|
+|**2026-03-02**|**GenDB: The Next Generation of Query Processing -- Synthesized, Not Engineered**|Jiale Lao et.al.|[2603.02081](http://arxiv.org/abs/2603.02081)|**[link](https://github.com/SolidLao/GenDB)**|null|
 |**2026-03-02**|**MMNavAgent: Multi-Magnification WSI Navigation Agent for Clinically Consistent Whole-Slide Analysis**|Zhengyang Xu et.al.|[2603.02079](http://arxiv.org/abs/2603.02079)|null|null|
 |**2026-03-02**|**Exploring Plan Space through Conversation: An Agentic Framework for LLM-Mediated Explanations in Planning**|Guilhem Fouilhé et.al.|[2603.02070](http://arxiv.org/abs/2603.02070)|null|null|
 |**2026-03-02**|**Selection as Power: Constrained Reinforcement for Bounded Decision Authority**|Jose Manuel de la Chica Rodriguez et.al.|[2603.02019](http://arxiv.org/abs/2603.02019)|null|null|
@@ -104902,7 +104902,7 @@ layout: default
 |**2026-12-08**|**VideoFS: Agentic Long-Form Video Understanding via File-System Workspaces**|Zetong Zhao et.al.|[2612.12509](https://arxiv.org/abs/2612.12509)|null|null|
 |**2026-12-08**|**PhaseGraph: Unlocking Materials Knowledge from Archival Phase Diagrams through Graph Extraction and Structural Comparison**|Yuanhao Li et.al.|[2612.12507](https://arxiv.org/abs/2612.12507)|null|null|
 |**2026-12-08**|**OmniVol: Cross-Modal Budget Allocation for Omni-LLMs**|Chaeyoung Jung et.al.|[2612.12505](https://arxiv.org/abs/2612.12505)|null|null|
-|**2026-12-08**|**Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution**|Rahul Chandelkar et.al.|[2612.12500](https://arxiv.org/abs/2612.12500)|null|null|
+|**2026-12-08**|**Rosetta: Reinforcement Learning for Binary Decompilation via Differential Execution**|Rahul Chandelkar et.al.|[2612.12500](https://arxiv.org/abs/2612.12500)|**[link](https://github.com/HACKE-RC/rosetta)**|null|
 |**2026-12-08**|**Recoverable Context Compression for Long-Horizon LLM Agents**|Sungyeon Kim et.al.|[2612.12493](https://arxiv.org/abs/2612.12493)|null|null|
 |**2026-12-08**|**Beyond single positives: An empirical audit of solution-set adaptation for code retrieval**|Naman Chawla et.al.|[2612.12460](https://arxiv.org/abs/2612.12460)|null|null|
 |**2026-12-08**|**From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools**|Md Zobaer Islam et.al.|[2612.12444](https://arxiv.org/abs/2612.12444)|null|null|
@@ -115793,7 +115793,7 @@ layout: default
 |**2026-03-02**|**LongRLVR: Long-Context Reinforcement Learning Requires Verifiable Context Rewards**|Guanzheng Chen et.al.|[2603.02146](http://arxiv.org/abs/2603.02146)|**[link](https://github.com/real-absolute-AI/LongRLVR)**|null|
 |**2026-03-02**|**NextAds: Towards Next-generation Personalized Video Advertising**|Yiyan Xu et.al.|[2603.02137](http://arxiv.org/abs/2603.02137)|null|null|
 |**2026-03-02**|**OnlineX: Unified Online 3D Reconstruction and Understanding with Active-to-Stable State Evolution**|Chong Xia et.al.|[2603.02134](http://arxiv.org/abs/2603.02134)|null|**[link](https://huggingface.co/onlinex/stablelm-2-zephyr-1_6b-gptq-4bit)**|
-|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|null|null|
+|**2026-03-02**|**Pencil Puzzle Bench: A Benchmark for Multi-Step Verifiable Reasoning**|Justin Waugh et.al.|[2603.02119](http://arxiv.org/abs/2603.02119)|**[link](https://github.com/approximatelabs/pencil-puzzle-bench)**|null|
 |**2026-03-02**|**Milliscale: Fast Commit on Low-Latency Object Storage**|Jiatang Zhou et.al.|[2603.02108](http://arxiv.org/abs/2603.02108)|null|null|
 |**2026-03-02**|**OmniRet: Efficient and High-Fidelity Omni Modality Retrieval**|Chuong Huynh et.al.|[2603.02098](http://arxiv.org/abs/2603.02098)|null|null|
 |**2026-03-02**|**FluxMem: Adaptive Hierarchical Memory for Streaming Video Understanding**|Yiweng Xie et.al.|[2603.02096](http://arxiv.org/abs/2603.02096)|null|null|
@@ -131924,7 +131924,7 @@ layout: default
 |**2026-03-02**|**Interpreting map-based $E$/$B$ spectral properties of CMB foregrounds**|Gilles Weymann-Despres et.al.|[2603.02177](http://arxiv.org/abs/2603.02177)|null|null|
 |**2026-03-02**|**Catapults to the Rescue: Accelerating Vector Search by Exploiting Query Locality**|Sami Abuzakuk et.al.|[2603.02164](http://arxiv.org/abs/2603.02164)|null|null|
 |**2026-03-02**|**Boltzmann-based Exploration for Robust Decentralized Multi-Agent Planning**|Nhat Nguyen et.al.|[2603.02154](http://arxiv.org/abs/2603.02154)|null|null|
-|**2026-03-02**|**SimRecon: SimReady Compositional Scene Reconstruction from Real Videos**|Chong Xia et.al.|[2603.02133](http://arxiv.org/abs/2603.02133)|null|null|
+|**2026-03-02**|**SimRecon: SimReady Compositional Scene Reconstruction from Real Videos**|Chong Xia et.al.|[2603.02133](http://arxiv.org/abs/2603.02133)|**[link](https://github.com/xiac20/SimRecon)**|null|
 |**2026-03-02**|**Sensitivity to sub-GeV dark matter in forthcoming spallation-source neutrino experiments**|D. Aristizabal Sierra et.al.|[2603.02132](http://arxiv.org/abs/2603.02132)|null|null|
 |**2026-03-02**|**In Search of Lost Correlation: Correlated Equilibrium via Marginal Actions**|Christopher P. Chambers et.al.|[2603.02113](http://arxiv.org/abs/2603.02113)|null|null|
 |**2026-03-02**|**Recursive Models for Long-Horizon Reasoning**|Chenxiao Yang et.al.|[2603.02112](http://arxiv.org/abs/2603.02112)|null|null|

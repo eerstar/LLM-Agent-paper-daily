@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 912,
-    "elapsed_seconds": 96.694,
-    "finished_at": 1796844475.2325292,
-    "found": 4,
+    "deferred": 916,
+    "elapsed_seconds": 95.536,
+    "finished_at": 1796937771.359727,
+    "found": 3,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 5
+    "updated_rows": 12
   },
-  "next_request_at": 1796844477.3239896,
+  "next_request_at": 1796937773.446789,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -11704,6 +11704,246 @@
       "last_attempt": 1796844474.9658778,
       "result": null,
       "retry_after": 1799436475.223987,
+      "status": "not_found"
+    },
+    "2603.02072": {
+      "last_attempt": 1796937678.0849907,
+      "result": null,
+      "retry_after": 1799529678.415277,
+      "status": "not_found"
+    },
+    "2603.02073": {
+      "last_attempt": 1796937680.5154245,
+      "result": null,
+      "retry_after": 1799529680.7379036,
+      "status": "not_found"
+    },
+    "2603.02074": {
+      "last_attempt": 1796937682.838039,
+      "result": null,
+      "retry_after": 1799529683.08168,
+      "status": "not_found"
+    },
+    "2603.02075": {
+      "last_attempt": 1796937685.181811,
+      "result": null,
+      "retry_after": 1799529685.5970879,
+      "status": "not_found"
+    },
+    "2603.02076": {
+      "last_attempt": 1796937687.6972017,
+      "result": null,
+      "retry_after": 1799529687.9432697,
+      "status": "not_found"
+    },
+    "2603.02079": {
+      "last_attempt": 1796937690.0433538,
+      "result": null,
+      "retry_after": 1799529690.237181,
+      "status": "not_found"
+    },
+    "2603.02080": {
+      "last_attempt": 1796937692.3373148,
+      "result": null,
+      "retry_after": 1799529692.6534462,
+      "status": "not_found"
+    },
+    "2603.02081": {
+      "last_attempt": 1796937694.7535818,
+      "result": "https://github.com/SolidLao/GenDB",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.02082": {
+      "last_attempt": 1796937697.186961,
+      "result": null,
+      "retry_after": 1799529697.425491,
+      "status": "not_found"
+    },
+    "2603.02083": {
+      "last_attempt": 1796937699.5256433,
+      "result": null,
+      "retry_after": 1799529699.8788319,
+      "status": "not_found"
+    },
+    "2603.02084": {
+      "last_attempt": 1796937701.978956,
+      "result": null,
+      "retry_after": 1799529702.2207263,
+      "status": "not_found"
+    },
+    "2603.02085": {
+      "last_attempt": 1796937704.32085,
+      "result": null,
+      "retry_after": 1799529704.588598,
+      "status": "not_found"
+    },
+    "2603.02086": {
+      "last_attempt": 1796937706.688722,
+      "result": null,
+      "retry_after": 1799529706.9024634,
+      "status": "not_found"
+    },
+    "2603.02089": {
+      "last_attempt": 1796937709.0025747,
+      "result": null,
+      "retry_after": 1799529709.4999688,
+      "status": "not_found"
+    },
+    "2603.02092": {
+      "last_attempt": 1796937711.6000884,
+      "result": null,
+      "retry_after": 1799529711.85817,
+      "status": "not_found"
+    },
+    "2603.02093": {
+      "last_attempt": 1796937713.95826,
+      "result": null,
+      "retry_after": 1799529714.2860675,
+      "status": "not_found"
+    },
+    "2603.02096": {
+      "last_attempt": 1796937716.386192,
+      "result": null,
+      "retry_after": 1799529716.8007002,
+      "status": "not_found"
+    },
+    "2603.02097": {
+      "last_attempt": 1796937718.9008174,
+      "result": null,
+      "retry_after": 1799529719.191948,
+      "status": "not_found"
+    },
+    "2603.02098": {
+      "last_attempt": 1796937721.292107,
+      "result": null,
+      "retry_after": 1799529721.6212282,
+      "status": "not_found"
+    },
+    "2603.02104": {
+      "last_attempt": 1796937723.7213511,
+      "result": null,
+      "retry_after": 1799529724.0612094,
+      "status": "not_found"
+    },
+    "2603.02105": {
+      "last_attempt": 1796937726.161298,
+      "result": null,
+      "retry_after": 1799529726.3875163,
+      "status": "not_found"
+    },
+    "2603.02108": {
+      "last_attempt": 1796937728.4876652,
+      "result": null,
+      "retry_after": 1799529728.719242,
+      "status": "not_found"
+    },
+    "2603.02109": {
+      "last_attempt": 1796937730.8193777,
+      "result": null,
+      "retry_after": 1799529731.044158,
+      "status": "not_found"
+    },
+    "2603.02110": {
+      "last_attempt": 1796937733.1443086,
+      "result": null,
+      "retry_after": 1799529733.5190291,
+      "status": "not_found"
+    },
+    "2603.02112": {
+      "last_attempt": 1796937735.619119,
+      "result": null,
+      "retry_after": 1799529735.9315014,
+      "status": "not_found"
+    },
+    "2603.02113": {
+      "last_attempt": 1796937738.031599,
+      "result": null,
+      "retry_after": 1799529738.26978,
+      "status": "not_found"
+    },
+    "2603.02114": {
+      "last_attempt": 1796937740.3699272,
+      "result": null,
+      "retry_after": 1799529740.5870094,
+      "status": "not_found"
+    },
+    "2603.02119": {
+      "last_attempt": 1796937742.6871188,
+      "result": "https://github.com/approximatelabs/pencil-puzzle-bench",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.02123": {
+      "last_attempt": 1796937745.1249917,
+      "result": null,
+      "retry_after": 1799529745.408138,
+      "status": "not_found"
+    },
+    "2603.02128": {
+      "last_attempt": 1796937747.5082772,
+      "result": null,
+      "retry_after": 1799529747.7569807,
+      "status": "not_found"
+    },
+    "2603.02130": {
+      "last_attempt": 1796937749.8571048,
+      "result": null,
+      "retry_after": 1799529750.1042979,
+      "status": "not_found"
+    },
+    "2603.02132": {
+      "last_attempt": 1796937752.2044382,
+      "result": null,
+      "retry_after": 1799529752.4250488,
+      "status": "not_found"
+    },
+    "2603.02133": {
+      "last_attempt": 1796937754.525197,
+      "result": "https://github.com/xiac20/SimRecon",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.02134": {
+      "last_attempt": 1796937756.999799,
+      "result": null,
+      "retry_after": 1799529757.2380307,
+      "status": "not_found"
+    },
+    "2603.02137": {
+      "last_attempt": 1796937759.3381777,
+      "result": null,
+      "retry_after": 1799529759.5816834,
+      "status": "not_found"
+    },
+    "2603.02139": {
+      "last_attempt": 1796937761.681809,
+      "result": null,
+      "retry_after": 1799529761.9710004,
+      "status": "not_found"
+    },
+    "2603.02145": {
+      "last_attempt": 1796937764.0711489,
+      "result": null,
+      "retry_after": 1799529764.308219,
+      "status": "not_found"
+    },
+    "2603.02147": {
+      "last_attempt": 1796937766.408345,
+      "result": null,
+      "retry_after": 1799529766.6269178,
+      "status": "not_found"
+    },
+    "2603.02148": {
+      "last_attempt": 1796937768.7270381,
+      "result": null,
+      "retry_after": 1799529769.014545,
+      "status": "not_found"
+    },
+    "2603.02150": {
+      "last_attempt": 1796937771.1146548,
+      "result": null,
+      "retry_after": 1799529771.3467867,
       "status": "not_found"
     }
   },
