@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 922,
-    "elapsed_seconds": 97.038,
-    "finished_at": 1797027983.8833284,
-    "found": 4,
+    "deferred": 921,
+    "elapsed_seconds": 93.284,
+    "finished_at": 1797109444.6411343,
+    "found": 0,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 5
+    "updated_rows": 6
   },
-  "next_request_at": 1797027985.9222898,
+  "next_request_at": 1797109446.7319562,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -12185,6 +12185,246 @@
       "result": "https://github.com/Layjins/visioncreator",
       "retry_after": 0,
       "status": "found"
+    },
+    "2603.02687": {
+      "last_attempt": 1797109353.0305443,
+      "result": null,
+      "retry_after": 1799701353.3250027,
+      "status": "not_found"
+    },
+    "2603.02688": {
+      "last_attempt": 1797109355.4251163,
+      "result": null,
+      "retry_after": 1799701355.6601448,
+      "status": "not_found"
+    },
+    "2603.02697": {
+      "last_attempt": 1797109357.7602637,
+      "result": null,
+      "retry_after": 1799701358.0427012,
+      "status": "not_found"
+    },
+    "2603.02701": {
+      "last_attempt": 1797109360.142825,
+      "result": null,
+      "retry_after": 1799701360.3598917,
+      "status": "not_found"
+    },
+    "2603.02711": {
+      "last_attempt": 1797109362.4600358,
+      "result": null,
+      "retry_after": 1799701362.6403322,
+      "status": "not_found"
+    },
+    "2603.02717": {
+      "last_attempt": 1797109364.74043,
+      "result": null,
+      "retry_after": 1799701364.9394815,
+      "status": "not_found"
+    },
+    "2603.02720": {
+      "last_attempt": 1797109367.039617,
+      "result": null,
+      "retry_after": 1799701367.2495878,
+      "status": "not_found"
+    },
+    "2603.02730": {
+      "last_attempt": 1797109369.3496842,
+      "result": null,
+      "retry_after": 1799701369.5512497,
+      "status": "not_found"
+    },
+    "2603.02733": {
+      "last_attempt": 1797109371.6513793,
+      "result": null,
+      "retry_after": 1797110271.9036455,
+      "status": "transient_error"
+    },
+    "2603.02738": {
+      "last_attempt": 1797109374.0038133,
+      "result": null,
+      "retry_after": 1799701374.1861606,
+      "status": "not_found"
+    },
+    "2603.02745": {
+      "last_attempt": 1797109376.2863111,
+      "result": null,
+      "retry_after": 1799701376.5071857,
+      "status": "not_found"
+    },
+    "2603.02753": {
+      "last_attempt": 1797109378.6074207,
+      "result": null,
+      "retry_after": 1797110278.9283497,
+      "status": "transient_error"
+    },
+    "2603.02766": {
+      "last_attempt": 1797109381.0284896,
+      "result": null,
+      "retry_after": 1797110281.528727,
+      "status": "transient_error"
+    },
+    "2603.02783": {
+      "last_attempt": 1797109383.6289515,
+      "result": null,
+      "retry_after": 1799701383.8454347,
+      "status": "not_found"
+    },
+    "2603.02792": {
+      "last_attempt": 1797109385.9455957,
+      "result": null,
+      "retry_after": 1799701386.1804063,
+      "status": "not_found"
+    },
+    "2603.02795": {
+      "last_attempt": 1797109388.280556,
+      "result": null,
+      "retry_after": 1799701388.43965,
+      "status": "not_found"
+    },
+    "2603.02798": {
+      "last_attempt": 1797109390.5398135,
+      "result": null,
+      "retry_after": 1799701390.734276,
+      "status": "not_found"
+    },
+    "2603.02816": {
+      "last_attempt": 1797109392.8344135,
+      "result": null,
+      "retry_after": 1799701393.0429544,
+      "status": "not_found"
+    },
+    "2603.02838": {
+      "last_attempt": 1797109395.1431723,
+      "result": null,
+      "retry_after": 1799701395.3385837,
+      "status": "not_found"
+    },
+    "2603.02844": {
+      "last_attempt": 1797109397.4387207,
+      "result": null,
+      "retry_after": 1797110297.674388,
+      "status": "transient_error"
+    },
+    "2603.02846": {
+      "last_attempt": 1797109399.7745063,
+      "result": null,
+      "retry_after": 1799701400.039646,
+      "status": "not_found"
+    },
+    "2603.02857": {
+      "last_attempt": 1797109402.139815,
+      "result": null,
+      "retry_after": 1799701402.2862842,
+      "status": "not_found"
+    },
+    "2603.02858": {
+      "last_attempt": 1797109404.386417,
+      "result": null,
+      "retry_after": 1799701404.677536,
+      "status": "not_found"
+    },
+    "2603.02873": {
+      "last_attempt": 1797109406.7776716,
+      "result": null,
+      "retry_after": 1799701407.0027432,
+      "status": "not_found"
+    },
+    "2603.02888": {
+      "last_attempt": 1797109409.102878,
+      "result": null,
+      "retry_after": 1799701409.2945025,
+      "status": "not_found"
+    },
+    "2603.02895": {
+      "last_attempt": 1797109411.3946931,
+      "result": null,
+      "retry_after": 1797110311.6656277,
+      "status": "transient_error"
+    },
+    "2603.02896": {
+      "last_attempt": 1797109413.7657542,
+      "result": null,
+      "retry_after": 1799701413.9436111,
+      "status": "not_found"
+    },
+    "2603.02901": {
+      "last_attempt": 1797109416.0437646,
+      "result": null,
+      "retry_after": 1799701416.2779694,
+      "status": "not_found"
+    },
+    "2603.02909": {
+      "last_attempt": 1797109418.3781743,
+      "result": null,
+      "retry_after": 1799701418.5575457,
+      "status": "not_found"
+    },
+    "2603.02929": {
+      "last_attempt": 1797109420.6576998,
+      "result": null,
+      "retry_after": 1799701420.8221514,
+      "status": "not_found"
+    },
+    "2603.02931": {
+      "last_attempt": 1797109422.9222472,
+      "result": null,
+      "retry_after": 1799701423.1212146,
+      "status": "not_found"
+    },
+    "2603.02941": {
+      "last_attempt": 1797109425.221403,
+      "result": null,
+      "retry_after": 1799701425.401002,
+      "status": "not_found"
+    },
+    "2603.02949": {
+      "last_attempt": 1797109427.5011475,
+      "result": null,
+      "retry_after": 1799701428.294851,
+      "status": "not_found"
+    },
+    "2603.02950": {
+      "last_attempt": 1797109430.395048,
+      "result": null,
+      "retry_after": 1799701430.5728438,
+      "status": "not_found"
+    },
+    "2603.02951": {
+      "last_attempt": 1797109432.6729734,
+      "result": null,
+      "retry_after": 1799701432.8802125,
+      "status": "not_found"
+    },
+    "2603.02955": {
+      "last_attempt": 1797109434.9803426,
+      "result": null,
+      "retry_after": 1799701435.170967,
+      "status": "not_found"
+    },
+    "2603.02960": {
+      "last_attempt": 1797109437.2712896,
+      "result": null,
+      "retry_after": 1799701437.6240284,
+      "status": "not_found"
+    },
+    "2603.02963": {
+      "last_attempt": 1797109439.7242541,
+      "result": null,
+      "retry_after": 1799701439.912992,
+      "status": "not_found"
+    },
+    "2603.02970": {
+      "last_attempt": 1797109442.0131276,
+      "result": null,
+      "retry_after": 1797110342.255581,
+      "status": "transient_error"
+    },
+    "2603.02974": {
+      "last_attempt": 1797109444.3556795,
+      "result": null,
+      "retry_after": 1797110344.6319535,
+      "status": "transient_error"
     }
   },
   "retry_after": 1795622751.1325839,
