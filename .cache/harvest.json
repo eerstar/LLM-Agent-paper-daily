@@ -3,8 +3,8 @@
     "failed_topics": [
       "LLM (General)"
     ],
-    "finished_at": "2026-12-12T06:37:04.035891+00:00",
-    "new_papers": 316,
+    "finished_at": "2026-12-13T05:15:18.296938+00:00",
+    "new_papers": 487,
     "status": "partial",
     "succeeded_topics": [
       "LLM Reasoning & Planning",
@@ -21,14 +21,14 @@
   "last_success_at": "2026-10-20T13:16:49.327991+00:00",
   "topics": {
     "Evaluation / Benchmarks (Agents)": {
-      "covered_through": "2026-12-12",
-      "last_success_at": "2026-12-12T06:37:02.867530+00:00",
-      "papers": 923
+      "covered_through": "2026-12-13",
+      "last_success_at": "2026-12-13T05:15:16.360831+00:00",
+      "papers": 443
     },
     "GUI / Computer Use Agents": {
-      "covered_through": "2026-12-12",
-      "last_success_at": "2026-12-12T06:36:28.611877+00:00",
-      "papers": 63
+      "covered_through": "2026-12-13",
+      "last_success_at": "2026-12-13T05:14:58.410707+00:00",
+      "papers": 26
     },
     "LLM (General)": {
       "covered_through": "2026-10-29",
@@ -37,45 +37,45 @@
       "papers": 602,
       "pending": {
         "end": "2026-12-06",
-        "offset": 5500,
+        "offset": 7000,
         "query": "(LLM OR LLMs OR \"Large Language Model\" OR \"Large Language Models\" OR \"Large-Language Model\" OR \"Large-Language Models\" OR \"Language Model\" OR \"Language Models\" OR \"Foundation Model\" OR \"Foundation Models\" OR \"Instruction Tuning\" OR Instruct OR SFT OR RLHF OR DPO OR Alignment)",
         "start": "2026-10-29"
       }
     },
     "LLM Agents (Core)": {
-      "covered_through": "2026-12-12",
-      "last_success_at": "2026-12-12T06:35:50.002060+00:00",
-      "papers": 288
+      "covered_through": "2026-12-13",
+      "last_success_at": "2026-12-13T05:14:25.015957+00:00",
+      "papers": 138
     },
     "LLM Reasoning & Planning": {
-      "covered_through": "2026-12-12",
-      "last_success_at": "2026-12-12T06:35:40.123501+00:00",
-      "papers": 512
+      "covered_through": "2026-12-13",
+      "last_success_at": "2026-12-13T05:14:17.712541+00:00",
+      "papers": 232
     },
     "Multi-Agent / Collaboration": {
-      "covered_through": "2026-12-12",
-      "last_success_at": "2026-12-12T06:36:14.934988+00:00",
-      "papers": 114
+      "covered_through": "2026-12-13",
+      "last_success_at": "2026-12-13T05:14:46.303920+00:00",
+      "papers": 50
     },
     "Multimodal Agents (VLM)": {
-      "covered_through": "2026-12-12",
-      "last_success_at": "2026-12-12T06:36:38.901265+00:00",
-      "papers": 384
+      "covered_through": "2026-12-13",
+      "last_success_at": "2026-12-13T05:15:05.771333+00:00",
+      "papers": 174
     },
     "RAG / Memory / Long Context for Agents": {
-      "covered_through": "2026-12-12",
-      "last_success_at": "2026-12-12T06:36:07.710489+00:00",
-      "papers": 308
+      "covered_through": "2026-12-13",
+      "last_success_at": "2026-12-13T05:14:40.012844+00:00",
+      "papers": 136
     },
     "Tool Use & Function Calling": {
-      "covered_through": "2026-12-12",
-      "last_success_at": "2026-12-12T06:35:58.436665+00:00",
-      "papers": 185
+      "covered_through": "2026-12-13",
+      "last_success_at": "2026-12-13T05:14:32.337647+00:00",
+      "papers": 81
     },
     "Web / Search / Browsing Agents": {
-      "covered_through": "2026-12-12",
-      "last_success_at": "2026-12-12T06:36:22.190006+00:00",
-      "papers": 193
+      "covered_through": "2026-12-13",
+      "last_success_at": "2026-12-13T05:14:52.618616+00:00",
+      "papers": 85
     }
   }
 }
