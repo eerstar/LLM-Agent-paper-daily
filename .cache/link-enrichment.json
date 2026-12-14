@@ -3,14 +3,14 @@
     "attempted": 40,
     "cached": 0,
     "deferred": 935,
-    "elapsed_seconds": 92.704,
-    "finished_at": 1797193410.1097488,
-    "found": 2,
+    "elapsed_seconds": 94.885,
+    "finished_at": 1797290870.9007354,
+    "found": 5,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 19
+    "updated_rows": 17
   },
-  "next_request_at": 1797193412.2004735,
+  "next_request_at": 1797290872.986896,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -12664,6 +12664,246 @@
       "last_attempt": 1797193409.7618,
       "result": null,
       "retry_after": 1799785410.1004708,
+      "status": "not_found"
+    },
+    "2603.03128": {
+      "last_attempt": 1797290778.3578885,
+      "result": null,
+      "retry_after": 1799882778.6143818,
+      "status": "not_found"
+    },
+    "2603.03130": {
+      "last_attempt": 1797290780.7145076,
+      "result": null,
+      "retry_after": 1799882780.9464471,
+      "status": "not_found"
+    },
+    "2603.03132": {
+      "last_attempt": 1797290783.046533,
+      "result": null,
+      "retry_after": 1797291683.337833,
+      "status": "transient_error"
+    },
+    "2603.03134": {
+      "last_attempt": 1797290785.4379494,
+      "result": null,
+      "retry_after": 1799882785.6514287,
+      "status": "not_found"
+    },
+    "2603.03136": {
+      "last_attempt": 1797290787.7515464,
+      "result": null,
+      "retry_after": 1799882788.1188712,
+      "status": "not_found"
+    },
+    "2603.03137": {
+      "last_attempt": 1797290790.219035,
+      "result": null,
+      "retry_after": 1799882790.5505707,
+      "status": "not_found"
+    },
+    "2603.03138": {
+      "last_attempt": 1797290792.650693,
+      "result": null,
+      "retry_after": 1799882792.89058,
+      "status": "not_found"
+    },
+    "2603.03140": {
+      "last_attempt": 1797290794.9906895,
+      "result": null,
+      "retry_after": 1799882795.2421324,
+      "status": "not_found"
+    },
+    "2603.03141": {
+      "last_attempt": 1797290797.342252,
+      "result": null,
+      "retry_after": 1799882797.5492094,
+      "status": "not_found"
+    },
+    "2603.03142": {
+      "last_attempt": 1797290799.6493285,
+      "result": null,
+      "retry_after": 1799882799.9548633,
+      "status": "not_found"
+    },
+    "2603.03143": {
+      "last_attempt": 1797290802.0549734,
+      "result": null,
+      "retry_after": 1797291702.5121982,
+      "status": "transient_error"
+    },
+    "2603.03144": {
+      "last_attempt": 1797290804.6123142,
+      "result": null,
+      "retry_after": 1799882804.807106,
+      "status": "not_found"
+    },
+    "2603.03145": {
+      "last_attempt": 1797290806.9072154,
+      "result": null,
+      "retry_after": 1799882807.1057756,
+      "status": "not_found"
+    },
+    "2603.03147": {
+      "last_attempt": 1797290809.205883,
+      "result": null,
+      "retry_after": 1797291709.5267723,
+      "status": "transient_error"
+    },
+    "2603.03148": {
+      "last_attempt": 1797290811.6268897,
+      "result": null,
+      "retry_after": 1799882811.8778427,
+      "status": "not_found"
+    },
+    "2603.03152": {
+      "last_attempt": 1797290813.9779603,
+      "result": null,
+      "retry_after": 1799882814.2704012,
+      "status": "not_found"
+    },
+    "2603.03154": {
+      "last_attempt": 1797290816.3705175,
+      "result": null,
+      "retry_after": 1799882816.572283,
+      "status": "not_found"
+    },
+    "2603.03155": {
+      "last_attempt": 1797290818.6724014,
+      "result": null,
+      "retry_after": 1799882818.9603481,
+      "status": "not_found"
+    },
+    "2603.03157": {
+      "last_attempt": 1797290821.0604646,
+      "result": null,
+      "retry_after": 1799882821.3064241,
+      "status": "not_found"
+    },
+    "2603.03165": {
+      "last_attempt": 1797290823.4065392,
+      "result": null,
+      "retry_after": 1799882823.6290236,
+      "status": "not_found"
+    },
+    "2603.03166": {
+      "last_attempt": 1797290825.729134,
+      "result": null,
+      "retry_after": 1799882826.0048635,
+      "status": "not_found"
+    },
+    "2603.03175": {
+      "last_attempt": 1797290828.1049738,
+      "result": null,
+      "retry_after": 1797291728.3623214,
+      "status": "transient_error"
+    },
+    "2603.03176": {
+      "last_attempt": 1797290830.4624405,
+      "result": null,
+      "retry_after": 1799882830.665249,
+      "status": "not_found"
+    },
+    "2603.03177": {
+      "last_attempt": 1797290832.7653337,
+      "result": null,
+      "retry_after": 1797291733.031707,
+      "status": "transient_error"
+    },
+    "2603.03178": {
+      "last_attempt": 1797290835.1318266,
+      "result": null,
+      "retry_after": 1797291735.5902612,
+      "status": "transient_error"
+    },
+    "2603.03179": {
+      "last_attempt": 1797290837.6903777,
+      "result": null,
+      "retry_after": 1799882837.912749,
+      "status": "not_found"
+    },
+    "2603.03180": {
+      "last_attempt": 1797290840.0128696,
+      "result": null,
+      "retry_after": 1799882840.291985,
+      "status": "not_found"
+    },
+    "2603.03181": {
+      "last_attempt": 1797290842.3921046,
+      "result": "https://github.com/yichangliu1224/EEG-Graspbot",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.03183": {
+      "last_attempt": 1797290844.7391636,
+      "result": null,
+      "retry_after": 1799882845.0102959,
+      "status": "not_found"
+    },
+    "2603.03187": {
+      "last_attempt": 1797290847.110412,
+      "result": null,
+      "retry_after": 1799882847.3512046,
+      "status": "not_found"
+    },
+    "2603.03190": {
+      "last_attempt": 1797290849.4512918,
+      "result": null,
+      "retry_after": 1799882849.647587,
+      "status": "not_found"
+    },
+    "2603.03191": {
+      "last_attempt": 1797290851.7476854,
+      "result": null,
+      "retry_after": 1799882851.9489868,
+      "status": "not_found"
+    },
+    "2603.03192": {
+      "last_attempt": 1797290854.0490947,
+      "result": null,
+      "retry_after": 1799882854.2666352,
+      "status": "not_found"
+    },
+    "2603.03194": {
+      "last_attempt": 1797290856.3667233,
+      "result": "https://github.com/AweAI-Team/BeyondSWE",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.03198": {
+      "last_attempt": 1797290858.7898626,
+      "result": "https://github.com/DAXIAORobotics/ACE-Brain-0",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.03199": {
+      "last_attempt": 1797290861.1419053,
+      "result": null,
+      "retry_after": 1799882861.3507838,
+      "status": "not_found"
+    },
+    "2603.03201": {
+      "last_attempt": 1797290863.4508822,
+      "result": null,
+      "retry_after": 1797291763.7178743,
+      "status": "transient_error"
+    },
+    "2603.03202": {
+      "last_attempt": 1797290865.8180246,
+      "result": "https://github.com/TarferSoul/Code2Math",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.03203": {
+      "last_attempt": 1797290868.2203434,
+      "result": "https://github.com/Sela-Omer/Contamination-Detection-Small-LM",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.03205": {
+      "last_attempt": 1797290870.604725,
+      "result": null,
+      "retry_after": 1799882870.8868937,
       "status": "not_found"
     }
   },

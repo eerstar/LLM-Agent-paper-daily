@@ -33931,16 +33931,16 @@
 |**2026-03-03**|**Expanding Universal Machine Learning Interatomic Potentials to 97 Elements Towards Nuclear Applications**|Naoya Kuroda et.al.|[2603.03223](http://arxiv.org/abs/2603.03223)|null|null|
 |**2026-03-03**|**Shape Derivative-Informed Neural Operators with Application to Risk-Averse Shape Optimization**|Xindi Gong et.al.|[2603.03211](http://arxiv.org/abs/2603.03211)|null|null|
 |**2026-03-03**|**Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use**|Aradhye Agarwal et.al.|[2603.03205](http://arxiv.org/abs/2603.03205)|null|null|
-|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|null|null|
-|**2026-03-03**|**ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments**|Ziyang Gong et.al.|[2603.03198](http://arxiv.org/abs/2603.03198)|null|null|
+|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|**[link](https://github.com/TarferSoul/Code2Math)**|null|
+|**2026-03-03**|**ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments**|Ziyang Gong et.al.|[2603.03198](http://arxiv.org/abs/2603.03198)|**[link](https://github.com/DAXIAORobotics/ACE-Brain-0)**|null|
 |**2026-03-03**|**Specificity-aware reinforcement learning for fine-grained open-world classification**|Samuele Angheben et.al.|[2603.03197](http://arxiv.org/abs/2603.03197)|**[link](https://github.com/s-angheben/SpeciaRL)**|null|
 |**2026-03-03**|**Chain of World: World Model Thinking in Latent Motion**|Fuxiang Yang et.al.|[2603.03195](http://arxiv.org/abs/2603.03195)|**[link](https://github.com/fx-hit/CoWVLA)**|null|
-|**2026-03-03**|**BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?**|Guoxin Chen et.al.|[2603.03194](http://arxiv.org/abs/2603.03194)|null|null|
+|**2026-03-03**|**BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?**|Guoxin Chen et.al.|[2603.03194](http://arxiv.org/abs/2603.03194)|**[link](https://github.com/AweAI-Team/BeyondSWE)**|null|
 |**2026-03-03**|**MoD-DPO: Towards Mitigating Cross-modal Hallucinations in Omni LLMs using Modality Decoupled Preference Optimization**|Ashutosh Chaubey et.al.|[2603.03192](http://arxiv.org/abs/2603.03192)|null|null|
 |**2026-03-03**|**A Covering Framework for Offline POMDPs Learning using Belief Space Metric**|Youheng Zhu et.al.|[2603.03191](http://arxiv.org/abs/2603.03191)|null|null|
 |**2026-03-03**|**ProSMA-UNet: Decoder Conditioning for Proximal-Sparse Skip Feature Selection**|Chun-Wun Cheng et.al.|[2603.03187](http://arxiv.org/abs/2603.03187)|null|null|
 |**2026-03-03**|**The multiloop sunset to all orders**|Pierre Vanhove et.al.|[2603.03183](http://arxiv.org/abs/2603.03183)|null|null|
-|**2026-03-03**|**Robotic Grasping and Placement Controlled by EEG-Based Hybrid Visual and Motor Imagery**|Yichang Liu et.al.|[2603.03181](http://arxiv.org/abs/2603.03181)|null|null|
+|**2026-03-03**|**Robotic Grasping and Placement Controlled by EEG-Based Hybrid Visual and Motor Imagery**|Yichang Liu et.al.|[2603.03181](http://arxiv.org/abs/2603.03181)|**[link](https://github.com/yichangliu1224/EEG-Graspbot)**|null|
 |**2026-03-03**|**Energy-Optimal Allocation of Storage in Transmission Grid Networks**|Emile Emery et.al.|[2603.03179](http://arxiv.org/abs/2603.03179)|null|null|
 |**2026-03-03**|**FEAST: Retrieval-Augmented Multi-Hierarchical Food Classification for the FoodEx2 System**|Lorenzo Molfetta et.al.|[2603.03176](http://arxiv.org/abs/2603.03176)|null|null|
 |**2026-03-03**|**Saarthi for AGI: Towards Domain-Specific General Intelligence for Formal Verification**|Aman Kumar et.al.|[2603.03175](http://arxiv.org/abs/2603.03175)|null|null|
@@ -58916,9 +58916,9 @@
 |**2026-03-03**|**NeuroSkill(tm): Proactive Real-Time Agentic System Capable of Modeling Human State of Mind**|Nataliya Kosmyna et.al.|[2603.03212](http://arxiv.org/abs/2603.03212)|null|null|
 |**2026-03-03**|**Understanding and Mitigating Dataset Corruption in LLM Steering**|Cullen Anderson et.al.|[2603.03206](http://arxiv.org/abs/2603.03206)|**[link](https://github.com/cullena20/SteeringLLMsCorruption)**|null|
 |**2026-03-03**|**Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use**|Aradhye Agarwal et.al.|[2603.03205](http://arxiv.org/abs/2603.03205)|null|null|
-|**2026-03-03**|**No Memorization, No Detection: Output Distribution-Based Contamination Detection in Small Language Models**|Omer Sela et.al.|[2603.03203](http://arxiv.org/abs/2603.03203)|null|null|
-|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|null|null|
-|**2026-03-03**|**ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments**|Ziyang Gong et.al.|[2603.03198](http://arxiv.org/abs/2603.03198)|null|null|
+|**2026-03-03**|**No Memorization, No Detection: Output Distribution-Based Contamination Detection in Small Language Models**|Omer Sela et.al.|[2603.03203](http://arxiv.org/abs/2603.03203)|**[link](https://github.com/Sela-Omer/Contamination-Detection-Small-LM)**|null|
+|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|**[link](https://github.com/TarferSoul/Code2Math)**|null|
+|**2026-03-03**|**ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments**|Ziyang Gong et.al.|[2603.03198](http://arxiv.org/abs/2603.03198)|**[link](https://github.com/DAXIAORobotics/ACE-Brain-0)**|null|
 |**2026-03-03**|**Chain of World: World Model Thinking in Latent Motion**|Fuxiang Yang et.al.|[2603.03195](http://arxiv.org/abs/2603.03195)|**[link](https://github.com/fx-hit/CoWVLA)**|null|
 |**2026-03-03**|**MoD-DPO: Towards Mitigating Cross-modal Hallucinations in Omni LLMs using Modality Decoupled Preference Optimization**|Ashutosh Chaubey et.al.|[2603.03192](http://arxiv.org/abs/2603.03192)|null|null|
 |**2026-03-03**|**Type-Aware Retrieval-Augmented Generation with Dependency Closure for Solver-Executable Industrial Optimization Modeling**|Y. Zhong et.al.|[2603.03180](http://arxiv.org/abs/2603.03180)|null|null|
@@ -70921,8 +70921,8 @@
 |**2026-03-03**|**AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework**|Zihang Zeng et.al.|[2603.03233](http://arxiv.org/abs/2603.03233)|null|null|
 |**2026-03-03**|**NeuroSkill(tm): Proactive Real-Time Agentic System Capable of Modeling Human State of Mind**|Nataliya Kosmyna et.al.|[2603.03212](http://arxiv.org/abs/2603.03212)|null|null|
 |**2026-03-03**|**Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use**|Aradhye Agarwal et.al.|[2603.03205](http://arxiv.org/abs/2603.03205)|null|null|
-|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|null|null|
-|**2026-03-03**|**BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?**|Guoxin Chen et.al.|[2603.03194](http://arxiv.org/abs/2603.03194)|null|null|
+|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|**[link](https://github.com/TarferSoul/Code2Math)**|null|
+|**2026-03-03**|**BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?**|Guoxin Chen et.al.|[2603.03194](http://arxiv.org/abs/2603.03194)|**[link](https://github.com/AweAI-Team/BeyondSWE)**|null|
 |**2026-03-03**|**A Covering Framework for Offline POMDPs Learning using Belief Space Metric**|Youheng Zhu et.al.|[2603.03191](http://arxiv.org/abs/2603.03191)|null|null|
 |**2026-03-03**|**Saarthi for AGI: Towards Domain-Specific General Intelligence for Formal Verification**|Aman Kumar et.al.|[2603.03175](http://arxiv.org/abs/2603.03175)|null|null|
 |**2026-03-03**|**From Language to Action: Can LLM-Based Agents Be Used for Embodied Robot Cognition?**|Shinas Shaji et.al.|[2603.03148](http://arxiv.org/abs/2603.03148)|null|null|
@@ -92034,13 +92034,13 @@
 |**2026-03-03**|**Emergent superconducting phases in unconventional $p$-wave magnets: Topological superconductivity, Bogoliubov Fermi surfaces and superconducting diode effect**|Amartya Pal et.al.|[2603.03221](http://arxiv.org/abs/2603.03221)|null|null|
 |**2026-03-03**|**Tropical measures, anisotropic isoperimetric inequality and honeycomb**|Amnon Rosenmann et.al.|[2603.03215](http://arxiv.org/abs/2603.03215)|null|null|
 |**2026-03-03**|**Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use**|Aradhye Agarwal et.al.|[2603.03205](http://arxiv.org/abs/2603.03205)|null|null|
-|**2026-03-03**|**No Memorization, No Detection: Output Distribution-Based Contamination Detection in Small Language Models**|Omer Sela et.al.|[2603.03203](http://arxiv.org/abs/2603.03203)|null|null|
-|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|null|null|
+|**2026-03-03**|**No Memorization, No Detection: Output Distribution-Based Contamination Detection in Small Language Models**|Omer Sela et.al.|[2603.03203](http://arxiv.org/abs/2603.03203)|**[link](https://github.com/Sela-Omer/Contamination-Detection-Small-LM)**|null|
+|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|**[link](https://github.com/TarferSoul/Code2Math)**|null|
 |**2026-03-03**|**A Dynamical Theory of Sequential Retrieval in Input-Driven Hopfield Networks**|Simone Betteti et.al.|[2603.03201](http://arxiv.org/abs/2603.03201)|null|null|
-|**2026-03-03**|**ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments**|Ziyang Gong et.al.|[2603.03198](http://arxiv.org/abs/2603.03198)|null|null|
+|**2026-03-03**|**ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments**|Ziyang Gong et.al.|[2603.03198](http://arxiv.org/abs/2603.03198)|**[link](https://github.com/DAXIAORobotics/ACE-Brain-0)**|null|
 |**2026-03-03**|**Specificity-aware reinforcement learning for fine-grained open-world classification**|Samuele Angheben et.al.|[2603.03197](http://arxiv.org/abs/2603.03197)|**[link](https://github.com/s-angheben/SpeciaRL)**|null|
 |**2026-03-03**|**Chain of World: World Model Thinking in Latent Motion**|Fuxiang Yang et.al.|[2603.03195](http://arxiv.org/abs/2603.03195)|**[link](https://github.com/fx-hit/CoWVLA)**|null|
-|**2026-03-03**|**BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?**|Guoxin Chen et.al.|[2603.03194](http://arxiv.org/abs/2603.03194)|null|null|
+|**2026-03-03**|**BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?**|Guoxin Chen et.al.|[2603.03194](http://arxiv.org/abs/2603.03194)|**[link](https://github.com/AweAI-Team/BeyondSWE)**|null|
 |**2026-03-03**|**Expectation and Acoustic Neural Network Representations Enhance Music Identification from Brain Activity**|Shogo Noguchi et.al.|[2603.03190](http://arxiv.org/abs/2603.03190)|null|null|
 |**2026-03-03**|**Neuro-Symbolic Artificial Intelligence: A Task-Directed Survey in the Black-Box Models Era**|Giovanni Pio Delvecchio et.al.|[2603.03177](http://arxiv.org/abs/2603.03177)|null|null|
 |**2026-03-03**|**From Language to Action: Can LLM-Based Agents Be Used for Embodied Robot Cognition?**|Shinas Shaji et.al.|[2603.03148](http://arxiv.org/abs/2603.03148)|null|null|
@@ -98131,7 +98131,7 @@
 |**2026-03-03**|**Conversational Learning Diagnosis via Reasoning Multi-Turn Interactive Learning**|Fangzhou Yao et.al.|[2603.03236](http://arxiv.org/abs/2603.03236)|null|null|
 |**2026-03-03**|**AI-for-Science Low-code Platform with Bayesian Adversarial Multi-Agent Framework**|Zihang Zeng et.al.|[2603.03233](http://arxiv.org/abs/2603.03233)|null|null|
 |**2026-03-03**|**Learning When to Act or Refuse: Guarding Agentic Reasoning Models for Safe Multi-Step Tool Use**|Aradhye Agarwal et.al.|[2603.03205](http://arxiv.org/abs/2603.03205)|null|null|
-|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|null|null|
+|**2026-03-03**|**Code2Math: Can Your Code Agent Effectively Evolve Math Problems Through Exploration?**|Dadi Guo et.al.|[2603.03202](http://arxiv.org/abs/2603.03202)|**[link](https://github.com/TarferSoul/Code2Math)**|null|
 |**2026-03-03**|**On the biogenic hydrodynamic transport of upward and downward cruising copepods**|Yunxing Su et.al.|[2603.03178](http://arxiv.org/abs/2603.03178)|null|null|
 |**2026-03-03**|**Saarthi for AGI: Towards Domain-Specific General Intelligence for Formal Verification**|Aman Kumar et.al.|[2603.03175](http://arxiv.org/abs/2603.03175)|null|null|
 |**2026-03-03**|**Political Shocks and Price Discovery in Prediction Markets: Evidence from the 2024 U.S. Presidential Election**|Kwok Ping Tsang et.al.|[2603.03152](http://arxiv.org/abs/2603.03152)|null|null|
@@ -113016,11 +113016,11 @@
 |**2026-03-03**|**UniG2U-Bench: Do Unified Models Advance Multimodal Understanding?**|Zimo Wen et.al.|[2603.03241](http://arxiv.org/abs/2603.03241)|null|null|
 |**2026-03-03**|**COP-GEN: Latent Diffusion Transformer for Copernicus Earth Observation Data -- Generation Stochastic by Design**|Miguel Espinosa et.al.|[2603.03239](http://arxiv.org/abs/2603.03239)|null|null|
 |**2026-03-03**|**Deception by Design: A Temporal Dark Patterns Audit of McDonald's Self-Ordering Kiosk Flow**|Aditya Kumar Purohit et.al.|[2603.03218](http://arxiv.org/abs/2603.03218)|null|null|
-|**2026-03-03**|**ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments**|Ziyang Gong et.al.|[2603.03198](http://arxiv.org/abs/2603.03198)|null|null|
+|**2026-03-03**|**ACE-Brain-0: Spatial Intelligence as a Shared Scaffold for Universal Embodiments**|Ziyang Gong et.al.|[2603.03198](http://arxiv.org/abs/2603.03198)|**[link](https://github.com/DAXIAORobotics/ACE-Brain-0)**|null|
 |**2026-03-03**|**Specificity-aware reinforcement learning for fine-grained open-world classification**|Samuele Angheben et.al.|[2603.03197](http://arxiv.org/abs/2603.03197)|**[link](https://github.com/s-angheben/SpeciaRL)**|null|
 |**2026-03-03**|**Chain of World: World Model Thinking in Latent Motion**|Fuxiang Yang et.al.|[2603.03195](http://arxiv.org/abs/2603.03195)|**[link](https://github.com/fx-hit/CoWVLA)**|null|
 |**2026-03-03**|**MoD-DPO: Towards Mitigating Cross-modal Hallucinations in Omni LLMs using Modality Decoupled Preference Optimization**|Ashutosh Chaubey et.al.|[2603.03192](http://arxiv.org/abs/2603.03192)|null|null|
-|**2026-03-03**|**Robotic Grasping and Placement Controlled by EEG-Based Hybrid Visual and Motor Imagery**|Yichang Liu et.al.|[2603.03181](http://arxiv.org/abs/2603.03181)|null|null|
+|**2026-03-03**|**Robotic Grasping and Placement Controlled by EEG-Based Hybrid Visual and Motor Imagery**|Yichang Liu et.al.|[2603.03181](http://arxiv.org/abs/2603.03181)|**[link](https://github.com/yichangliu1224/EEG-Graspbot)**|null|
 |**2026-03-03**|**Energy-Optimal Allocation of Storage in Transmission Grid Networks**|Emile Emery et.al.|[2603.03179](http://arxiv.org/abs/2603.03179)|null|null|
 |**2026-03-03**|**Neuro-Symbolic Artificial Intelligence: A Task-Directed Survey in the Black-Box Models Era**|Giovanni Pio Delvecchio et.al.|[2603.03177](http://arxiv.org/abs/2603.03177)|null|null|
 |**2026-03-03**|**From Language to Action: Can LLM-Based Agents Be Used for Embodied Robot Cognition?**|Shinas Shaji et.al.|[2603.03148](http://arxiv.org/abs/2603.03148)|null|null|
@@ -141829,7 +141829,7 @@
 |**2026-03-03**|**A broadband search for coherent emission in radio-cataclysmic variables**|Margaret E. Ridder et.al.|[2603.03209](http://arxiv.org/abs/2603.03209)|null|null|
 |**2026-03-03**|**I-CAM-UV: Integrating Causal Graphs over Non-Identical Variable Sets Using Causal Additive Models with Unobserved Variables**|Hirofumi Suzuki et.al.|[2603.03207](http://arxiv.org/abs/2603.03207)|null|null|
 |**2026-03-03**|**Search for a massless particle beyond the Standard Model in the $Ξ^0\toΛ+ \text{invisible}$ decay**|BESIII Collaboration et.al.|[2603.03199](http://arxiv.org/abs/2603.03199)|null|null|
-|**2026-03-03**|**BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?**|Guoxin Chen et.al.|[2603.03194](http://arxiv.org/abs/2603.03194)|null|null|
+|**2026-03-03**|**BeyondSWE: Can Current Code Agent Survive Beyond Single-Repo Bug Fixing?**|Guoxin Chen et.al.|[2603.03194](http://arxiv.org/abs/2603.03194)|**[link](https://github.com/AweAI-Team/BeyondSWE)**|null|
 |**2026-03-03**|**Achieving speedup in Dark Matter search experiments with a transmon-based NISQ algorithm**|Roberto Moretti et.al.|[2603.03157](http://arxiv.org/abs/2603.03157)|null|null|
 |**2026-03-03**|**Extending the saemix package for R to fit non Gaussian outcomes**|Emmanuelle Comets et.al.|[2603.03154](http://arxiv.org/abs/2603.03154)|null|null|
 |**2026-03-03**|**The Household Impact of Generative AI: Evidence from Internet Browsing Behavior**|Michael Blank et.al.|[2603.03144](http://arxiv.org/abs/2603.03144)|null|null|
