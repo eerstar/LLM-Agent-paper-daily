@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 932,
-    "elapsed_seconds": 95.112,
-    "finished_at": 1797384897.8844202,
-    "found": 1,
+    "deferred": 929,
+    "elapsed_seconds": 100.101,
+    "finished_at": 1797438036.5952907,
+    "found": 3,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 1
+    "updated_rows": 3
   },
-  "next_request_at": 1797384899.9749477,
+  "next_request_at": 1797438038.687028,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -13144,6 +13144,246 @@
       "last_attempt": 1797384897.474331,
       "result": null,
       "retry_after": 1799976897.8749452,
+      "status": "not_found"
+    },
+    "2603.03555": {
+      "last_attempt": 1797437938.1683033,
+      "result": null,
+      "retry_after": 1800029938.89235,
+      "status": "not_found"
+    },
+    "2603.03565": {
+      "last_attempt": 1797437940.9924579,
+      "result": null,
+      "retry_after": 1800029941.4987082,
+      "status": "not_found"
+    },
+    "2603.03590": {
+      "last_attempt": 1797437943.59881,
+      "result": null,
+      "retry_after": 1800029943.8775096,
+      "status": "not_found"
+    },
+    "2603.03595": {
+      "last_attempt": 1797437945.9776106,
+      "result": null,
+      "retry_after": 1800029946.2422638,
+      "status": "not_found"
+    },
+    "2603.03610": {
+      "last_attempt": 1797437948.342366,
+      "result": null,
+      "retry_after": 1797438848.6973944,
+      "status": "transient_error"
+    },
+    "2603.03613": {
+      "last_attempt": 1797437950.7974997,
+      "result": null,
+      "retry_after": 1800029951.0716152,
+      "status": "not_found"
+    },
+    "2603.03617": {
+      "last_attempt": 1797437953.1717236,
+      "result": null,
+      "retry_after": 1800029953.6409388,
+      "status": "not_found"
+    },
+    "2603.03630": {
+      "last_attempt": 1797437955.7410402,
+      "result": null,
+      "retry_after": 1800029955.9717534,
+      "status": "not_found"
+    },
+    "2603.03643": {
+      "last_attempt": 1797437958.0718565,
+      "result": null,
+      "retry_after": 1800029958.4649112,
+      "status": "not_found"
+    },
+    "2603.03647": {
+      "last_attempt": 1797437960.5650368,
+      "result": null,
+      "retry_after": 1800029960.9567966,
+      "status": "not_found"
+    },
+    "2603.03663": {
+      "last_attempt": 1797437963.0568986,
+      "result": null,
+      "retry_after": 1800029963.7556427,
+      "status": "not_found"
+    },
+    "2603.03664": {
+      "last_attempt": 1797437965.8557494,
+      "result": null,
+      "retry_after": 1797438866.3094873,
+      "status": "transient_error"
+    },
+    "2603.03677": {
+      "last_attempt": 1797437968.4099047,
+      "result": "https://github.com/Lingxi-mental-health/MIND",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.03680": {
+      "last_attempt": 1797437970.9595048,
+      "result": "https://github.com/Lu-Yang666/MAGE",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.03686": {
+      "last_attempt": 1797437973.502283,
+      "result": null,
+      "retry_after": 1800029973.8291516,
+      "status": "not_found"
+    },
+    "2603.03707": {
+      "last_attempt": 1797437975.929248,
+      "result": null,
+      "retry_after": 1800029976.5147243,
+      "status": "not_found"
+    },
+    "2603.03708": {
+      "last_attempt": 1797437978.6148233,
+      "result": null,
+      "retry_after": 1800029979.074159,
+      "status": "not_found"
+    },
+    "2603.03741": {
+      "last_attempt": 1797437981.174255,
+      "result": null,
+      "retry_after": 1797438881.6143444,
+      "status": "transient_error"
+    },
+    "2603.03745": {
+      "last_attempt": 1797437983.7144432,
+      "result": null,
+      "retry_after": 1800029984.1723917,
+      "status": "not_found"
+    },
+    "2603.03756": {
+      "last_attempt": 1797437986.272503,
+      "result": null,
+      "retry_after": 1800029986.7030935,
+      "status": "not_found"
+    },
+    "2603.03759": {
+      "last_attempt": 1797437988.8031979,
+      "result": null,
+      "retry_after": 1797438889.1652622,
+      "status": "transient_error"
+    },
+    "2603.03768": {
+      "last_attempt": 1797437991.2653553,
+      "result": null,
+      "retry_after": 1797438891.7282295,
+      "status": "transient_error"
+    },
+    "2603.03779": {
+      "last_attempt": 1797437993.8283293,
+      "result": null,
+      "retry_after": 1800029994.0696478,
+      "status": "not_found"
+    },
+    "2603.03780": {
+      "last_attempt": 1797437996.1697612,
+      "result": null,
+      "retry_after": 1797438896.6157677,
+      "status": "transient_error"
+    },
+    "2603.03781": {
+      "last_attempt": 1797437998.7158685,
+      "result": null,
+      "retry_after": 1800029999.2143056,
+      "status": "not_found"
+    },
+    "2603.03784": {
+      "last_attempt": 1797438001.3143928,
+      "result": null,
+      "retry_after": 1800030001.6964505,
+      "status": "not_found"
+    },
+    "2603.03809": {
+      "last_attempt": 1797438003.79655,
+      "result": null,
+      "retry_after": 1800030004.166107,
+      "status": "not_found"
+    },
+    "2603.03810": {
+      "last_attempt": 1797438006.2662408,
+      "result": null,
+      "retry_after": 1800030006.587088,
+      "status": "not_found"
+    },
+    "2603.03820": {
+      "last_attempt": 1797438008.6871846,
+      "result": null,
+      "retry_after": 1800030009.0700426,
+      "status": "not_found"
+    },
+    "2603.03824": {
+      "last_attempt": 1797438011.1701403,
+      "result": null,
+      "retry_after": 1800030011.7097814,
+      "status": "not_found"
+    },
+    "2603.03848": {
+      "last_attempt": 1797438013.8098798,
+      "result": null,
+      "retry_after": 1797438914.1964755,
+      "status": "transient_error"
+    },
+    "2603.03857": {
+      "last_attempt": 1797438016.2965875,
+      "result": null,
+      "retry_after": 1800030016.9135134,
+      "status": "not_found"
+    },
+    "2603.03881": {
+      "last_attempt": 1797438019.0136142,
+      "result": null,
+      "retry_after": 1800030019.3748999,
+      "status": "not_found"
+    },
+    "2603.03911": {
+      "last_attempt": 1797438021.4749947,
+      "result": null,
+      "retry_after": 1800030021.9329927,
+      "status": "not_found"
+    },
+    "2603.03915": {
+      "last_attempt": 1797438024.0330758,
+      "result": null,
+      "retry_after": 1800030024.3746305,
+      "status": "not_found"
+    },
+    "2603.03931": {
+      "last_attempt": 1797438026.474727,
+      "result": null,
+      "retry_after": 1800030026.8289092,
+      "status": "not_found"
+    },
+    "2603.03953": {
+      "last_attempt": 1797438028.9289947,
+      "result": null,
+      "retry_after": 1800030029.214011,
+      "status": "not_found"
+    },
+    "2603.03955": {
+      "last_attempt": 1797438031.3141034,
+      "result": "https://github.com/distanceLu/GIPO",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.03977": {
+      "last_attempt": 1797438033.7910995,
+      "result": null,
+      "retry_after": 1797438934.1575518,
+      "status": "transient_error"
+    },
+    "2603.03978": {
+      "last_attempt": 1797438036.2576473,
+      "result": null,
+      "retry_after": 1800030036.5870261,
       "status": "not_found"
     }
   },
