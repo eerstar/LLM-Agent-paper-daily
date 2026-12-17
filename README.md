@@ -299,6 +299,22 @@
 
 |Publish Date|Title|Authors|PDF|Code|Model|
 |---|---|---|---|---|---|
+|**2026-12-16**|**Sampling a Language Model by Perturbing Its Weights**|Akshat Gupta et.al.|[2612.27227](https://arxiv.org/abs/2612.27227)|null|null|
+|**2026-12-16**|**MOSAIC: Benchmarking Late-Bound Robotic Manipulation**|Tingyi Yang et.al.|[2612.27226](https://arxiv.org/abs/2612.27226)|null|null|
+|**2026-12-16**|**Experimental advantages from tunable space-time tradeoffs in quantum circuits**|David T. Stephen et.al.|[2612.27216](https://arxiv.org/abs/2612.27216)|null|null|
+|**2026-12-16**|**Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development**|Mantas Mazeika et.al.|[2612.27214](https://arxiv.org/abs/2612.27214)|null|null|
+|**2026-12-16**|**Counting Lattice Rectangles in $n^{o(1)}$ Bit Operations**|Dmitry Babichev et.al.|[2612.27194](https://arxiv.org/abs/2612.27194)|null|null|
+|**2026-12-16**|**Perceptually Uniform Sliders for 3D Editing**|David Serrano-Lozano et.al.|[2612.27192](https://arxiv.org/abs/2612.27192)|null|null|
+|**2026-12-16**|**Conformal Prediction Under Calibration Data Leakage in Language Models**|Renjitha Kulavil et.al.|[2612.27189](https://arxiv.org/abs/2612.27189)|null|null|
+|**2026-12-16**|**You Only Denoise Once: $L_1$ Fine-Tuning for One-Step Action Prediction in World Action Models**|Haodong Li et.al.|[2612.27170](https://arxiv.org/abs/2612.27170)|null|null|
+|**2026-12-16**|**Efficient Nonorthogonal Configuration Interaction via Active-Space Hamiltonian Precontraction and Polynomial Determinant-Derivative Contraction**|Teng-Shuo Zhang et.al.|[2612.27168](https://arxiv.org/abs/2612.27168)|null|null|
+|**2026-12-16**|**Focused Diffusion: Improving Diffusion Vision-Language Models through Modality-Aware Masking**|Alexander Agroskin et.al.|[2612.27166](https://arxiv.org/abs/2612.27166)|null|null|
+|**2026-12-16**|**The full four-loop contribution to the pressure of cold and dense QCD**|Aapeli Kärkkäinen et.al.|[2612.27160](https://arxiv.org/abs/2612.27160)|null|null|
+|**2026-12-16**|**SSUP3R: Geometric 3D Vision That Surpasses Its Supervision**|Junyu Xie et.al.|[2612.27153](https://arxiv.org/abs/2612.27153)|null|null|
+|**2026-12-16**|**Prediction-Powered Corpus Mining: Coverage-Valid Statistics from Scarce Labels**|Jing Wang et.al.|[2612.27149](https://arxiv.org/abs/2612.27149)|null|null|
+|**2026-12-16**|**Soft-photon resummation with leading-logarithmic collinear accuracy to all orders**|Alan Price et.al.|[2612.27148](https://arxiv.org/abs/2612.27148)|null|null|
+|**2026-12-16**|**Specifying and Verifying Properties of Numerical Schemes**|Aditya Rastogi et.al.|[2612.27144](https://arxiv.org/abs/2612.27144)|**[link](https://github.com/thunderInfy/verifier-physics)**|null|
+|**2026-12-16**|**Maternal Education, Birth Spacing, and Under-5 Mortality in 77 Low- and Middle-Income Countries: A Joint Counterfactual Analysis of Attributable Burden**|Md Muhtasim Munif Fahim et.al.|[2612.27140](https://arxiv.org/abs/2612.27140)|null|null|
 |**2026-12-16**|**Alternative Force Splittings for Cosmological Tree-Particle-Mesh Simulations**|Timon Thomas et.al.|[2612.27139](https://arxiv.org/abs/2612.27139)|null|null|
 |**2026-12-16**|**Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows**|Joseph David Quinn-Vitabile et.al.|[2612.27124](https://arxiv.org/abs/2612.27124)|null|null|
 |**2026-12-16**|**Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning**|Xinkun Wang et.al.|[2612.27115](https://arxiv.org/abs/2612.27115)|null|null|
