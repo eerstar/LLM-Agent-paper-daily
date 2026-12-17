@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 929,
-    "elapsed_seconds": 100.101,
-    "finished_at": 1797438036.5952907,
-    "found": 3,
+    "deferred": 958,
+    "elapsed_seconds": 92.556,
+    "finished_at": 1797508603.3551369,
+    "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
     "updated_rows": 3
   },
-  "next_request_at": 1797438038.687028,
+  "next_request_at": 1797508605.4455137,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -13384,6 +13384,246 @@
       "last_attempt": 1797438036.2576473,
       "result": null,
       "retry_after": 1800030036.5870261,
+      "status": "not_found"
+    },
+    "2603.03984": {
+      "last_attempt": 1797508512.442798,
+      "result": null,
+      "retry_after": 1797509412.722541,
+      "status": "transient_error"
+    },
+    "2603.03988": {
+      "last_attempt": 1797508514.8226838,
+      "result": null,
+      "retry_after": 1800100514.9704554,
+      "status": "not_found"
+    },
+    "2603.03991": {
+      "last_attempt": 1797508517.070569,
+      "result": null,
+      "retry_after": 1800100517.2981386,
+      "status": "not_found"
+    },
+    "2603.04019": {
+      "last_attempt": 1797508519.3982325,
+      "result": null,
+      "retry_after": 1797509419.7105029,
+      "status": "transient_error"
+    },
+    "2603.04024": {
+      "last_attempt": 1797508521.8106112,
+      "result": null,
+      "retry_after": 1800100522.0922897,
+      "status": "not_found"
+    },
+    "2603.04027": {
+      "last_attempt": 1797508524.1924353,
+      "result": null,
+      "retry_after": 1800100524.503991,
+      "status": "not_found"
+    },
+    "2603.04029": {
+      "last_attempt": 1797508526.6041014,
+      "result": null,
+      "retry_after": 1800100526.8400784,
+      "status": "not_found"
+    },
+    "2603.04034": {
+      "last_attempt": 1797508528.9402819,
+      "result": null,
+      "retry_after": 1800100529.11993,
+      "status": "not_found"
+    },
+    "2603.04037": {
+      "last_attempt": 1797508531.2200365,
+      "result": null,
+      "retry_after": 1800100531.4804857,
+      "status": "not_found"
+    },
+    "2603.04042": {
+      "last_attempt": 1797508533.5807538,
+      "result": null,
+      "retry_after": 1800100533.7581077,
+      "status": "not_found"
+    },
+    "2603.04050": {
+      "last_attempt": 1797508535.8582208,
+      "result": null,
+      "retry_after": 1800100536.1286452,
+      "status": "not_found"
+    },
+    "2603.04058": {
+      "last_attempt": 1797508538.2288067,
+      "result": null,
+      "retry_after": 1800100538.5069072,
+      "status": "not_found"
+    },
+    "2603.04068": {
+      "last_attempt": 1797508540.6070192,
+      "result": null,
+      "retry_after": 1800100540.830521,
+      "status": "not_found"
+    },
+    "2603.04079": {
+      "last_attempt": 1797508542.9306614,
+      "result": null,
+      "retry_after": 1800100543.1818433,
+      "status": "not_found"
+    },
+    "2603.04088": {
+      "last_attempt": 1797508545.281965,
+      "result": null,
+      "retry_after": 1800100545.4420981,
+      "status": "not_found"
+    },
+    "2603.04092": {
+      "last_attempt": 1797508547.5422134,
+      "result": null,
+      "retry_after": 1797509447.8208077,
+      "status": "transient_error"
+    },
+    "2603.04095": {
+      "last_attempt": 1797508549.9209197,
+      "result": null,
+      "retry_after": 1800100550.1191447,
+      "status": "not_found"
+    },
+    "2603.04105": {
+      "last_attempt": 1797508552.219283,
+      "result": null,
+      "retry_after": 1800100552.4855325,
+      "status": "not_found"
+    },
+    "2603.04126": {
+      "last_attempt": 1797508554.585668,
+      "result": null,
+      "retry_after": 1800100554.7471871,
+      "status": "not_found"
+    },
+    "2603.04129": {
+      "last_attempt": 1797508556.847334,
+      "result": null,
+      "retry_after": 1800100557.027163,
+      "status": "not_found"
+    },
+    "2603.04133": {
+      "last_attempt": 1797508559.127271,
+      "result": null,
+      "retry_after": 1800100559.2768962,
+      "status": "not_found"
+    },
+    "2603.04134": {
+      "last_attempt": 1797508561.3770187,
+      "result": null,
+      "retry_after": 1800100561.583582,
+      "status": "not_found"
+    },
+    "2603.04139": {
+      "last_attempt": 1797508563.6837082,
+      "result": null,
+      "retry_after": 1800100563.945001,
+      "status": "not_found"
+    },
+    "2603.04140": {
+      "last_attempt": 1797508566.0451527,
+      "result": null,
+      "retry_after": 1800100566.2045803,
+      "status": "not_found"
+    },
+    "2603.04142": {
+      "last_attempt": 1797508568.304693,
+      "result": null,
+      "retry_after": 1800100568.5032046,
+      "status": "not_found"
+    },
+    "2603.04145": {
+      "last_attempt": 1797508570.6033351,
+      "result": null,
+      "retry_after": 1800100570.9497654,
+      "status": "not_found"
+    },
+    "2603.04149": {
+      "last_attempt": 1797508573.0499213,
+      "result": null,
+      "retry_after": 1800100573.2845225,
+      "status": "not_found"
+    },
+    "2603.04150": {
+      "last_attempt": 1797508575.3846974,
+      "result": null,
+      "retry_after": 1800100575.5934317,
+      "status": "not_found"
+    },
+    "2603.04152": {
+      "last_attempt": 1797508577.6936133,
+      "result": null,
+      "retry_after": 1800100577.9242105,
+      "status": "not_found"
+    },
+    "2603.04158": {
+      "last_attempt": 1797508580.0243545,
+      "result": "https://github.com/d-finite/GarmentPile2",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.04160": {
+      "last_attempt": 1797508582.3925612,
+      "result": null,
+      "retry_after": 1800100582.5581696,
+      "status": "not_found"
+    },
+    "2603.04163": {
+      "last_attempt": 1797508584.6582642,
+      "result": null,
+      "retry_after": 1800100584.8636954,
+      "status": "not_found"
+    },
+    "2603.04169": {
+      "last_attempt": 1797508586.9637935,
+      "result": null,
+      "retry_after": 1800100587.1283882,
+      "status": "not_found"
+    },
+    "2603.04171": {
+      "last_attempt": 1797508589.228503,
+      "result": null,
+      "retry_after": 1800100589.4220226,
+      "status": "not_found"
+    },
+    "2603.04173": {
+      "last_attempt": 1797508591.522145,
+      "result": null,
+      "retry_after": 1800100591.7882967,
+      "status": "not_found"
+    },
+    "2603.04177": {
+      "last_attempt": 1797508593.888538,
+      "result": "https://github.com/logic-star-ai/codetaste",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.04180": {
+      "last_attempt": 1797508596.2248144,
+      "result": null,
+      "retry_after": 1800100596.440032,
+      "status": "not_found"
+    },
+    "2603.04187": {
+      "last_attempt": 1797508598.5402005,
+      "result": null,
+      "retry_after": 1800100598.7402008,
+      "status": "not_found"
+    },
+    "2603.04200": {
+      "last_attempt": 1797508600.8403134,
+      "result": null,
+      "retry_after": 1800100601.0350366,
+      "status": "not_found"
+    },
+    "2603.04201": {
+      "last_attempt": 1797508603.1351504,
+      "result": null,
+      "retry_after": 1800100603.3455112,
       "status": "not_found"
     }
   },
