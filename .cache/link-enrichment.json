@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 974,
-    "elapsed_seconds": 96.284,
-    "finished_at": 1797678089.529657,
-    "found": 1,
+    "deferred": 968,
+    "elapsed_seconds": 94.932,
+    "finished_at": 1797765037.9032903,
+    "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 5
+    "updated_rows": 2
   },
-  "next_request_at": 1797678091.6148753,
+  "next_request_at": 1797765039.9877942,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -14104,6 +14104,246 @@
       "last_attempt": 1797678089.3066494,
       "result": null,
       "retry_after": 1800270089.5148726,
+      "status": "not_found"
+    },
+    "2603.04389": {
+      "last_attempt": 1797764945.406666,
+      "result": null,
+      "retry_after": 1797765845.7240455,
+      "status": "transient_error"
+    },
+    "2603.04390": {
+      "last_attempt": 1797764947.8241842,
+      "result": null,
+      "retry_after": 1800356948.0919292,
+      "status": "not_found"
+    },
+    "2603.04393": {
+      "last_attempt": 1797764950.192038,
+      "result": null,
+      "retry_after": 1797765850.6304865,
+      "status": "transient_error"
+    },
+    "2603.04394": {
+      "last_attempt": 1797764952.7306042,
+      "result": null,
+      "retry_after": 1800356953.058378,
+      "status": "not_found"
+    },
+    "2603.04398": {
+      "last_attempt": 1797764955.1584818,
+      "result": null,
+      "retry_after": 1797765855.4098508,
+      "status": "transient_error"
+    },
+    "2603.04399": {
+      "last_attempt": 1797764957.5099468,
+      "result": null,
+      "retry_after": 1800356957.729305,
+      "status": "not_found"
+    },
+    "2603.04548": {
+      "last_attempt": 1797764959.8294253,
+      "result": null,
+      "retry_after": 1800356960.0900412,
+      "status": "not_found"
+    },
+    "2603.04575": {
+      "last_attempt": 1797764962.190179,
+      "result": null,
+      "retry_after": 1800356962.3680313,
+      "status": "not_found"
+    },
+    "2603.04646": {
+      "last_attempt": 1797764964.4681315,
+      "result": null,
+      "retry_after": 1800356964.7081084,
+      "status": "not_found"
+    },
+    "2603.04651": {
+      "last_attempt": 1797764966.8082018,
+      "result": null,
+      "retry_after": 1800356967.1029294,
+      "status": "not_found"
+    },
+    "2603.04656": {
+      "last_attempt": 1797764969.2030423,
+      "result": null,
+      "retry_after": 1800356969.4199831,
+      "status": "not_found"
+    },
+    "2603.04659": {
+      "last_attempt": 1797764971.5200949,
+      "result": null,
+      "retry_after": 1800356971.7914498,
+      "status": "not_found"
+    },
+    "2603.04740": {
+      "last_attempt": 1797764973.891558,
+      "result": null,
+      "retry_after": 1800356974.1413355,
+      "status": "not_found"
+    },
+    "2603.04750": {
+      "last_attempt": 1797764976.241454,
+      "result": null,
+      "retry_after": 1800356976.4588099,
+      "status": "not_found"
+    },
+    "2603.04762": {
+      "last_attempt": 1797764978.558941,
+      "result": null,
+      "retry_after": 1800356978.7684586,
+      "status": "not_found"
+    },
+    "2603.04792": {
+      "last_attempt": 1797764980.868579,
+      "result": null,
+      "retry_after": 1800356981.0471048,
+      "status": "not_found"
+    },
+    "2603.04833": {
+      "last_attempt": 1797764983.147213,
+      "result": null,
+      "retry_after": 1797765883.4068007,
+      "status": "transient_error"
+    },
+    "2603.04836": {
+      "last_attempt": 1797764985.506916,
+      "result": null,
+      "retry_after": 1800356985.7538176,
+      "status": "not_found"
+    },
+    "2603.04846": {
+      "last_attempt": 1797764987.8539374,
+      "result": null,
+      "retry_after": 1797765888.1582406,
+      "status": "transient_error"
+    },
+    "2603.04852": {
+      "last_attempt": 1797764990.25835,
+      "result": null,
+      "retry_after": 1800356990.455768,
+      "status": "not_found"
+    },
+    "2603.04855": {
+      "last_attempt": 1797764992.555893,
+      "result": null,
+      "retry_after": 1800356992.8254879,
+      "status": "not_found"
+    },
+    "2603.04864": {
+      "last_attempt": 1797764994.9256022,
+      "result": null,
+      "retry_after": 1800356995.1167219,
+      "status": "not_found"
+    },
+    "2603.04873": {
+      "last_attempt": 1797764997.2168307,
+      "result": null,
+      "retry_after": 1797765897.4465706,
+      "status": "transient_error"
+    },
+    "2603.04893": {
+      "last_attempt": 1797764999.5466704,
+      "result": null,
+      "retry_after": 1800356999.760049,
+      "status": "not_found"
+    },
+    "2603.04902": {
+      "last_attempt": 1797765001.8604002,
+      "result": null,
+      "retry_after": 1800357002.0479147,
+      "status": "not_found"
+    },
+    "2603.04904": {
+      "last_attempt": 1797765004.1480138,
+      "result": null,
+      "retry_after": 1800357004.7573402,
+      "status": "not_found"
+    },
+    "2603.04905": {
+      "last_attempt": 1797765006.857467,
+      "result": null,
+      "retry_after": 1800357007.0353816,
+      "status": "not_found"
+    },
+    "2603.04919": {
+      "last_attempt": 1797765009.135624,
+      "result": null,
+      "retry_after": 1800357009.3221238,
+      "status": "not_found"
+    },
+    "2603.04932": {
+      "last_attempt": 1797765011.4222243,
+      "result": null,
+      "retry_after": 1800357011.6920915,
+      "status": "not_found"
+    },
+    "2603.04946": {
+      "last_attempt": 1797765013.7921848,
+      "result": null,
+      "retry_after": 1800357014.0095215,
+      "status": "not_found"
+    },
+    "2603.04948": {
+      "last_attempt": 1797765016.1096253,
+      "result": null,
+      "retry_after": 1800357016.4303198,
+      "status": "not_found"
+    },
+    "2603.04949": {
+      "last_attempt": 1797765018.5304415,
+      "result": "https://github.com/sparklabutah/timewarp",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.04964": {
+      "last_attempt": 1797765020.95771,
+      "result": null,
+      "retry_after": 1800357021.2833734,
+      "status": "not_found"
+    },
+    "2603.04976": {
+      "last_attempt": 1797765023.383487,
+      "result": null,
+      "retry_after": 1800357023.5671444,
+      "status": "not_found"
+    },
+    "2603.04977": {
+      "last_attempt": 1797765025.667271,
+      "result": "https://github.com/Haorane/VideoHV-Agent",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.04996": {
+      "last_attempt": 1797765028.096457,
+      "result": null,
+      "retry_after": 1800357028.5926185,
+      "status": "not_found"
+    },
+    "2603.05000": {
+      "last_attempt": 1797765030.6927683,
+      "result": null,
+      "retry_after": 1800357030.9361298,
+      "status": "not_found"
+    },
+    "2603.05006": {
+      "last_attempt": 1797765033.0362673,
+      "result": null,
+      "retry_after": 1800357033.2149165,
+      "status": "not_found"
+    },
+    "2603.05016": {
+      "last_attempt": 1797765035.315032,
+      "result": null,
+      "retry_after": 1800357035.6071742,
+      "status": "not_found"
+    },
+    "2603.05020": {
+      "last_attempt": 1797765037.707294,
+      "result": null,
+      "retry_after": 1800357037.8877907,
       "status": "not_found"
     }
   },
