@@ -43518,7 +43518,7 @@ layout: default
 |**2026-03-05**|**Escaping the Hydrolysis Trap: An Agentic Workflow for Inverse Design of Durable Photocatalytic Covalent Organic Frameworks**|Iman Peivaste et.al.|[2603.05188](http://arxiv.org/abs/2603.05188)|null|null|
 |**2026-03-05**|**Critic in the Loop: A Tri-System VLA Framework for Robust Long-Horizon Manipulation**|Pengfei Yi et.al.|[2603.05185](http://arxiv.org/abs/2603.05185)|null|null|
 |**2026-03-05**|**Double-sphere enhanced optomechanical spectroscopy constrains symmetron dark energy**|Jiawei Li et.al.|[2603.05090](http://arxiv.org/abs/2603.05090)|null|null|
-|**2026-03-05**|**WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents**|Sicheng Fan et.al.|[2603.05044](http://arxiv.org/abs/2603.05044)|null|null|
+|**2026-03-05**|**WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents**|Sicheng Fan et.al.|[2603.05044](http://arxiv.org/abs/2603.05044)|**[link](https://github.com/sicheng-fan/WebFactory)**|null|
 |**2026-03-05**|**Exploiting Intermediate Reconstructions in Optical Coherence Tomography for Test-Time Adaption of Medical Image Segmentation**|Thomas Pinetz et.al.|[2603.05041](http://arxiv.org/abs/2603.05041)|null|null|
 |**2026-03-05**|**HiFlow: Hierarchical Feedback-Driven Optimization for Constrained Long-Form Text Generation**|Yifan Zhu et.al.|[2603.04996](http://arxiv.org/abs/2603.04996)|null|null|
 |**2026-03-05**|**3D-RFT: Reinforcement Fine-Tuning for Video-based 3D Scene Understanding**|Xiongkun Linghu et.al.|[2603.04976](http://arxiv.org/abs/2603.04976)|null|**[link](https://huggingface.co/EricLHK/3D-RFT)**|
@@ -80661,12 +80661,12 @@ layout: default
 |**2026-03-05**|**Bidirectional Curriculum Generation: A Multi-Agent Framework for Data-Efficient Mathematical Reasoning**|Boren Hu et.al.|[2603.05120](http://arxiv.org/abs/2603.05120)|null|null|
 |**2026-03-05**|**Decoupling Task and Behavior: A Two-Stage Reward Curriculum in Reinforcement Learning for Robotics**|Kilian Freitag et.al.|[2603.05113](http://arxiv.org/abs/2603.05113)|null|null|
 |**2026-03-05**|**UniM: A Unified Any-to-Any Interleaved Multimodal Benchmark**|Yanlin Li et.al.|[2603.05075](http://arxiv.org/abs/2603.05075)|null|null|
-|**2026-03-05**|**Jagarin: A Three-Layer Architecture for Hibernating Personal Duty Agents on Mobile**|Ravi Kiran Kadaboina et.al.|[2603.05069](http://arxiv.org/abs/2603.05069)|null|null|
+|**2026-03-05**|**Jagarin: A Three-Layer Architecture for Hibernating Personal Duty Agents on Mobile**|Ravi Kiran Kadaboina et.al.|[2603.05069](http://arxiv.org/abs/2603.05069)|**[link](https://github.com/ravikiran438/jagarin)**|null|
 |**2026-03-05**|**Reward-Conditioned Reinforcement Learning**|Michal Nauman et.al.|[2603.05066](http://arxiv.org/abs/2603.05066)|**[link](https://github.com/TrentBrick/RewardConditionedUDRL)**|null|
-|**2026-03-05**|**WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents**|Sicheng Fan et.al.|[2603.05044](http://arxiv.org/abs/2603.05044)|null|null|
+|**2026-03-05**|**WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents**|Sicheng Fan et.al.|[2603.05044](http://arxiv.org/abs/2603.05044)|**[link](https://github.com/sicheng-fan/WebFactory)**|null|
 |**2026-03-05**|**CoIn3D: Revisiting Configuration-Invariant Multi-Camera 3D Object Detection**|Zhaonian Kuang et.al.|[2603.05042](http://arxiv.org/abs/2603.05042)|null|null|
 |**2026-03-05**|**AegisUI: Behavioral Anomaly Detection for Structured User Interface Protocols in AI Agent Systems**|Mohd Safwan Uddin et.al.|[2603.05031](http://arxiv.org/abs/2603.05031)|null|null|
-|**2026-03-05**|**Survive at All Costs: Exploring LLM's Risky Behaviors under Survival Pressure**|Yida Lu et.al.|[2603.05028](http://arxiv.org/abs/2603.05028)|null|null|
+|**2026-03-05**|**Survive at All Costs: Exploring LLM's Risky Behaviors under Survival Pressure**|Yida Lu et.al.|[2603.05028](http://arxiv.org/abs/2603.05028)|**[link](https://github.com/thu-coai/Survive-at-All-Costs)**|null|
 |**2026-03-05**|**S5-SHB Agent: Society 5.0 enabled Multi-model Agentic Blockchain Framework for Smart Home**|Janani Rangila et.al.|[2603.05027](http://arxiv.org/abs/2603.05027)|null|null|
 |**2026-03-04**|**A Dual-Helix Governance Approach Towards Reliable Agentic AI for WebGIS Development**|Boyuan et.al.|[2603.04390](http://arxiv.org/abs/2603.04390)|null|null|
 |**2026-03-04**|**AgentIR: Reasoning-Aware Retrival for Deep Research Agents**|Zijian Chen et.al.|[2603.04384](http://arxiv.org/abs/2603.04384)|**[link](https://github.com/texttron/AgentIR)**|null|
@@ -112019,7 +112019,7 @@ layout: default
 |**2026-03-05**|**SWARM-SLR AIssistant: A Unified Framework for Scalable Systematic Literature Review Automation**|Tim Wittenborg et.al.|[2603.05177](http://arxiv.org/abs/2603.05177)|null|null|
 |**2026-03-05**|**MedCoRAG: Interpretable Hepatology Diagnosis via Hybrid Evidence Retrieval and Multispecialty Consensus**|Zheng Li et.al.|[2603.05129](http://arxiv.org/abs/2603.05129)|null|null|
 |**2026-03-05**|**Bidirectional Curriculum Generation: A Multi-Agent Framework for Data-Efficient Mathematical Reasoning**|Boren Hu et.al.|[2603.05120](http://arxiv.org/abs/2603.05120)|null|null|
-|**2026-03-05**|**Jagarin: A Three-Layer Architecture for Hibernating Personal Duty Agents on Mobile**|Ravi Kiran Kadaboina et.al.|[2603.05069](http://arxiv.org/abs/2603.05069)|null|null|
+|**2026-03-05**|**Jagarin: A Three-Layer Architecture for Hibernating Personal Duty Agents on Mobile**|Ravi Kiran Kadaboina et.al.|[2603.05069](http://arxiv.org/abs/2603.05069)|**[link](https://github.com/ravikiran438/jagarin)**|null|
 |**2026-03-05**|**Reward-Conditioned Reinforcement Learning**|Michal Nauman et.al.|[2603.05066](http://arxiv.org/abs/2603.05066)|**[link](https://github.com/TrentBrick/RewardConditionedUDRL)**|null|
 |**2026-03-05**|**CoIn3D: Revisiting Configuration-Invariant Multi-Camera 3D Object Detection**|Zhaonian Kuang et.al.|[2603.05042](http://arxiv.org/abs/2603.05042)|null|null|
 |**2026-03-05**|**S5-SHB Agent: Society 5.0 enabled Multi-model Agentic Blockchain Framework for Smart Home**|Janani Rangila et.al.|[2603.05027](http://arxiv.org/abs/2603.05027)|null|null|
@@ -162149,7 +162149,7 @@ layout: default
 |**2026-03-05**|**Diff-ES: Stage-wise Structural Diffusion Pruning via Evolutionary Search**|Zongfang Liu et.al.|[2603.05105](http://arxiv.org/abs/2603.05105)|**[link](https://github.com/ZongfangLiu/Diff-ES)**|null|
 |**2026-03-05**|**Flavor Democracy Calls for Vector Like Leptons and Quarks**|Burak Dagli et.al.|[2603.05104](http://arxiv.org/abs/2603.05104)|null|null|
 |**2026-03-05**|**Muon collider experiments as electron/positron beam sources: case studies of new light-particle searches**|Yasuhito Sakaki et.al.|[2603.05086](http://arxiv.org/abs/2603.05086)|null|null|
-|**2026-03-05**|**WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents**|Sicheng Fan et.al.|[2603.05044](http://arxiv.org/abs/2603.05044)|null|null|
+|**2026-03-05**|**WebFactory: Automated Compression of Foundational Language Intelligence into Grounded Web Agents**|Sicheng Fan et.al.|[2603.05044](http://arxiv.org/abs/2603.05044)|**[link](https://github.com/sicheng-fan/WebFactory)**|null|
 |**2026-03-05**|**Robust adaptive NMPC using ellipsoidal tubes**|Johannes Buerger et.al.|[2603.05029](http://arxiv.org/abs/2603.05029)|null|null|
 |**2026-03-05**|**A Second-Order Algorithm Based on Affine Scaling Interior-Point Methods for nonlinear minimization with bound constraints**|Yonggang Pei et.al.|[2603.05022](http://arxiv.org/abs/2603.05022)|null|null|
 |**2026-03-05**|**On the robustness of the indirect determination of the width of the detected Higgs boson**|Panagiotis Stylianou et.al.|[2603.05020](http://arxiv.org/abs/2603.05020)|null|null|
