@@ -1,9 +1,9 @@
 {
   "complete": false,
-  "day": "2026-06-23",
+  "day": "2026-06-24",
   "end_date": "2026-10-20",
   "last_error": null,
-  "offset": 92,
+  "offset": 15,
   "published": false,
   "queries": {
     "Evaluation / Benchmarks (Agents)": "(Benchmark OR Evaluation OR Evals OR \"Agent Benchmark\" OR \"Tool Benchmark\" OR WebArena OR MiniWoB OR AgentBench OR SWE-bench OR SWE-Bench)",
@@ -18,7 +18,7 @@
     "Web / Search / Browsing Agents": "(\"Web Agent\" OR Browsing OR Search OR \"Web Navigation\" OR \"Information Seeking\" OR Search-Augmented)"
   },
   "start_date": "2026-05-15",
-  "topic_index": 4,
+  "topic_index": 1,
   "topics": [
     "LLM (General)",
     "LLM Reasoning & Planning",
@@ -31,5 +31,5 @@
     "Multimodal Agents (VLM)",
     "Evaluation / Benchmarks (Agents)"
   ],
-  "updated_at": "2026-12-22T15:20:44.144119+00:00"
+  "updated_at": "2026-12-22T23:59:31.300636+00:00"
 }
