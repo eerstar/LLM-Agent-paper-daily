@@ -3,8 +3,8 @@
     "failed_topics": [
       "LLM (General)"
     ],
-    "finished_at": "2026-12-22T07:34:20.947996+00:00",
-    "new_papers": 1466,
+    "finished_at": "2026-12-22T19:59:39.705406+00:00",
+    "new_papers": 615,
     "status": "partial",
     "succeeded_topics": [
       "LLM Reasoning & Planning",
@@ -32,12 +32,12 @@
     },
     "LLM (General)": {
       "covered_through": "2026-10-29",
-      "last_error": "arXiv transient response after 3 attempts: 500",
+      "last_error": "LLM (General): per-topic cap reached; next run resumes saved offset",
       "last_success_at": "2026-10-20T13:05:49.707503+00:00",
       "papers": 602,
       "pending": {
         "end": "2026-12-06",
-        "offset": 7500,
+        "offset": 9000,
         "query": "(LLM OR LLMs OR \"Large Language Model\" OR \"Large Language Models\" OR \"Large-Language Model\" OR \"Large-Language Models\" OR \"Language Model\" OR \"Language Models\" OR \"Foundation Model\" OR \"Foundation Models\" OR \"Instruction Tuning\" OR Instruct OR SFT OR RLHF OR DPO OR Alignment)",
         "start": "2026-10-29"
       }
