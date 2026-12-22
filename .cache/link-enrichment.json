@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 968,
-    "elapsed_seconds": 95.466,
-    "finished_at": 1797859981.6439912,
+    "deferred": 967,
+    "elapsed_seconds": 95.251,
+    "finished_at": 1797944399.1652088,
     "found": 3,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 6
+    "updated_rows": 8
   },
-  "next_request_at": 1797859983.7295856,
+  "next_request_at": 1797944401.2546375,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -14585,6 +14585,246 @@
       "result": null,
       "retry_after": 1800451981.6295834,
       "status": "not_found"
+    },
+    "2603.05272": {
+      "last_attempt": 1797944305.739515,
+      "result": null,
+      "retry_after": 1800536306.0143063,
+      "status": "not_found"
+    },
+    "2603.05275": {
+      "last_attempt": 1797944308.1146474,
+      "result": null,
+      "retry_after": 1800536308.469185,
+      "status": "not_found"
+    },
+    "2603.05278": {
+      "last_attempt": 1797944310.5692945,
+      "result": null,
+      "retry_after": 1800536310.7997897,
+      "status": "not_found"
+    },
+    "2603.05279": {
+      "last_attempt": 1797944312.8998988,
+      "result": null,
+      "retry_after": 1797945213.2427673,
+      "status": "transient_error"
+    },
+    "2603.05281": {
+      "last_attempt": 1797944315.3428893,
+      "result": null,
+      "retry_after": 1800536315.581019,
+      "status": "not_found"
+    },
+    "2603.05287": {
+      "last_attempt": 1797944317.681128,
+      "result": null,
+      "retry_after": 1800536317.9675205,
+      "status": "not_found"
+    },
+    "2603.05290": {
+      "last_attempt": 1797944320.0676827,
+      "result": null,
+      "retry_after": 1800536320.2547898,
+      "status": "not_found"
+    },
+    "2603.05291": {
+      "last_attempt": 1797944322.3549504,
+      "result": null,
+      "retry_after": 1800536322.5266685,
+      "status": "not_found"
+    },
+    "2603.05293": {
+      "last_attempt": 1797944324.6267629,
+      "result": null,
+      "retry_after": 1800536324.854828,
+      "status": "not_found"
+    },
+    "2603.05294": {
+      "last_attempt": 1797944326.955026,
+      "result": null,
+      "retry_after": 1797945227.3149388,
+      "status": "transient_error"
+    },
+    "2603.05295": {
+      "last_attempt": 1797944329.4151108,
+      "result": "https://github.com/sicheng-fan/WebChain",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.05296": {
+      "last_attempt": 1797944331.7946718,
+      "result": null,
+      "retry_after": 1797945232.127417,
+      "status": "transient_error"
+    },
+    "2603.05299": {
+      "last_attempt": 1797944334.2275567,
+      "result": null,
+      "retry_after": 1797945234.568931,
+      "status": "transient_error"
+    },
+    "2603.05309": {
+      "last_attempt": 1797944336.6690328,
+      "result": null,
+      "retry_after": 1800536336.9037287,
+      "status": "not_found"
+    },
+    "2603.05311": {
+      "last_attempt": 1797944339.0038962,
+      "result": null,
+      "retry_after": 1800536339.2914524,
+      "status": "not_found"
+    },
+    "2603.05319": {
+      "last_attempt": 1797944341.391559,
+      "result": null,
+      "retry_after": 1800536341.6632006,
+      "status": "not_found"
+    },
+    "2603.05321": {
+      "last_attempt": 1797944343.7633142,
+      "result": null,
+      "retry_after": 1800536344.0258758,
+      "status": "not_found"
+    },
+    "2603.05333": {
+      "last_attempt": 1797944346.1260426,
+      "result": null,
+      "retry_after": 1800536346.4264297,
+      "status": "not_found"
+    },
+    "2603.05336": {
+      "last_attempt": 1797944348.526552,
+      "result": null,
+      "retry_after": 1800536348.7864645,
+      "status": "not_found"
+    },
+    "2603.05340": {
+      "last_attempt": 1797944350.8865666,
+      "result": null,
+      "retry_after": 1800536351.0980463,
+      "status": "not_found"
+    },
+    "2603.05341": {
+      "last_attempt": 1797944353.198157,
+      "result": null,
+      "retry_after": 1800536353.4504423,
+      "status": "not_found"
+    },
+    "2603.05343": {
+      "last_attempt": 1797944355.5506904,
+      "result": null,
+      "retry_after": 1800536355.8610506,
+      "status": "not_found"
+    },
+    "2603.05344": {
+      "last_attempt": 1797944357.9611573,
+      "result": null,
+      "retry_after": 1797945258.6838856,
+      "status": "transient_error"
+    },
+    "2603.05348": {
+      "last_attempt": 1797944360.7839997,
+      "result": null,
+      "retry_after": 1800536361.0081632,
+      "status": "not_found"
+    },
+    "2603.05350": {
+      "last_attempt": 1797944363.1083405,
+      "result": null,
+      "retry_after": 1797945263.4130757,
+      "status": "transient_error"
+    },
+    "2603.05351": {
+      "last_attempt": 1797944365.5132084,
+      "result": null,
+      "retry_after": 1800536365.7242146,
+      "status": "not_found"
+    },
+    "2603.05352": {
+      "last_attempt": 1797944367.8244002,
+      "result": null,
+      "retry_after": 1800536368.0374935,
+      "status": "not_found"
+    },
+    "2603.05353": {
+      "last_attempt": 1797944370.1376152,
+      "result": null,
+      "retry_after": 1800536370.4127707,
+      "status": "not_found"
+    },
+    "2603.05354": {
+      "last_attempt": 1797944372.5129373,
+      "result": null,
+      "retry_after": 1800536372.8195188,
+      "status": "not_found"
+    },
+    "2603.05355": {
+      "last_attempt": 1797944374.9196901,
+      "result": null,
+      "retry_after": 1797945275.2336302,
+      "status": "transient_error"
+    },
+    "2603.05357": {
+      "last_attempt": 1797944377.3337755,
+      "result": null,
+      "retry_after": 1800536377.5629401,
+      "status": "not_found"
+    },
+    "2603.05359": {
+      "last_attempt": 1797944379.663051,
+      "result": null,
+      "retry_after": 1800536379.8781018,
+      "status": "not_found"
+    },
+    "2603.05361": {
+      "last_attempt": 1797944381.978217,
+      "result": null,
+      "retry_after": 1800536382.1947012,
+      "status": "not_found"
+    },
+    "2603.05362": {
+      "last_attempt": 1797944384.294827,
+      "result": null,
+      "retry_after": 1797945284.6377928,
+      "status": "transient_error"
+    },
+    "2603.05365": {
+      "last_attempt": 1797944386.7378972,
+      "result": null,
+      "retry_after": 1797945287.0420306,
+      "status": "transient_error"
+    },
+    "2603.05369": {
+      "last_attempt": 1797944389.1422114,
+      "result": "https://github.com/dandingsky/ProRes",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.05370": {
+      "last_attempt": 1797944391.5443878,
+      "result": null,
+      "retry_after": 1800536391.8451903,
+      "status": "not_found"
+    },
+    "2603.05373": {
+      "last_attempt": 1797944393.9452963,
+      "result": null,
+      "retry_after": 1800536394.3558526,
+      "status": "not_found"
+    },
+    "2603.05374": {
+      "last_attempt": 1797944396.4559782,
+      "result": null,
+      "retry_after": 1797945296.714502,
+      "status": "transient_error"
+    },
+    "2603.05375": {
+      "last_attempt": 1797944398.8146825,
+      "result": "https://github.com/pievos101/TopKGraphs",
+      "retry_after": 0,
+      "status": "found"
     }
   },
   "retry_after": 1795622751.1325839,

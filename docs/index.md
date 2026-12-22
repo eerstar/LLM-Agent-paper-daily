@@ -11772,7 +11772,7 @@ layout: default
 |**2026-11-23**|**CHORD: Learning Latent Spaces for Constrained Stellarator Design**|Santiago A. Cadena et.al.|[2611.31486](https://arxiv.org/abs/2611.31486)|null|null|
 |**2026-11-23**|**Evaluating Frontier-Model Agent Skills with Open-Weight Models in a Science Gateway**|Komal Thareja et.al.|[2611.31480](https://arxiv.org/abs/2611.31480)|null|null|
 |**2026-11-23**|**Transferable, Time-Parallel Graph Dynamics via Space-Time Factorization**|Wencong Yang et.al.|[2611.31479](https://arxiv.org/abs/2611.31479)|null|null|
-|**2026-11-23**|**Which Way Is Up? Rotated Photos Silently Hurt Multi-View 3D Foundation Models**|Yukun Shi et.al.|[2611.31478](https://arxiv.org/abs/2611.31478)|null|null|
+|**2026-11-23**|**Which Way Is Up? Rotated Photos Silently Hurt Multi-View 3D Foundation Models**|Yukun Shi et.al.|[2611.31478](https://arxiv.org/abs/2611.31478)|**[link](https://github.com/Ricky-S/which-way-is-up)**|null|
 |**2026-11-23**|**SpatialCraft: Evolving Procedural Intelligence from Experience and Skills for Spatial Reasoning Agents**|Xiwei Liu et.al.|[2611.31475](https://arxiv.org/abs/2611.31475)|null|null|
 |**2026-11-23**|**PromptSMC: Enabling Particle Exploration in Flow Matching via LLM-Based Prompt Rejuvenation**|Wenyi Lian et.al.|[2611.31471](https://arxiv.org/abs/2611.31471)|**[link](https://github.com/shermanlian/PromptSMC)**|null|
 |**2026-11-23**|**CRAB-H: Task-Centric Certification for Healthcare Autonomous Systems**|Tord Johan Eide et.al.|[2611.31470](https://arxiv.org/abs/2611.31470)|null|null|
@@ -45448,7 +45448,7 @@ layout: default
 |**2026-11-24**|**ASTERISM: Do Multimodal LLMs Actually Look at All the Images?**|Chanseul Cho et.al.|[2611.32316](https://arxiv.org/abs/2611.32316)|**[link](https://github.com/chanseul01/ASTERISM)**|null|
 |**2026-11-24**|**Query-Guided Visual Minimization for Selective Disclosure to Cloud VLMs**|Pedram Zaree et.al.|[2611.32302](https://arxiv.org/abs/2611.32302)|null|null|
 |**2026-11-24**|**Towards a Multimodal Aesthetic Agent for Photographic Reference Grading**|Kunjie Lin et.al.|[2611.32299](https://arxiv.org/abs/2611.32299)|null|null|
-|**2026-11-24**|**MaskedVGGT: Masked Multi-View Transformers Are Scalable 3D Learners**|Zichen Zou et.al.|[2611.32297](https://arxiv.org/abs/2611.32297)|null|null|
+|**2026-11-24**|**MaskedVGGT: Masked Multi-View Transformers Are Scalable 3D Learners**|Zichen Zou et.al.|[2611.32297](https://arxiv.org/abs/2611.32297)|**[link](https://github.com/zzctmd/MaskedVGGT)**|null|
 |**2026-11-24**|**Norn: Context-Length-Aware Optimization of Weight and KV Cache Placement for Offloaded LLM Inference**|Naoto Sugiura et.al.|[2611.32295](https://arxiv.org/abs/2611.32295)|null|null|
 |**2026-11-24**|**DAiSy: Online Data Selection by Adaptive Utility Estimation for LLM Pretraining**|Simin Fan et.al.|[2611.32294](https://arxiv.org/abs/2611.32294)|null|null|
 |**2026-11-24**|**VC-OPD: Learning to See What Matters via Visual Cue On-Policy Self-Distillation**|Qinxuan Wang et.al.|[2611.32292](https://arxiv.org/abs/2611.32292)|null|null|
@@ -68995,7 +68995,7 @@ layout: default
 |**2026-03-05**|**Legal interpretation and AI: from expert systems to argumentation and LLMs**|Václav Janeček et.al.|[2603.05392](http://arxiv.org/abs/2603.05392)|null|null|
 |**2026-03-05**|**ORMOT: A Dataset and Framework for Omnidirectional Referring Multi-Object Tracking**|Sijia Chen et.al.|[2603.05384](http://arxiv.org/abs/2603.05384)|null|null|
 |**2026-03-05**|**Hierarchical Decoding for Discrete Speech Synthesis with Multi-Resolution Spoof Detection**|Junchuan Zhao et.al.|[2603.05373](http://arxiv.org/abs/2603.05373)|null|null|
-|**2026-03-05**|**Progressive Residual Warmup for Language Model Pretraining**|Tianhao Chen et.al.|[2603.05369](http://arxiv.org/abs/2603.05369)|null|null|
+|**2026-03-05**|**Progressive Residual Warmup for Language Model Pretraining**|Tianhao Chen et.al.|[2603.05369](http://arxiv.org/abs/2603.05369)|**[link](https://github.com/dandingsky/ProRes)**|null|
 |**2026-03-05**|**PACE: A Personalized Adaptive Curriculum Engine for 9-1-1 Call-taker Training**|Zirong Chen et.al.|[2603.05361](http://arxiv.org/abs/2603.05361)|null|null|
 |**2026-03-05**|**DiSCTT: Consensus-Guided Self-Curriculum for Efficient Test-Time Adaptation in Reasoning**|Mohammad Mahdi Moradi et.al.|[2603.05357](http://arxiv.org/abs/2603.05357)|null|null|
 |**2026-03-05**|**Exploring the potential and limitations of Model Merging for Multi-Domain Adaptation in ASR**|Carlos Carvalho et.al.|[2603.05354](http://arxiv.org/abs/2603.05354)|null|null|
@@ -83189,7 +83189,7 @@ layout: default
 |**2026-03-05**|**Building AI Coding Agents for the Terminal: Scaffolding, Harness, Context Engineering, and Lessons Learned**|Nghi D. Q. Bui et.al.|[2603.05344](http://arxiv.org/abs/2603.05344)|null|null|
 |**2026-03-05**|**The effect of a toroidal opinion space on opinion bi-polarisation**|Frank P. Pijpers et.al.|[2603.05337](http://arxiv.org/abs/2603.05337)|**[link](https://github.com/Benephfer/Toroidal-and-cubic-opinion-space-dynamics)**|null|
 |**2026-03-05**|**Designing for Adolescent Voice in Health Decisions: Embodied Conversational Agents for HPV Vaccination**|Ian Steenstra et.al.|[2603.05321](http://arxiv.org/abs/2603.05321)|null|null|
-|**2026-03-05**|**WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces**|Sicheng Fan et.al.|[2603.05295](http://arxiv.org/abs/2603.05295)|null|null|
+|**2026-03-05**|**WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces**|Sicheng Fan et.al.|[2603.05295](http://arxiv.org/abs/2603.05295)|**[link](https://github.com/sicheng-fan/WebChain)**|null|
 |**2026-03-05**|**STRUCTUREDAGENT: Planning with AND/OR Trees for Long-Horizon Web Tasks**|ELita Lobo et.al.|[2603.05294](http://arxiv.org/abs/2603.05294)|null|null|
 |**2026-03-05**|**Knowledge Divergence and the Value of Debate for Scalable Oversight**|Robin Young et.al.|[2603.05293](http://arxiv.org/abs/2603.05293)|null|null|
 |**2026-03-05**|**Iterative On-Policy Refinement of Hierarchical Diffusion Policies for Language-Conditioned Manipulation**|Clemence Grislain et.al.|[2603.05291](http://arxiv.org/abs/2603.05291)|null|null|
@@ -108608,7 +108608,7 @@ layout: default
 |**2026-03-05**|**CT-Enabled Patient-Specific Simulation and Contact-Aware Robotic Planning for Cochlear Implantation**|Lingxiao Xun et.al.|[2603.05333](http://arxiv.org/abs/2603.05333)|null|null|
 |**2026-03-05**|**UltraDexGrasp: Learning Universal Dexterous Grasping for Bimanual Robots with Synthetic Data**|Sizhe Yang et.al.|[2603.05312](http://arxiv.org/abs/2603.05312)|**[link](https://github.com/InternRobotics/UltraDexGrasp)**|null|
 |**2026-03-05**|**WavSLM: Single-Stream Speech Language Modeling via WavLM Distillation**|Luca Della Libera et.al.|[2603.05299](http://arxiv.org/abs/2603.05299)|null|null|
-|**2026-03-05**|**WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces**|Sicheng Fan et.al.|[2603.05295](http://arxiv.org/abs/2603.05295)|null|null|
+|**2026-03-05**|**WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces**|Sicheng Fan et.al.|[2603.05295](http://arxiv.org/abs/2603.05295)|**[link](https://github.com/sicheng-fan/WebChain)**|null|
 |**2026-03-05**|**STRUCTUREDAGENT: Planning with AND/OR Trees for Long-Horizon Web Tasks**|ELita Lobo et.al.|[2603.05294](http://arxiv.org/abs/2603.05294)|null|null|
 |**2026-03-05**|**Iterative On-Policy Refinement of Hierarchical Diffusion Policies for Language-Conditioned Manipulation**|Clemence Grislain et.al.|[2603.05291](http://arxiv.org/abs/2603.05291)|null|null|
 |**2026-03-05**|**X-RAY: Mapping LLM Reasoning Capability via Formalized and Calibrated Probes**|Gao Tianxi et.al.|[2603.05290](http://arxiv.org/abs/2603.05290)|null|null|
@@ -115576,7 +115576,7 @@ layout: default
 |**2026-03-05**|**DEBISS: a Corpus of Individual, Semi-structured and Spoken Debates**|Klaywert Danillo Ferreira de Souza et.al.|[2603.05459](http://arxiv.org/abs/2603.05459)|null|null|
 |**2026-03-06**|**GASTON-GP: Source catalogue and millimetre variability of massive protostellar objects**|Ji-Xuan Zhou et.al.|[2603.05351](http://arxiv.org/abs/2603.05351)|null|null|
 |**2026-03-05**|**The effect of a toroidal opinion space on opinion bi-polarisation**|Frank P. Pijpers et.al.|[2603.05337](http://arxiv.org/abs/2603.05337)|**[link](https://github.com/Benephfer/Toroidal-and-cubic-opinion-space-dynamics)**|null|
-|**2026-03-05**|**WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces**|Sicheng Fan et.al.|[2603.05295](http://arxiv.org/abs/2603.05295)|null|null|
+|**2026-03-05**|**WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces**|Sicheng Fan et.al.|[2603.05295](http://arxiv.org/abs/2603.05295)|**[link](https://github.com/sicheng-fan/WebChain)**|null|
 |**2026-03-05**|**Knowledge Divergence and the Value of Debate for Scalable Oversight**|Robin Young et.al.|[2603.05293](http://arxiv.org/abs/2603.05293)|null|null|
 |**2026-03-05**|**CATNet: Collaborative Alignment and Transformation Network for Cooperative Perception**|Gong Chen et.al.|[2603.05255](http://arxiv.org/abs/2603.05255)|null|**[link](https://huggingface.co/yeliudev/CATNet)**|
 |**2026-03-05**|**GCAgent: Enhancing Group Chat Communication through Dialogue Agents System**|Zijie Meng et.al.|[2603.05240](http://arxiv.org/abs/2603.05240)|null|null|
@@ -158451,7 +158451,7 @@ layout: default
 |**2026-03-05**|**Judge Reliability Harness: Stress Testing the Reliability of LLM Judges**|Sunishchal Dev et.al.|[2603.05399](http://arxiv.org/abs/2603.05399)|null|null|
 |**2026-03-05**|**Fusion-CAM: Integrating Gradient and Region-Based Class Activation Maps for Robust Visual Explanations**|Hajar Dekdegue et.al.|[2603.05386](http://arxiv.org/abs/2603.05386)|null|null|
 |**2026-03-05**|**Integral Formulation and the Brézis-Ekeland-Nayroles-Type Principle for Prox-Regular Sweeping Processes**|Juan Guillermo Garrido et.al.|[2603.05376](http://arxiv.org/abs/2603.05376)|null|null|
-|**2026-03-05**|**Robust Node Affinities via Jaccard-Biased Random Walks and Rank Aggregation**|Bastian Pfeifer et.al.|[2603.05375](http://arxiv.org/abs/2603.05375)|null|null|
+|**2026-03-05**|**Robust Node Affinities via Jaccard-Biased Random Walks and Rank Aggregation**|Bastian Pfeifer et.al.|[2603.05375](http://arxiv.org/abs/2603.05375)|**[link](https://github.com/pievos101/TopKGraphs)**|null|
 |**2026-03-05**|**A Shift-Invariant Deep Learning Framework for Automated Analysis of XPS Spectra**|Issa Saddiq et.al.|[2603.05350](http://arxiv.org/abs/2603.05350)|null|null|
 |**2026-03-05**|**Cubic magneto-optic Kerr effect in Co(111) thin films**|Maik Gaerner et.al.|[2603.05348](http://arxiv.org/abs/2603.05348)|null|null|
 |**2026-03-05**|**Building AI Coding Agents for the Terminal: Scaffolding, Harness, Context Engineering, and Lessons Learned**|Nghi D. Q. Bui et.al.|[2603.05344](http://arxiv.org/abs/2603.05344)|null|null|
@@ -167301,7 +167301,7 @@ layout: default
 |**2026-03-05**|**Learning Causal Structure of Time Series using Best Order Score Search**|Irene Gema Castillo Mansilla et.al.|[2603.05370](http://arxiv.org/abs/2603.05370)|null|null|
 |**2026-03-05**|**Ailed: A Psyche-Driven Chess Engine with Dynamic Emotional Modulation**|Diego Armando Resendez Prado et.al.|[2603.05352](http://arxiv.org/abs/2603.05352)|null|null|
 |**2026-03-05**|**Exploring $T_{ΥΥ}$ tetraquark candidates in a coupled-channels formalism**|P. G. Ortega et.al.|[2603.05311](http://arxiv.org/abs/2603.05311)|null|null|
-|**2026-03-05**|**WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces**|Sicheng Fan et.al.|[2603.05295](http://arxiv.org/abs/2603.05295)|null|null|
+|**2026-03-05**|**WebChain: A Large-Scale Human-Annotated Dataset of Real-World Web Interaction Traces**|Sicheng Fan et.al.|[2603.05295](http://arxiv.org/abs/2603.05295)|**[link](https://github.com/sicheng-fan/WebChain)**|null|
 |**2026-03-05**|**STRUCTUREDAGENT: Planning with AND/OR Trees for Long-Horizon Web Tasks**|ELita Lobo et.al.|[2603.05294](http://arxiv.org/abs/2603.05294)|null|null|
 |**2026-03-05**|**Axial-vector neutral-current measurements in coherent elastic neutrino-nucleus scattering experiments**|D. Aristizabal Sierra et.al.|[2603.05281](http://arxiv.org/abs/2603.05281)|null|null|
 |**2026-03-05**|**Constraint Learning for Non-confluent Proof Search**|Michael Rawson et.al.|[2603.05258](http://arxiv.org/abs/2603.05258)|null|null|
