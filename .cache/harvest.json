@@ -1,12 +1,7 @@
 {
   "last_run": {
     "failed_topics": [
-      "LLM (General)"
-    ],
-    "finished_at": "2026-12-22T19:59:39.705406+00:00",
-    "new_papers": 615,
-    "status": "partial",
-    "succeeded_topics": [
+      "LLM (General)",
       "LLM Reasoning & Planning",
       "LLM Agents (Core)",
       "Tool Use & Function Calling",
@@ -16,23 +11,41 @@
       "GUI / Computer Use Agents",
       "Multimodal Agents (VLM)",
       "Evaluation / Benchmarks (Agents)"
-    ]
+    ],
+    "finished_at": "2026-12-23T07:27:50.137690+00:00",
+    "new_papers": 0,
+    "status": "failed",
+    "succeeded_topics": []
   },
   "last_success_at": "2026-10-20T13:16:49.327991+00:00",
   "topics": {
     "Evaluation / Benchmarks (Agents)": {
       "covered_through": "2026-12-22",
+      "last_error": "source cooldown exceeds remaining budget",
       "last_success_at": "2026-12-22T07:34:19.456939+00:00",
-      "papers": 811
+      "papers": 811,
+      "pending": {
+        "end": "2026-12-23",
+        "offset": 0,
+        "query": "(Benchmark OR Evaluation OR Evals OR \"Agent Benchmark\" OR \"Tool Benchmark\" OR WebArena OR MiniWoB OR AgentBench OR SWE-bench OR SWE-Bench)",
+        "start": "2026-12-20"
+      }
     },
     "GUI / Computer Use Agents": {
       "covered_through": "2026-12-22",
+      "last_error": "source cooldown exceeds remaining budget",
       "last_success_at": "2026-12-22T07:33:42.755852+00:00",
-      "papers": 68
+      "papers": 68,
+      "pending": {
+        "end": "2026-12-23",
+        "offset": 0,
+        "query": "(\"GUI Agent\" OR \"Computer Use\" OR \"UI Automation\" OR \"Web UI\" OR \"Mobile UI\" OR \"Visual Grounding\" OR Screen)",
+        "start": "2026-12-20"
+      }
     },
     "LLM (General)": {
       "covered_through": "2026-10-29",
-      "last_error": "LLM (General): per-topic cap reached; next run resumes saved offset",
+      "last_error": "arXiv transient response after 3 attempts: 500",
       "last_success_at": "2026-10-20T13:05:49.707503+00:00",
       "papers": 602,
       "pending": {
@@ -44,38 +57,87 @@
     },
     "LLM Agents (Core)": {
       "covered_through": "2026-12-22",
+      "last_error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=60)",
       "last_success_at": "2026-12-22T07:33:01.256899+00:00",
-      "papers": 281
+      "papers": 281,
+      "pending": {
+        "end": "2026-12-23",
+        "offset": 0,
+        "query": "(\"LLM Agent\" OR LLM-Agent OR \"Language Agent\" OR \"Language Agents\" OR Agentic OR Agent OR \"Agent Framework\" OR \"Agent System\" OR \"Agent Systems\" OR \"Autonomous Agent\" OR \"Autonomous Agents\")",
+        "start": "2026-12-20"
+      }
     },
     "LLM Reasoning & Planning": {
       "covered_through": "2026-12-22",
+      "last_error": "arXiv transient response after 3 attempts: 429",
       "last_success_at": "2026-12-22T07:32:49.913125+00:00",
-      "papers": 512
+      "papers": 512,
+      "pending": {
+        "end": "2026-12-23",
+        "offset": 0,
+        "query": "(Reasoning OR Chain-of-Thought OR CoT OR Tree-of-Thought OR ToT OR Self-Consistency OR Planning OR \"Task Planning\" OR Reflection OR Verifier OR \"Process Reward Model\" OR PRM)",
+        "start": "2026-12-20"
+      }
     },
     "Multi-Agent / Collaboration": {
       "covered_through": "2026-12-22",
+      "last_error": "arXiv transient response after 3 attempts: 429",
       "last_success_at": "2026-12-22T07:33:29.195035+00:00",
-      "papers": 89
+      "papers": 89,
+      "pending": {
+        "end": "2026-12-23",
+        "offset": 0,
+        "query": "(Multi-Agent OR \"Multi Agent\" OR Multiagent OR \"Agent Collaboration\" OR \"Agent Coordination\" OR Swarm OR Debate OR \"Society of Agents\")",
+        "start": "2026-12-20"
+      }
     },
     "Multimodal Agents (VLM)": {
       "covered_through": "2026-12-22",
+      "last_error": "source cooldown exceeds remaining budget",
       "last_success_at": "2026-12-22T07:33:55.468648+00:00",
-      "papers": 338
+      "papers": 338,
+      "pending": {
+        "end": "2026-12-23",
+        "offset": 0,
+        "query": "(Multimodal OR Vision-Language OR \"Vision Language\" OR VLM OR LMM OR Embodied OR Robotics OR Robot OR Navigation OR Manipulation)",
+        "start": "2026-12-20"
+      }
     },
     "RAG / Memory / Long Context for Agents": {
       "covered_through": "2026-12-22",
+      "last_error": "arXiv transient response after 3 attempts: 429",
       "last_success_at": "2026-12-22T07:33:22.376457+00:00",
-      "papers": 299
+      "papers": 299,
+      "pending": {
+        "end": "2026-12-23",
+        "offset": 0,
+        "query": "(RAG OR Retrieval-Augmented OR \"Retrieval Augmented\" OR Retrieval OR Memory OR \"Long Context\" OR \"Context Window\" OR \"Vector Database\" OR \"Knowledge Base\" OR \"Tool Memory\")",
+        "start": "2026-12-20"
+      }
     },
     "Tool Use & Function Calling": {
       "covered_through": "2026-12-22",
+      "last_error": "arXiv transient response after 3 attempts: 500",
       "last_success_at": "2026-12-22T07:33:10.702515+00:00",
-      "papers": 163
+      "papers": 163,
+      "pending": {
+        "end": "2026-12-23",
+        "offset": 0,
+        "query": "(\"Tool Use\" OR Tool-Use OR Toolformer OR \"Function Calling\" OR Function-Calling OR \"API Calling\" OR \"API Call\" OR Tools OR \"External Tools\" OR \"Program of Thoughts\" OR PoT OR ReAct OR MRKL)",
+        "start": "2026-12-20"
+      }
     },
     "Web / Search / Browsing Agents": {
       "covered_through": "2026-12-22",
+      "last_error": "source cooldown exceeds remaining budget",
       "last_success_at": "2026-12-22T07:33:36.337356+00:00",
-      "papers": 151
+      "papers": 151,
+      "pending": {
+        "end": "2026-12-23",
+        "offset": 0,
+        "query": "(\"Web Agent\" OR Browsing OR Search OR \"Web Navigation\" OR \"Information Seeking\" OR Search-Augmented)",
+        "start": "2026-12-20"
+      }
     }
   }
 }
