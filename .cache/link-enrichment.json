@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 967,
-    "elapsed_seconds": 95.251,
-    "finished_at": 1797944399.1652088,
-    "found": 3,
+    "deferred": 965,
+    "elapsed_seconds": 96.194,
+    "finished_at": 1798029765.7798502,
+    "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 8
+    "updated_rows": 31
   },
-  "next_request_at": 1797944401.2546375,
+  "next_request_at": 1798029767.8712163,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -14825,6 +14825,246 @@
       "result": "https://github.com/pievos101/TopKGraphs",
       "retry_after": 0,
       "status": "found"
+    },
+    "2603.05376": {
+      "last_attempt": 1798029671.284645,
+      "result": null,
+      "retry_after": 1798030571.6696265,
+      "status": "transient_error"
+    },
+    "2603.05377": {
+      "last_attempt": 1798029673.7697113,
+      "result": null,
+      "retry_after": 1800621674.03807,
+      "status": "not_found"
+    },
+    "2603.05384": {
+      "last_attempt": 1798029676.1381543,
+      "result": "https://github.com/chen-si-jia/ORMOT",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.05385": {
+      "last_attempt": 1798029678.5797782,
+      "result": null,
+      "retry_after": 1798030578.8997889,
+      "status": "transient_error"
+    },
+    "2603.05386": {
+      "last_attempt": 1798029680.999874,
+      "result": null,
+      "retry_after": 1800621681.2099254,
+      "status": "not_found"
+    },
+    "2603.05388": {
+      "last_attempt": 1798029683.3100045,
+      "result": null,
+      "retry_after": 1800621683.5680144,
+      "status": "not_found"
+    },
+    "2603.05392": {
+      "last_attempt": 1798029685.6680937,
+      "result": null,
+      "retry_after": 1800621685.933162,
+      "status": "not_found"
+    },
+    "2603.05393": {
+      "last_attempt": 1798029688.0332472,
+      "result": null,
+      "retry_after": 1800621688.261905,
+      "status": "not_found"
+    },
+    "2603.05395": {
+      "last_attempt": 1798029690.36199,
+      "result": null,
+      "retry_after": 1800621690.6500623,
+      "status": "not_found"
+    },
+    "2603.05397": {
+      "last_attempt": 1798029692.7501411,
+      "result": null,
+      "retry_after": 1798030593.20724,
+      "status": "transient_error"
+    },
+    "2603.05398": {
+      "last_attempt": 1798029695.3073075,
+      "result": null,
+      "retry_after": 1798030595.6847746,
+      "status": "transient_error"
+    },
+    "2603.05399": {
+      "last_attempt": 1798029697.7848644,
+      "result": null,
+      "retry_after": 1800621698.1170573,
+      "status": "not_found"
+    },
+    "2603.05400": {
+      "last_attempt": 1798029700.2171392,
+      "result": null,
+      "retry_after": 1800621700.4225118,
+      "status": "not_found"
+    },
+    "2603.05404": {
+      "last_attempt": 1798029702.5225928,
+      "result": null,
+      "retry_after": 1800621702.7782178,
+      "status": "not_found"
+    },
+    "2603.05410": {
+      "last_attempt": 1798029704.8783062,
+      "result": null,
+      "retry_after": 1800621705.230597,
+      "status": "not_found"
+    },
+    "2603.05413": {
+      "last_attempt": 1798029707.3306873,
+      "result": null,
+      "retry_after": 1800621707.7259367,
+      "status": "not_found"
+    },
+    "2603.05418": {
+      "last_attempt": 1798029709.8260207,
+      "result": null,
+      "retry_after": 1800621710.156899,
+      "status": "not_found"
+    },
+    "2603.05419": {
+      "last_attempt": 1798029712.2569816,
+      "result": null,
+      "retry_after": 1800621712.4996216,
+      "status": "not_found"
+    },
+    "2603.05420": {
+      "last_attempt": 1798029714.5997057,
+      "result": null,
+      "retry_after": 1800621714.9052594,
+      "status": "not_found"
+    },
+    "2603.05421": {
+      "last_attempt": 1798029717.005345,
+      "result": null,
+      "retry_after": 1798030617.4152873,
+      "status": "transient_error"
+    },
+    "2603.05422": {
+      "last_attempt": 1798029719.5153685,
+      "result": null,
+      "retry_after": 1800621719.75649,
+      "status": "not_found"
+    },
+    "2603.05423": {
+      "last_attempt": 1798029721.856572,
+      "result": null,
+      "retry_after": 1800621722.1964786,
+      "status": "not_found"
+    },
+    "2603.05426": {
+      "last_attempt": 1798029724.296562,
+      "result": null,
+      "retry_after": 1798030624.6354957,
+      "status": "transient_error"
+    },
+    "2603.05427": {
+      "last_attempt": 1798029726.7355907,
+      "result": null,
+      "retry_after": 1800621726.9685078,
+      "status": "not_found"
+    },
+    "2603.05431": {
+      "last_attempt": 1798029729.0685878,
+      "result": null,
+      "retry_after": 1800621729.2803073,
+      "status": "not_found"
+    },
+    "2603.05432": {
+      "last_attempt": 1798029731.3803875,
+      "result": "https://github.com/timvieira/lm-ensemble-demo",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.05433": {
+      "last_attempt": 1798029733.7968683,
+      "result": null,
+      "retry_after": 1798030634.2925732,
+      "status": "transient_error"
+    },
+    "2603.05434": {
+      "last_attempt": 1798029736.392653,
+      "result": null,
+      "retry_after": 1800621736.662436,
+      "status": "not_found"
+    },
+    "2603.05435": {
+      "last_attempt": 1798029738.7625294,
+      "result": null,
+      "retry_after": 1800621739.101707,
+      "status": "not_found"
+    },
+    "2603.05437": {
+      "last_attempt": 1798029741.2017872,
+      "result": null,
+      "retry_after": 1800621741.5006888,
+      "status": "not_found"
+    },
+    "2603.05439": {
+      "last_attempt": 1798029743.6007702,
+      "result": null,
+      "retry_after": 1800621743.9519024,
+      "status": "not_found"
+    },
+    "2603.05440": {
+      "last_attempt": 1798029746.0519826,
+      "result": null,
+      "retry_after": 1800621746.3711157,
+      "status": "not_found"
+    },
+    "2603.05441": {
+      "last_attempt": 1798029748.4712033,
+      "result": null,
+      "retry_after": 1800621748.7376575,
+      "status": "not_found"
+    },
+    "2603.05442": {
+      "last_attempt": 1798029750.8377378,
+      "result": null,
+      "retry_after": 1800621751.1544425,
+      "status": "not_found"
+    },
+    "2603.05444": {
+      "last_attempt": 1798029753.2545261,
+      "result": null,
+      "retry_after": 1800621753.4948783,
+      "status": "not_found"
+    },
+    "2603.05445": {
+      "last_attempt": 1798029755.5949726,
+      "result": null,
+      "retry_after": 1800621755.858395,
+      "status": "not_found"
+    },
+    "2603.05446": {
+      "last_attempt": 1798029757.9584837,
+      "result": null,
+      "retry_after": 1800621758.2800019,
+      "status": "not_found"
+    },
+    "2603.05447": {
+      "last_attempt": 1798029760.3800855,
+      "result": null,
+      "retry_after": 1798030660.7416506,
+      "status": "transient_error"
+    },
+    "2603.05448": {
+      "last_attempt": 1798029762.841721,
+      "result": null,
+      "retry_after": 1798030663.1295707,
+      "status": "transient_error"
+    },
+    "2603.05449": {
+      "last_attempt": 1798029765.2296538,
+      "result": null,
+      "retry_after": 1798030665.7712152,
+      "status": "transient_error"
     }
   },
   "retry_after": 1795622751.1325839,
