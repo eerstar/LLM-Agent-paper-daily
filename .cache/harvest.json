@@ -1,36 +1,29 @@
 {
   "last_run": {
     "failed_topics": [
-      "LLM (General)",
-      "RAG / Memory / Long Context for Agents",
-      "Evaluation / Benchmarks (Agents)"
+      "LLM (General)"
     ],
-    "finished_at": "2026-12-24T07:33:30.367150+00:00",
-    "new_papers": 872,
+    "finished_at": "2026-12-24T19:34:45.659096+00:00",
+    "new_papers": 69,
     "status": "partial",
     "succeeded_topics": [
       "LLM Reasoning & Planning",
       "LLM Agents (Core)",
       "Tool Use & Function Calling",
+      "RAG / Memory / Long Context for Agents",
       "Multi-Agent / Collaboration",
       "Web / Search / Browsing Agents",
       "GUI / Computer Use Agents",
-      "Multimodal Agents (VLM)"
+      "Multimodal Agents (VLM)",
+      "Evaluation / Benchmarks (Agents)"
     ]
   },
   "last_success_at": "2026-10-20T13:16:49.327991+00:00",
   "topics": {
     "Evaluation / Benchmarks (Agents)": {
-      "covered_through": "2026-12-23",
-      "last_error": "Evaluation / Benchmarks (Agents): per-topic cap reached; next run resumes saved offset",
-      "last_success_at": "2026-12-23T19:39:28.503573+00:00",
-      "papers": 1304,
-      "pending": {
-        "end": "2026-12-24",
-        "offset": 1500,
-        "query": "(Benchmark OR Evaluation OR Evals OR \"Agent Benchmark\" OR \"Tool Benchmark\" OR WebArena OR MiniWoB OR AgentBench OR SWE-bench OR SWE-Bench)",
-        "start": "2026-12-21"
-      }
+      "covered_through": "2026-12-24",
+      "last_success_at": "2026-12-24T19:34:43.462503+00:00",
+      "papers": 59
     },
     "GUI / Computer Use Agents": {
       "covered_through": "2026-12-24",
@@ -39,7 +32,7 @@
     },
     "LLM (General)": {
       "covered_through": "2026-10-29",
-      "last_error": "arXiv transient response after 3 attempts: 500",
+      "last_error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=60)",
       "last_success_at": "2026-10-20T13:05:49.707503+00:00",
       "papers": 602,
       "pending": {
@@ -70,16 +63,9 @@
       "papers": 620
     },
     "RAG / Memory / Long Context for Agents": {
-      "covered_through": "2026-12-23",
-      "last_error": "arXiv transient response after 3 attempts: 500",
-      "last_success_at": "2026-12-23T19:38:12.819695+00:00",
-      "papers": 469,
-      "pending": {
-        "end": "2026-12-24",
-        "offset": 0,
-        "query": "(RAG OR Retrieval-Augmented OR \"Retrieval Augmented\" OR Retrieval OR Memory OR \"Long Context\" OR \"Context Window\" OR \"Vector Database\" OR \"Knowledge Base\" OR \"Tool Memory\")",
-        "start": "2026-12-21"
-      }
+      "covered_through": "2026-12-24",
+      "last_success_at": "2026-12-24T19:34:37.383720+00:00",
+      "papers": 551
     },
     "Tool Use & Function Calling": {
       "covered_through": "2026-12-24",
