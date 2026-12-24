@@ -122673,7 +122673,7 @@
 |**2026-03-05**|**CodeScout: Contextual Problem Statement Enhancement for Software Agents**|Manan Suri et.al.|[2603.05744](http://arxiv.org/abs/2603.05744)|null|null|
 |**2026-03-05**|**Let's Talk, Not Type: An Oral-First Multi-Agent Architecture for Guaraní**|Samantha Adorno et.al.|[2603.05743](http://arxiv.org/abs/2603.05743)|null|null|
 |**2026-03-05**|**SecureRAG-RTL: A Retrieval-Augmented, Multi-Agent, Zero-Shot LLM-Driven Framework for Hardware Vulnerability Detection**|Touseef Hasan et.al.|[2603.05689](http://arxiv.org/abs/2603.05689)|null|null|
-|**2026-03-05**|**RACAS: Controlling Diverse Robots With a Single Agentic System**|Dylan R. Ashley et.al.|[2603.05621](http://arxiv.org/abs/2603.05621)|null|null|
+|**2026-03-05**|**RACAS: Controlling Diverse Robots With a Single Agentic System**|Dylan R. Ashley et.al.|[2603.05621](http://arxiv.org/abs/2603.05621)|**[link](https://github.com/janprz11/RACAS)**|null|
 |**2026-03-05**|**Real-Time AI Service Economy: A Framework for Agentic Computing Across the Continuum**|Lauri Lovén et.al.|[2603.05614](http://arxiv.org/abs/2603.05614)|null|null|
 |**2026-03-06**|**Safe-SAGE: Social-Semantic Adaptive Guidance for Safe Engagement through Laplace-Modulated Poisson Safety Functions**|Lizhi Yang et.al.|[2603.05497](http://arxiv.org/abs/2603.05497)|null|null|
 |**2026-03-05**|**DEBISS: a Corpus of Individual, Semi-structured and Spoken Debates**|Klaywert Danillo Ferreira de Souza et.al.|[2603.05459](http://arxiv.org/abs/2603.05459)|null|null|
