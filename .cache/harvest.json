@@ -1,34 +1,41 @@
 {
   "last_run": {
     "failed_topics": [
-      "LLM (General)"
+      "LLM (General)",
+      "RAG / Memory / Long Context for Agents",
+      "Evaluation / Benchmarks (Agents)"
     ],
-    "finished_at": "2026-12-23T19:39:30.031706+00:00",
-    "new_papers": 1351,
+    "finished_at": "2026-12-24T07:33:30.367150+00:00",
+    "new_papers": 872,
     "status": "partial",
     "succeeded_topics": [
       "LLM Reasoning & Planning",
       "LLM Agents (Core)",
       "Tool Use & Function Calling",
-      "RAG / Memory / Long Context for Agents",
       "Multi-Agent / Collaboration",
       "Web / Search / Browsing Agents",
       "GUI / Computer Use Agents",
-      "Multimodal Agents (VLM)",
-      "Evaluation / Benchmarks (Agents)"
+      "Multimodal Agents (VLM)"
     ]
   },
   "last_success_at": "2026-10-20T13:16:49.327991+00:00",
   "topics": {
     "Evaluation / Benchmarks (Agents)": {
       "covered_through": "2026-12-23",
+      "last_error": "Evaluation / Benchmarks (Agents): per-topic cap reached; next run resumes saved offset",
       "last_success_at": "2026-12-23T19:39:28.503573+00:00",
-      "papers": 1304
+      "papers": 1304,
+      "pending": {
+        "end": "2026-12-24",
+        "offset": 1500,
+        "query": "(Benchmark OR Evaluation OR Evals OR \"Agent Benchmark\" OR \"Tool Benchmark\" OR WebArena OR MiniWoB OR AgentBench OR SWE-bench OR SWE-Bench)",
+        "start": "2026-12-21"
+      }
     },
     "GUI / Computer Use Agents": {
-      "covered_through": "2026-12-23",
-      "last_success_at": "2026-12-23T19:38:36.823432+00:00",
-      "papers": 102
+      "covered_through": "2026-12-24",
+      "last_success_at": "2026-12-24T07:31:28.881889+00:00",
+      "papers": 130
     },
     "LLM (General)": {
       "covered_through": "2026-10-29",
@@ -43,39 +50,46 @@
       }
     },
     "LLM Agents (Core)": {
-      "covered_through": "2026-12-23",
-      "last_success_at": "2026-12-23T19:37:45.485874+00:00",
-      "papers": 477
+      "covered_through": "2026-12-24",
+      "last_success_at": "2026-12-24T07:28:27.019589+00:00",
+      "papers": 553
     },
     "LLM Reasoning & Planning": {
-      "covered_through": "2026-12-23",
-      "last_success_at": "2026-12-23T19:37:31.511771+00:00",
-      "papers": 847
+      "covered_through": "2026-12-24",
+      "last_success_at": "2026-12-24T07:27:54.010873+00:00",
+      "papers": 931
     },
     "Multi-Agent / Collaboration": {
-      "covered_through": "2026-12-23",
-      "last_success_at": "2026-12-23T19:38:21.709874+00:00",
-      "papers": 161
+      "covered_through": "2026-12-24",
+      "last_success_at": "2026-12-24T07:31:02.300214+00:00",
+      "papers": 185
     },
     "Multimodal Agents (VLM)": {
-      "covered_through": "2026-12-23",
-      "last_success_at": "2026-12-23T19:38:54.864197+00:00",
-      "papers": 536
+      "covered_through": "2026-12-24",
+      "last_success_at": "2026-12-24T07:32:15.807098+00:00",
+      "papers": 620
     },
     "RAG / Memory / Long Context for Agents": {
       "covered_through": "2026-12-23",
+      "last_error": "arXiv transient response after 3 attempts: 500",
       "last_success_at": "2026-12-23T19:38:12.819695+00:00",
-      "papers": 469
+      "papers": 469,
+      "pending": {
+        "end": "2026-12-24",
+        "offset": 0,
+        "query": "(RAG OR Retrieval-Augmented OR \"Retrieval Augmented\" OR Retrieval OR Memory OR \"Long Context\" OR \"Context Window\" OR \"Vector Database\" OR \"Knowledge Base\" OR \"Tool Memory\")",
+        "start": "2026-12-21"
+      }
     },
     "Tool Use & Function Calling": {
-      "covered_through": "2026-12-23",
-      "last_success_at": "2026-12-23T19:37:58.814541+00:00",
-      "papers": 281
+      "covered_through": "2026-12-24",
+      "last_success_at": "2026-12-24T07:29:03.894474+00:00",
+      "papers": 335
     },
     "Web / Search / Browsing Agents": {
-      "covered_through": "2026-12-23",
-      "last_success_at": "2026-12-23T19:38:30.203455+00:00",
-      "papers": 273
+      "covered_through": "2026-12-24",
+      "last_success_at": "2026-12-24T07:31:20.003967+00:00",
+      "papers": 332
     }
   }
 }
