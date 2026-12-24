@@ -1,9 +1,9 @@
 {
   "complete": false,
-  "day": "2026-06-26",
+  "day": "2026-06-27",
   "end_date": "2026-10-20",
   "last_error": null,
-  "offset": 147,
+  "offset": 47,
   "published": false,
   "queries": {
     "Evaluation / Benchmarks (Agents)": "(Benchmark OR Evaluation OR Evals OR \"Agent Benchmark\" OR \"Tool Benchmark\" OR WebArena OR MiniWoB OR AgentBench OR SWE-bench OR SWE-Bench)",
@@ -31,5 +31,5 @@
     "Multimodal Agents (VLM)",
     "Evaluation / Benchmarks (Agents)"
   ],
-  "updated_at": "2026-12-24T15:09:18.178048+00:00"
+  "updated_at": "2026-12-24T23:49:21.800407+00:00"
 }
