@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 962,
-    "elapsed_seconds": 98.473,
-    "finished_at": 1798116568.07818,
-    "found": 1,
+    "deferred": 958,
+    "elapsed_seconds": 93.178,
+    "finished_at": 1798202328.0190756,
+    "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 1
+    "updated_rows": 3
   },
-  "next_request_at": 1798116570.1625059,
+  "next_request_at": 1798202330.1057394,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -15305,6 +15305,246 @@
       "result": null,
       "retry_after": 1800708568.0625029,
       "status": "not_found"
+    },
+    "2603.05667": {
+      "last_attempt": 1798202237.4145389,
+      "result": null,
+      "retry_after": 1800794237.6426299,
+      "status": "not_found"
+    },
+    "2603.05689": {
+      "last_attempt": 1798202239.7427473,
+      "result": null,
+      "retry_after": 1800794239.9375718,
+      "status": "not_found"
+    },
+    "2603.05695": {
+      "last_attempt": 1798202242.0376816,
+      "result": null,
+      "retry_after": 1798203142.2843375,
+      "status": "transient_error"
+    },
+    "2603.05743": {
+      "last_attempt": 1798202244.3844488,
+      "result": null,
+      "retry_after": 1800794244.6582258,
+      "status": "not_found"
+    },
+    "2603.05744": {
+      "last_attempt": 1798202246.7583203,
+      "result": null,
+      "retry_after": 1800794247.0146074,
+      "status": "not_found"
+    },
+    "2603.05762": {
+      "last_attempt": 1798202249.1147263,
+      "result": null,
+      "retry_after": 1798203149.4175127,
+      "status": "transient_error"
+    },
+    "2603.05789": {
+      "last_attempt": 1798202251.5176308,
+      "result": null,
+      "retry_after": 1800794251.7535553,
+      "status": "not_found"
+    },
+    "2603.05801": {
+      "last_attempt": 1798202253.8536615,
+      "result": null,
+      "retry_after": 1800794254.0324314,
+      "status": "not_found"
+    },
+    "2603.05839": {
+      "last_attempt": 1798202256.1325183,
+      "result": null,
+      "retry_after": 1800794256.341793,
+      "status": "not_found"
+    },
+    "2603.05860": {
+      "last_attempt": 1798202258.4419124,
+      "result": null,
+      "retry_after": 1800794258.7140026,
+      "status": "not_found"
+    },
+    "2603.05862": {
+      "last_attempt": 1798202260.8141162,
+      "result": null,
+      "retry_after": 1798203161.0400057,
+      "status": "transient_error"
+    },
+    "2603.05864": {
+      "last_attempt": 1798202263.1401124,
+      "result": null,
+      "retry_after": 1800794263.3002543,
+      "status": "not_found"
+    },
+    "2603.05865": {
+      "last_attempt": 1798202265.400364,
+      "result": null,
+      "retry_after": 1800794265.5989747,
+      "status": "not_found"
+    },
+    "2603.05884": {
+      "last_attempt": 1798202267.6990979,
+      "result": null,
+      "retry_after": 1800794267.8937585,
+      "status": "not_found"
+    },
+    "2603.05906": {
+      "last_attempt": 1798202269.9938726,
+      "result": null,
+      "retry_after": 1800794270.1722233,
+      "status": "not_found"
+    },
+    "2603.05910": {
+      "last_attempt": 1798202272.272333,
+      "result": null,
+      "retry_after": 1800794272.4992077,
+      "status": "not_found"
+    },
+    "2603.05912": {
+      "last_attempt": 1798202274.599316,
+      "result": "https://github.com/kkkevinkkkkk/DeepFact",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.05923": {
+      "last_attempt": 1798202276.9893427,
+      "result": null,
+      "retry_after": 1800794277.2383456,
+      "status": "not_found"
+    },
+    "2603.05934": {
+      "last_attempt": 1798202279.338465,
+      "result": null,
+      "retry_after": 1800794279.6096413,
+      "status": "not_found"
+    },
+    "2603.05941": {
+      "last_attempt": 1798202281.7097514,
+      "result": null,
+      "retry_after": 1800794281.8829093,
+      "status": "not_found"
+    },
+    "2603.05956": {
+      "last_attempt": 1798202283.983022,
+      "result": null,
+      "retry_after": 1800794284.1357448,
+      "status": "not_found"
+    },
+    "2603.05958": {
+      "last_attempt": 1798202286.2358596,
+      "result": null,
+      "retry_after": 1800794286.4342122,
+      "status": "not_found"
+    },
+    "2603.05972": {
+      "last_attempt": 1798202288.5343335,
+      "result": null,
+      "retry_after": 1800794288.7328696,
+      "status": "not_found"
+    },
+    "2603.05980": {
+      "last_attempt": 1798202290.8329587,
+      "result": null,
+      "retry_after": 1800794291.0693998,
+      "status": "not_found"
+    },
+    "2603.05983": {
+      "last_attempt": 1798202293.1695213,
+      "result": null,
+      "retry_after": 1800794293.3256624,
+      "status": "not_found"
+    },
+    "2603.06000": {
+      "last_attempt": 1798202295.425777,
+      "result": null,
+      "retry_after": 1798203195.6988142,
+      "status": "transient_error"
+    },
+    "2603.06007": {
+      "last_attempt": 1798202297.7989013,
+      "result": "https://github.com/BUPT-GAMMA/MASFactory",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06009": {
+      "last_attempt": 1798202300.2201893,
+      "result": null,
+      "retry_after": 1800794300.3854487,
+      "status": "not_found"
+    },
+    "2603.06010": {
+      "last_attempt": 1798202302.4855783,
+      "result": null,
+      "retry_after": 1800794302.6350415,
+      "status": "not_found"
+    },
+    "2603.06025": {
+      "last_attempt": 1798202304.7351685,
+      "result": null,
+      "retry_after": 1800794304.875002,
+      "status": "not_found"
+    },
+    "2603.06032": {
+      "last_attempt": 1798202306.9751246,
+      "result": null,
+      "retry_after": 1800794307.1603255,
+      "status": "not_found"
+    },
+    "2603.06041": {
+      "last_attempt": 1798202309.2604525,
+      "result": null,
+      "retry_after": 1798203209.474725,
+      "status": "transient_error"
+    },
+    "2603.06050": {
+      "last_attempt": 1798202311.5748541,
+      "result": null,
+      "retry_after": 1800794311.7952452,
+      "status": "not_found"
+    },
+    "2603.06051": {
+      "last_attempt": 1798202313.8953576,
+      "result": null,
+      "retry_after": 1800794314.1445904,
+      "status": "not_found"
+    },
+    "2603.06054": {
+      "last_attempt": 1798202316.2447026,
+      "result": null,
+      "retry_after": 1800794316.4948692,
+      "status": "not_found"
+    },
+    "2603.06064": {
+      "last_attempt": 1798202318.5949862,
+      "result": null,
+      "retry_after": 1800794318.8077028,
+      "status": "not_found"
+    },
+    "2603.06065": {
+      "last_attempt": 1798202320.9077957,
+      "result": null,
+      "retry_after": 1800794321.0738022,
+      "status": "not_found"
+    },
+    "2603.06073": {
+      "last_attempt": 1798202323.1739306,
+      "result": null,
+      "retry_after": 1798203223.3953283,
+      "status": "transient_error"
+    },
+    "2603.06099": {
+      "last_attempt": 1798202325.4954545,
+      "result": null,
+      "retry_after": 1800794325.678988,
+      "status": "not_found"
+    },
+    "2603.06101": {
+      "last_attempt": 1798202327.7791123,
+      "result": null,
+      "retry_after": 1798203228.0057373,
+      "status": "transient_error"
     }
   },
   "retry_after": 1795622751.1325839,

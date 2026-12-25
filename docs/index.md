@@ -90366,12 +90366,12 @@ layout: default
 |**2026-03-06**|**Edge Intelligence-Driven LegalEdge Contracts for EV Charging Stations: A Fedrated Learning with Deep Q-Networks Approach**|Rahim Rahmani et.al.|[2603.06041](http://arxiv.org/abs/2603.06041)|null|null|
 |**2026-03-06**|**Sensitivity-Aware Retrieval-Augmented Intent Clarification**|Maik Larooij et.al.|[2603.06025](http://arxiv.org/abs/2603.06025)|null|null|
 |**2026-03-06**|**Preventing Learning Stagnation in PPO by Scaling to 1 Million Parallel Environments**|Michael Beukman et.al.|[2603.06009](http://arxiv.org/abs/2603.06009)|null|null|
-|**2026-03-06**|**MASFactory: A Graph-centric Framework for Orchestrating LLM-Based Multi-Agent Systems with Vibe Graphing**|Yang Liu et.al.|[2603.06007](http://arxiv.org/abs/2603.06007)|null|null|
+|**2026-03-06**|**MASFactory: A Graph-centric Framework for Orchestrating LLM-Based Multi-Agent Systems with Vibe Graphing**|Yang Liu et.al.|[2603.06007](http://arxiv.org/abs/2603.06007)|**[link](https://github.com/BUPT-GAMMA/MASFactory)**|null|
 |**2026-03-06**|**An Interactive Multi-Agent System for Evaluation of New Product Concepts**|Bin Xuan et.al.|[2603.05980](http://arxiv.org/abs/2603.05980)|null|null|
 |**2026-03-06**|**THETA: A Textual Hybrid Embedding-based Topic Analysis Framework and AI Scientist Agent for Scalable Computational Social Science**|Zhenke Duan et.al.|[2603.05972](http://arxiv.org/abs/2603.05972)|null|**[link](https://huggingface.co/theta/MBTI-ckiplab-bert)**|
 |**2026-03-06**|**Fair and Efficient Balanced Allocation for Indivisible Goods**|Yasushi Kawase et.al.|[2603.05956](http://arxiv.org/abs/2603.05956)|null|null|
 |**2026-03-06**|**XAI for Coding Agent Failures: Transforming Raw Execution Traces into Actionable Insights**|Arun Joshi et.al.|[2603.05941](http://arxiv.org/abs/2603.05941)|null|null|
-|**2026-03-06**|**DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality**|Yukun Huang et.al.|[2603.05912](http://arxiv.org/abs/2603.05912)|null|null|
+|**2026-03-06**|**DeepFact: Co-Evolving Benchmarks and Agents for Deep Research Factuality**|Yukun Huang et.al.|[2603.05912](http://arxiv.org/abs/2603.05912)|**[link](https://github.com/kkkevinkkkkk/DeepFact)**|null|
 |**2026-03-06**|**The World Won't Stay Still: Programmable Evolution for Agent Benchmarks**|Guangrui Li et.al.|[2603.05910](http://arxiv.org/abs/2603.05910)|null|null|
 |**2026-03-06**|**Computational Pathology in the Era of Emerging Foundation and Agentic AI -- International Expert Perspectives on Clinical Integration and Translational Readiness**|Qian Da et.al.|[2603.05884](http://arxiv.org/abs/2603.05884)|null|null|
 |**2026-03-05**|**Safe-SAGE: Social-Semantic Adaptive Guidance for Safe Engagement through Laplace-Modulated Poisson Safety Functions**|Lizhi Yang et.al.|[2603.05497](http://arxiv.org/abs/2603.05497)|null|null|
@@ -125129,7 +125129,7 @@ layout: default
 |**2026-03-06**|**Agentic retrieval-augmented reasoning reshapes collective reliability under model variability in radiology question answering**|Mina Farajiamiri et.al.|[2603.06271](http://arxiv.org/abs/2603.06271)|**[link](https://github.com/minafarajiamiri/Stability)**|null|
 |**2026-03-06**|**What are AI researchers worried about?**|Cian O'Donovan et.al.|[2603.06223](http://arxiv.org/abs/2603.06223)|null|null|
 |**2026-03-06**|**Conversational Demand Response: Bidirectional Aggregator-Prosumer Coordination through Agentic AI**|Reda El Makroum et.al.|[2603.06217](http://arxiv.org/abs/2603.06217)|null|null|
-|**2026-03-06**|**MASFactory: A Graph-centric Framework for Orchestrating LLM-Based Multi-Agent Systems with Vibe Graphing**|Yang Liu et.al.|[2603.06007](http://arxiv.org/abs/2603.06007)|null|null|
+|**2026-03-06**|**MASFactory: A Graph-centric Framework for Orchestrating LLM-Based Multi-Agent Systems with Vibe Graphing**|Yang Liu et.al.|[2603.06007](http://arxiv.org/abs/2603.06007)|**[link](https://github.com/BUPT-GAMMA/MASFactory)**|null|
 |**2026-03-06**|**An Interactive Multi-Agent System for Evaluation of New Product Concepts**|Bin Xuan et.al.|[2603.05980](http://arxiv.org/abs/2603.05980)|null|null|
 |**2026-03-06**|**The World Won't Stay Still: Programmable Evolution for Agent Benchmarks**|Guangrui Li et.al.|[2603.05910](http://arxiv.org/abs/2603.05910)|null|null|
 |**2026-03-06**|**Impact of arbitrage between leveraged ETF and futures on market liquidity during market crash**|Ryuki Hayase et.al.|[2603.05862](http://arxiv.org/abs/2603.05862)|null|null|
