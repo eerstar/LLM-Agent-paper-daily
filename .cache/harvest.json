@@ -3,8 +3,8 @@
     "failed_topics": [
       "LLM (General)"
     ],
-    "finished_at": "2026-12-24T19:34:45.659096+00:00",
-    "new_papers": 69,
+    "finished_at": "2026-12-25T07:44:38.223504+00:00",
+    "new_papers": 800,
     "status": "partial",
     "succeeded_topics": [
       "LLM Reasoning & Planning",
@@ -21,18 +21,18 @@
   "last_success_at": "2026-10-20T13:16:49.327991+00:00",
   "topics": {
     "Evaluation / Benchmarks (Agents)": {
-      "covered_through": "2026-12-24",
-      "last_success_at": "2026-12-24T19:34:43.462503+00:00",
-      "papers": 59
+      "covered_through": "2026-12-25",
+      "last_success_at": "2026-12-25T07:44:36.662647+00:00",
+      "papers": 1382
     },
     "GUI / Computer Use Agents": {
-      "covered_through": "2026-12-24",
-      "last_success_at": "2026-12-24T07:31:28.881889+00:00",
-      "papers": 130
+      "covered_through": "2026-12-25",
+      "last_success_at": "2026-12-25T07:43:39.268328+00:00",
+      "papers": 115
     },
     "LLM (General)": {
       "covered_through": "2026-10-29",
-      "last_error": "HTTPSConnectionPool(host='export.arxiv.org', port=443): Read timed out. (read timeout=60)",
+      "last_error": "arXiv transient response after 3 attempts: 500",
       "last_success_at": "2026-10-20T13:05:49.707503+00:00",
       "papers": 602,
       "pending": {
@@ -43,39 +43,39 @@
       }
     },
     "LLM Agents (Core)": {
-      "covered_through": "2026-12-24",
-      "last_success_at": "2026-12-24T07:28:27.019589+00:00",
-      "papers": 553
+      "covered_through": "2026-12-25",
+      "last_success_at": "2026-12-25T07:42:48.033912+00:00",
+      "papers": 494
     },
     "LLM Reasoning & Planning": {
-      "covered_through": "2026-12-24",
-      "last_success_at": "2026-12-24T07:27:54.010873+00:00",
-      "papers": 931
+      "covered_through": "2026-12-25",
+      "last_success_at": "2026-12-25T07:41:46.639262+00:00",
+      "papers": 840
     },
     "Multi-Agent / Collaboration": {
-      "covered_through": "2026-12-24",
-      "last_success_at": "2026-12-24T07:31:02.300214+00:00",
-      "papers": 185
+      "covered_through": "2026-12-25",
+      "last_success_at": "2026-12-25T07:43:24.050687+00:00",
+      "papers": 167
     },
     "Multimodal Agents (VLM)": {
-      "covered_through": "2026-12-24",
-      "last_success_at": "2026-12-24T07:32:15.807098+00:00",
-      "papers": 620
+      "covered_through": "2026-12-25",
+      "last_success_at": "2026-12-25T07:43:58.367363+00:00",
+      "papers": 569
     },
     "RAG / Memory / Long Context for Agents": {
-      "covered_through": "2026-12-24",
-      "last_success_at": "2026-12-24T19:34:37.383720+00:00",
-      "papers": 551
+      "covered_through": "2026-12-25",
+      "last_success_at": "2026-12-25T07:43:15.965976+00:00",
+      "papers": 484
     },
     "Tool Use & Function Calling": {
-      "covered_through": "2026-12-24",
-      "last_success_at": "2026-12-24T07:29:03.894474+00:00",
-      "papers": 335
+      "covered_through": "2026-12-25",
+      "last_success_at": "2026-12-25T07:43:00.351870+00:00",
+      "papers": 299
     },
     "Web / Search / Browsing Agents": {
-      "covered_through": "2026-12-24",
-      "last_success_at": "2026-12-24T07:31:20.003967+00:00",
-      "papers": 332
+      "covered_through": "2026-12-25",
+      "last_success_at": "2026-12-25T07:43:32.375679+00:00",
+      "papers": 271
     }
   }
 }
