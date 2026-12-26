@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 958,
-    "elapsed_seconds": 93.178,
-    "finished_at": 1798202328.0190756,
-    "found": 2,
+    "deferred": 966,
+    "elapsed_seconds": 93.955,
+    "finished_at": 1798286277.3434155,
+    "found": 4,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 3
+    "updated_rows": 10
   },
-  "next_request_at": 1798202330.1057394,
+  "next_request_at": 1798286279.4319818,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -15544,6 +15544,246 @@
       "last_attempt": 1798202327.7791123,
       "result": null,
       "retry_after": 1798203228.0057373,
+      "status": "transient_error"
+    },
+    "2603.06112": {
+      "last_attempt": 1798286185.4334056,
+      "result": null,
+      "retry_after": 1798287085.7819784,
+      "status": "transient_error"
+    },
+    "2603.06116": {
+      "last_attempt": 1798286187.8820887,
+      "result": null,
+      "retry_after": 1800878188.0942852,
+      "status": "not_found"
+    },
+    "2603.06123": {
+      "last_attempt": 1798286190.194387,
+      "result": "https://github.com/VittorioRossi/smartcrop",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06134": {
+      "last_attempt": 1798286192.5692437,
+      "result": null,
+      "retry_after": 1800878192.7721455,
+      "status": "not_found"
+    },
+    "2603.06145": {
+      "last_attempt": 1798286194.8722868,
+      "result": null,
+      "retry_after": 1800878195.0588953,
+      "status": "not_found"
+    },
+    "2603.06146": {
+      "last_attempt": 1798286197.159039,
+      "result": null,
+      "retry_after": 1800878197.3754346,
+      "status": "not_found"
+    },
+    "2603.06147": {
+      "last_attempt": 1798286199.4755428,
+      "result": null,
+      "retry_after": 1800878199.676303,
+      "status": "not_found"
+    },
+    "2603.06148": {
+      "last_attempt": 1798286201.7765017,
+      "result": null,
+      "retry_after": 1800878202.0306551,
+      "status": "not_found"
+    },
+    "2603.06150": {
+      "last_attempt": 1798286204.1307714,
+      "result": null,
+      "retry_after": 1800878204.3468926,
+      "status": "not_found"
+    },
+    "2603.06154": {
+      "last_attempt": 1798286206.4470022,
+      "result": null,
+      "retry_after": 1800878206.6408014,
+      "status": "not_found"
+    },
+    "2603.06158": {
+      "last_attempt": 1798286208.7409432,
+      "result": null,
+      "retry_after": 1800878209.0124362,
+      "status": "not_found"
+    },
+    "2603.06159": {
+      "last_attempt": 1798286211.1126537,
+      "result": null,
+      "retry_after": 1800878211.4227269,
+      "status": "not_found"
+    },
+    "2603.06163": {
+      "last_attempt": 1798286213.5228338,
+      "result": null,
+      "retry_after": 1800878213.7223322,
+      "status": "not_found"
+    },
+    "2603.06170": {
+      "last_attempt": 1798286215.8224323,
+      "result": null,
+      "retry_after": 1800878216.0178308,
+      "status": "not_found"
+    },
+    "2603.06173": {
+      "last_attempt": 1798286218.1179504,
+      "result": null,
+      "retry_after": 1800878218.416874,
+      "status": "not_found"
+    },
+    "2603.06185": {
+      "last_attempt": 1798286220.5169826,
+      "result": null,
+      "retry_after": 1800878220.7363656,
+      "status": "not_found"
+    },
+    "2603.06192": {
+      "last_attempt": 1798286222.8364654,
+      "result": null,
+      "retry_after": 1800878223.0177906,
+      "status": "not_found"
+    },
+    "2603.06193": {
+      "last_attempt": 1798286225.1179445,
+      "result": null,
+      "retry_after": 1800878225.363636,
+      "status": "not_found"
+    },
+    "2603.06198": {
+      "last_attempt": 1798286227.463745,
+      "result": "https://github.com/Koki-Itai/LIT-RAGBench",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06199": {
+      "last_attempt": 1798286229.8144536,
+      "result": "https://github.com/qhfan/FlashPrefill",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06204": {
+      "last_attempt": 1798286232.2495997,
+      "result": null,
+      "retry_after": 1798287132.5088522,
+      "status": "transient_error"
+    },
+    "2603.06209": {
+      "last_attempt": 1798286234.608988,
+      "result": null,
+      "retry_after": 1800878234.925095,
+      "status": "not_found"
+    },
+    "2603.06212": {
+      "last_attempt": 1798286237.0252376,
+      "result": null,
+      "retry_after": 1800878237.2749271,
+      "status": "not_found"
+    },
+    "2603.06217": {
+      "last_attempt": 1798286239.375093,
+      "result": null,
+      "retry_after": 1800878239.6133528,
+      "status": "not_found"
+    },
+    "2603.06223": {
+      "last_attempt": 1798286241.7134604,
+      "result": null,
+      "retry_after": 1800878241.9857292,
+      "status": "not_found"
+    },
+    "2603.06231": {
+      "last_attempt": 1798286244.0859015,
+      "result": null,
+      "retry_after": 1798287144.408877,
+      "status": "transient_error"
+    },
+    "2603.06240": {
+      "last_attempt": 1798286246.5089726,
+      "result": null,
+      "retry_after": 1800878246.7796764,
+      "status": "not_found"
+    },
+    "2603.06251": {
+      "last_attempt": 1798286248.879799,
+      "result": null,
+      "retry_after": 1800878249.0551436,
+      "status": "not_found"
+    },
+    "2603.06252": {
+      "last_attempt": 1798286251.155269,
+      "result": "https://github.com/leonardpleiss/sme-rl",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06255": {
+      "last_attempt": 1798286253.4970374,
+      "result": null,
+      "retry_after": 1800878253.714323,
+      "status": "not_found"
+    },
+    "2603.06263": {
+      "last_attempt": 1798286255.8144307,
+      "result": null,
+      "retry_after": 1800878256.0167017,
+      "status": "not_found"
+    },
+    "2603.06265": {
+      "last_attempt": 1798286258.1168106,
+      "result": null,
+      "retry_after": 1800878258.4825287,
+      "status": "not_found"
+    },
+    "2603.06266": {
+      "last_attempt": 1798286260.5828118,
+      "result": null,
+      "retry_after": 1798287160.863883,
+      "status": "transient_error"
+    },
+    "2603.06270": {
+      "last_attempt": 1798286262.9640021,
+      "result": null,
+      "retry_after": 1800878263.1947587,
+      "status": "not_found"
+    },
+    "2603.06274": {
+      "last_attempt": 1798286265.2948856,
+      "result": null,
+      "retry_after": 1800878265.4995315,
+      "status": "not_found"
+    },
+    "2603.06278": {
+      "last_attempt": 1798286267.5996804,
+      "result": null,
+      "retry_after": 1800878267.841567,
+      "status": "not_found"
+    },
+    "2603.06279": {
+      "last_attempt": 1798286269.9416733,
+      "result": null,
+      "retry_after": 1800878270.2277896,
+      "status": "not_found"
+    },
+    "2603.06280": {
+      "last_attempt": 1798286272.327951,
+      "result": null,
+      "retry_after": 1800878272.6235483,
+      "status": "not_found"
+    },
+    "2603.06283": {
+      "last_attempt": 1798286274.72366,
+      "result": null,
+      "retry_after": 1800878274.9408891,
+      "status": "not_found"
+    },
+    "2603.06287": {
+      "last_attempt": 1798286277.0410933,
+      "result": null,
+      "retry_after": 1798287177.331979,
       "status": "transient_error"
     }
   },
