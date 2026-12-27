@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 966,
-    "elapsed_seconds": 93.955,
-    "finished_at": 1798286277.3434155,
-    "found": 4,
+    "deferred": 962,
+    "elapsed_seconds": 94.798,
+    "finished_at": 1798373194.7486684,
+    "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 10
+    "updated_rows": 5
   },
-  "next_request_at": 1798286279.4319818,
+  "next_request_at": 1798373196.831804,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -15784,6 +15784,246 @@
       "last_attempt": 1798286277.0410933,
       "result": null,
       "retry_after": 1798287177.331979,
+      "status": "transient_error"
+    },
+    "2603.06290": {
+      "last_attempt": 1798373103.099172,
+      "result": null,
+      "retry_after": 1800965103.4624045,
+      "status": "not_found"
+    },
+    "2603.06292": {
+      "last_attempt": 1798373105.5625324,
+      "result": null,
+      "retry_after": 1800965105.7442062,
+      "status": "not_found"
+    },
+    "2603.06298": {
+      "last_attempt": 1798373107.8443265,
+      "result": null,
+      "retry_after": 1800965108.039009,
+      "status": "not_found"
+    },
+    "2603.06302": {
+      "last_attempt": 1798373110.1391256,
+      "result": "https://github.com/WalBouss/DEX-AR",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06311": {
+      "last_attempt": 1798373112.517694,
+      "result": null,
+      "retry_after": 1800965112.696866,
+      "status": "not_found"
+    },
+    "2603.06313": {
+      "last_attempt": 1798373114.796986,
+      "result": null,
+      "retry_after": 1798374015.0811682,
+      "status": "transient_error"
+    },
+    "2603.06315": {
+      "last_attempt": 1798373117.1813073,
+      "result": null,
+      "retry_after": 1800965117.3837073,
+      "status": "not_found"
+    },
+    "2603.06326": {
+      "last_attempt": 1798373119.4838297,
+      "result": null,
+      "retry_after": 1800965119.698546,
+      "status": "not_found"
+    },
+    "2603.06327": {
+      "last_attempt": 1798373121.7986765,
+      "result": null,
+      "retry_after": 1800965122.017716,
+      "status": "not_found"
+    },
+    "2603.06328": {
+      "last_attempt": 1798373124.117851,
+      "result": null,
+      "retry_after": 1800965124.2730746,
+      "status": "not_found"
+    },
+    "2603.06332": {
+      "last_attempt": 1798373126.373193,
+      "result": null,
+      "retry_after": 1800965126.5420542,
+      "status": "not_found"
+    },
+    "2603.06339": {
+      "last_attempt": 1798373128.6421633,
+      "result": null,
+      "retry_after": 1800965128.8363626,
+      "status": "not_found"
+    },
+    "2603.06340": {
+      "last_attempt": 1798373130.9364843,
+      "result": null,
+      "retry_after": 1800965131.1921687,
+      "status": "not_found"
+    },
+    "2603.06341": {
+      "last_attempt": 1798373133.2923062,
+      "result": null,
+      "retry_after": 1800965133.4821677,
+      "status": "not_found"
+    },
+    "2603.06342": {
+      "last_attempt": 1798373135.582311,
+      "result": null,
+      "retry_after": 1800965135.7928991,
+      "status": "not_found"
+    },
+    "2603.06343": {
+      "last_attempt": 1798373137.8930163,
+      "result": null,
+      "retry_after": 1800965138.0909956,
+      "status": "not_found"
+    },
+    "2603.06344": {
+      "last_attempt": 1798373140.1910884,
+      "result": null,
+      "retry_after": 1800965140.414725,
+      "status": "not_found"
+    },
+    "2603.06345": {
+      "last_attempt": 1798373142.5148551,
+      "result": null,
+      "retry_after": 1798374042.7491028,
+      "status": "transient_error"
+    },
+    "2603.06350": {
+      "last_attempt": 1798373144.8492217,
+      "result": null,
+      "retry_after": 1800965145.016808,
+      "status": "not_found"
+    },
+    "2603.06356": {
+      "last_attempt": 1798373147.1169288,
+      "result": null,
+      "retry_after": 1800965147.3780947,
+      "status": "not_found"
+    },
+    "2603.06358": {
+      "last_attempt": 1798373149.4782193,
+      "result": null,
+      "retry_after": 1800965149.7485018,
+      "status": "not_found"
+    },
+    "2603.06361": {
+      "last_attempt": 1798373151.84862,
+      "result": null,
+      "retry_after": 1798374052.2364197,
+      "status": "transient_error"
+    },
+    "2603.06364": {
+      "last_attempt": 1798373154.336527,
+      "result": null,
+      "retry_after": 1798374054.619261,
+      "status": "transient_error"
+    },
+    "2603.06365": {
+      "last_attempt": 1798373156.7193804,
+      "result": "https://github.com/elzobrito/ESAA-Security",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06366": {
+      "last_attempt": 1798373159.0495803,
+      "result": null,
+      "retry_after": 1800965159.3117042,
+      "status": "not_found"
+    },
+    "2603.06369": {
+      "last_attempt": 1798373161.4118214,
+      "result": null,
+      "retry_after": 1798374061.690113,
+      "status": "transient_error"
+    },
+    "2603.06372": {
+      "last_attempt": 1798373163.7902408,
+      "result": null,
+      "retry_after": 1798374064.1621354,
+      "status": "transient_error"
+    },
+    "2603.06373": {
+      "last_attempt": 1798373166.2622554,
+      "result": null,
+      "retry_after": 1800965166.5738356,
+      "status": "not_found"
+    },
+    "2603.06377": {
+      "last_attempt": 1798373168.6739535,
+      "result": null,
+      "retry_after": 1798374068.9469128,
+      "status": "transient_error"
+    },
+    "2603.06384": {
+      "last_attempt": 1798373171.047039,
+      "result": null,
+      "retry_after": 1800965171.3310158,
+      "status": "not_found"
+    },
+    "2603.06385": {
+      "last_attempt": 1798373173.4311345,
+      "result": null,
+      "retry_after": 1800965173.6126952,
+      "status": "not_found"
+    },
+    "2603.06386": {
+      "last_attempt": 1798373175.7128155,
+      "result": null,
+      "retry_after": 1800965176.0257845,
+      "status": "not_found"
+    },
+    "2603.06389": {
+      "last_attempt": 1798373178.125921,
+      "result": null,
+      "retry_after": 1800965178.3250427,
+      "status": "not_found"
+    },
+    "2603.06394": {
+      "last_attempt": 1798373180.4251618,
+      "result": null,
+      "retry_after": 1798374080.7037134,
+      "status": "transient_error"
+    },
+    "2603.06397": {
+      "last_attempt": 1798373182.8038437,
+      "result": null,
+      "retry_after": 1800965183.0474768,
+      "status": "not_found"
+    },
+    "2603.06399": {
+      "last_attempt": 1798373185.147598,
+      "result": null,
+      "retry_after": 1798374085.423977,
+      "status": "transient_error"
+    },
+    "2603.06400": {
+      "last_attempt": 1798373187.5241137,
+      "result": null,
+      "retry_after": 1798374087.7539759,
+      "status": "transient_error"
+    },
+    "2603.06401": {
+      "last_attempt": 1798373189.8540835,
+      "result": null,
+      "retry_after": 1800965190.0966256,
+      "status": "not_found"
+    },
+    "2603.06403": {
+      "last_attempt": 1798373192.1967447,
+      "result": null,
+      "retry_after": 1800965192.4265587,
+      "status": "not_found"
+    },
+    "2603.06405": {
+      "last_attempt": 1798373194.5266728,
+      "result": null,
+      "retry_after": 1798374094.7318015,
       "status": "transient_error"
     }
   },

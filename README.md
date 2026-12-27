@@ -49161,7 +49161,7 @@
 |**2026-03-06**|**History-Conditioned Spatio-Temporal Visual Token Pruning for Efficient Vision-Language Navigation**|Qitong Wang et.al.|[2603.06480](http://arxiv.org/abs/2603.06480)|null|null|
 |**2026-03-06**|**Real-time exciton dynamics in two-dimensional materials under ultrashort laser pulses**|Dmitry Tumakov et.al.|[2603.06446](http://arxiv.org/abs/2603.06446)|null|null|
 |**2026-03-06**|**K-MaT: Knowledge-Anchored Manifold Transport for Cross-Modal Prompt Learning in Medical Imaging**|Jiajun Zeng et.al.|[2603.06340](http://arxiv.org/abs/2603.06340)|null|null|
-|**2026-03-06**|**DEX-AR: A Dynamic Explainability Method for Autoregressive Vision-Language Models**|Walid Bousselham et.al.|[2603.06302](http://arxiv.org/abs/2603.06302)|null|null|
+|**2026-03-06**|**DEX-AR: A Dynamic Explainability Method for Autoregressive Vision-Language Models**|Walid Bousselham et.al.|[2603.06302](http://arxiv.org/abs/2603.06302)|**[link](https://github.com/WalBouss/DEX-AR)**|null|
 |**2026-03-06**|**Plugging of multi-mirror machines by a traveling rotating magnetic field**|Tal Miller et.al.|[2603.06298](http://arxiv.org/abs/2603.06298)|null|null|
 |**2026-03-06**|**HiPP-Prune: Hierarchical Preference-Conditioned Structured Pruning for Vision-Language Models**|Lincen Bai et.al.|[2603.06270](http://arxiv.org/abs/2603.06270)|null|null|
 |**2026-03-06**|**VLM-RobustBench: A Comprehensive Benchmark for Robustness of Vision-Language Models**|Rohit Saxena et.al.|[2603.06148](http://arxiv.org/abs/2603.06148)|null|null|
@@ -77778,7 +77778,7 @@
 |**2026-03-06**|**Prompt Group-Aware Training for Robust Text-Guided Nuclei Segmentation**|Yonghuang Wu et.al.|[2603.06384](http://arxiv.org/abs/2603.06384)|null|null|
 |**2026-03-06**|**Doctor or Patient? Synergizing Diarization and ASR for Code-Switched Hinglish Medical Conditions Extraction**|Séverin Baroudi et.al.|[2603.06373](http://arxiv.org/abs/2603.06373)|null|null|
 |**2026-03-06**|**OralGPT-Plus: Learning to Use Visual Tools via Reinforcement Learning for Panoramic X-ray Analysis**|Yuxuan Fan et.al.|[2603.06366](http://arxiv.org/abs/2603.06366)|null|null|
-|**2026-03-06**|**ESAA-Security: An Event-Sourced, Verifiable Architecture for Agent-Assisted Security Audits of AI-Generated Code**|Elzo Brito dos Santos Filho et.al.|[2603.06365](http://arxiv.org/abs/2603.06365)|null|null|
+|**2026-03-06**|**ESAA-Security: An Event-Sourced, Verifiable Architecture for Agent-Assisted Security Audits of AI-Generated Code**|Elzo Brito dos Santos Filho et.al.|[2603.06365](http://arxiv.org/abs/2603.06365)|**[link](https://github.com/elzobrito/ESAA-Security)**|null|
 |**2026-03-06**|**A Scalable Benchmark for Repository-Oriented Long-Horizon Conversational Context Management**|Yang Liu et.al.|[2603.06358](http://arxiv.org/abs/2603.06358)|null|null|
 |**2026-03-05**|**Accelerating Text-to-Video Generation with Calibrated Sparse Attention**|Shai Yehezkel et.al.|[2603.05503](http://arxiv.org/abs/2603.05503)|null|null|
 |**2026-03-05**|**POET-X: Memory-efficient LLM Training by Scaling Orthogonal Transformation**|Zeju Qiu et.al.|[2603.05500](http://arxiv.org/abs/2603.05500)|null|null|
@@ -93311,7 +93311,7 @@
 |**2026-03-06**|**Talk Freely, Execute Strictly: Schema-Gated Agentic AI for Flexible and Reproducible Scientific Workflows**|Joel Strickland et.al.|[2603.06394](http://arxiv.org/abs/2603.06394)|null|null|
 |**2026-03-06**|**REACT++: Efficient Cross-Attention for Real-Time Scene Graph Generation**|Maëlic Neau et.al.|[2603.06386](http://arxiv.org/abs/2603.06386)|null|null|
 |**2026-03-06**|**OralGPT-Plus: Learning to Use Visual Tools via Reinforcement Learning for Panoramic X-ray Analysis**|Yuxuan Fan et.al.|[2603.06366](http://arxiv.org/abs/2603.06366)|null|null|
-|**2026-03-06**|**ESAA-Security: An Event-Sourced, Verifiable Architecture for Agent-Assisted Security Audits of AI-Generated Code**|Elzo Brito dos Santos Filho et.al.|[2603.06365](http://arxiv.org/abs/2603.06365)|null|null|
+|**2026-03-06**|**ESAA-Security: An Event-Sourced, Verifiable Architecture for Agent-Assisted Security Audits of AI-Generated Code**|Elzo Brito dos Santos Filho et.al.|[2603.06365](http://arxiv.org/abs/2603.06365)|**[link](https://github.com/elzobrito/ESAA-Security)**|null|
 |**2026-03-06**|**The EpisTwin: A Knowledge Graph-Grounded Neuro-Symbolic Architecture for Personal AI**|Giovanni Servedio et.al.|[2603.06290](http://arxiv.org/abs/2603.06290)|null|null|
 |**2026-03-06**|**Agentic retrieval-augmented reasoning reshapes collective reliability under model variability in radiology question answering**|Mina Farajiamiri et.al.|[2603.06271](http://arxiv.org/abs/2603.06271)|**[link](https://github.com/minafarajiamiri/Stability)**|null|
 |**2026-03-06**|**Synthetic Monitoring Environments for Reinforcement Learning**|Leonard Pleiss et.al.|[2603.06252](http://arxiv.org/abs/2603.06252)|**[link](https://github.com/leonardpleiss/sme-rl)**|null|
@@ -121368,7 +121368,7 @@
 |**2026-03-06**|**REACT++: Efficient Cross-Attention for Real-Time Scene Graph Generation**|Maëlic Neau et.al.|[2603.06386](http://arxiv.org/abs/2603.06386)|null|null|
 |**2026-03-06**|**Epitaxy of strained, nuclear-spin free $^{76}$Ge quantum wells from solid source materials**|Maximilian Oezkent et.al.|[2603.06372](http://arxiv.org/abs/2603.06372)|null|null|
 |**2026-03-06**|**OralGPT-Plus: Learning to Use Visual Tools via Reinforcement Learning for Panoramic X-ray Analysis**|Yuxuan Fan et.al.|[2603.06366](http://arxiv.org/abs/2603.06366)|null|null|
-|**2026-03-06**|**ESAA-Security: An Event-Sourced, Verifiable Architecture for Agent-Assisted Security Audits of AI-Generated Code**|Elzo Brito dos Santos Filho et.al.|[2603.06365](http://arxiv.org/abs/2603.06365)|null|null|
+|**2026-03-06**|**ESAA-Security: An Event-Sourced, Verifiable Architecture for Agent-Assisted Security Audits of AI-Generated Code**|Elzo Brito dos Santos Filho et.al.|[2603.06365](http://arxiv.org/abs/2603.06365)|**[link](https://github.com/elzobrito/ESAA-Security)**|null|
 |**2026-03-06**|**Finding Connections via Satisfiability Solving**|Clemens Eisenhofer et.al.|[2603.06345](http://arxiv.org/abs/2603.06345)|null|null|
 |**2026-03-06**|**How students use generative AI for computational modeling in physics**|Karl Henrik Fredly et.al.|[2603.06342](http://arxiv.org/abs/2603.06342)|null|null|
 |**2026-03-06**|**Disentangling the Galactic binary zoo: Machine learning classification of stellar remnant binaries in LISA data**|Irwin Khai Cheng Tay et.al.|[2603.06341](http://arxiv.org/abs/2603.06341)|null|null|
@@ -148289,7 +148289,7 @@
 |**2026-03-06**|**Designing Trustworthy Layered Attestations**|Will Thomas et.al.|[2603.06326](http://arxiv.org/abs/2603.06326)|null|null|
 |**2026-03-06**|**Learning to detect optical nonclassicality**|Martina Jung et.al.|[2603.06319](http://arxiv.org/abs/2603.06319)|**[link](https://github.com/MartinaJung/IdentifyingOpticalNonclassicality)**|null|
 |**2026-03-06**|**WMoE-CLIP: Wavelet-Enhanced Mixture-of-Experts Prompt Learning for Zero-Shot Anomaly Detection**|Peng Chen et.al.|[2603.06313](http://arxiv.org/abs/2603.06313)|null|null|
-|**2026-03-06**|**DEX-AR: A Dynamic Explainability Method for Autoregressive Vision-Language Models**|Walid Bousselham et.al.|[2603.06302](http://arxiv.org/abs/2603.06302)|null|null|
+|**2026-03-06**|**DEX-AR: A Dynamic Explainability Method for Autoregressive Vision-Language Models**|Walid Bousselham et.al.|[2603.06302](http://arxiv.org/abs/2603.06302)|**[link](https://github.com/WalBouss/DEX-AR)**|null|
 |**2026-03-06**|**The EpisTwin: A Knowledge Graph-Grounded Neuro-Symbolic Architecture for Personal AI**|Giovanni Servedio et.al.|[2603.06290](http://arxiv.org/abs/2603.06290)|null|null|
 |**2026-03-06**|**SuperSuit: An Isomorphic Bimodal Interface for Scalable Mobile Manipulation**|Tongqing Chen et.al.|[2603.06280](http://arxiv.org/abs/2603.06280)|null|null|
 |**2026-03-06**|**Can we Trust Unreliable Voxels? Exploring 3D Semantic Occupancy Prediction under Label Noise**|Wenxin Li et.al.|[2603.06279](http://arxiv.org/abs/2603.06279)|null|null|
