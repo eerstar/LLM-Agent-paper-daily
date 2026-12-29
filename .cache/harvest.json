@@ -1,11 +1,10 @@
 {
   "last_run": {
     "failed_topics": [
-      "LLM (General)",
-      "Evaluation / Benchmarks (Agents)"
+      "LLM (General)"
     ],
-    "finished_at": "2026-12-29T08:22:18.446624+00:00",
-    "new_papers": 978,
+    "finished_at": "2026-12-29T20:47:04.033243+00:00",
+    "new_papers": 285,
     "status": "partial",
     "succeeded_topics": [
       "LLM Reasoning & Planning",
@@ -15,22 +14,16 @@
       "Multi-Agent / Collaboration",
       "Web / Search / Browsing Agents",
       "GUI / Computer Use Agents",
-      "Multimodal Agents (VLM)"
+      "Multimodal Agents (VLM)",
+      "Evaluation / Benchmarks (Agents)"
     ]
   },
   "last_success_at": "2026-10-20T13:16:49.327991+00:00",
   "topics": {
     "Evaluation / Benchmarks (Agents)": {
-      "covered_through": "2026-12-28",
-      "last_error": "arXiv transient response after 3 attempts: 500",
-      "last_success_at": "2026-12-28T08:08:04.234999+00:00",
-      "papers": 0,
-      "pending": {
-        "end": "2026-12-29",
-        "offset": 0,
-        "query": "(Benchmark OR Evaluation OR Evals OR \"Agent Benchmark\" OR \"Tool Benchmark\" OR WebArena OR MiniWoB OR AgentBench OR SWE-bench OR SWE-Bench)",
-        "start": "2026-12-26"
-      }
+      "covered_through": "2026-12-29",
+      "last_success_at": "2026-12-29T20:47:00.877332+00:00",
+      "papers": 686
     },
     "GUI / Computer Use Agents": {
       "covered_through": "2026-12-29",
