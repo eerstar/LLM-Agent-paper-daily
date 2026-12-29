@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 912,
-    "elapsed_seconds": 97.207,
-    "finished_at": 1798469558.1457922,
-    "found": 2,
+    "deferred": 943,
+    "elapsed_seconds": 95.18,
+    "finished_at": 1798552783.486068,
+    "found": 4,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 3
+    "updated_rows": 7
   },
-  "next_request_at": 1798469560.2297359,
+  "next_request_at": 1798552785.569706,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -16265,6 +16265,246 @@
       "result": null,
       "retry_after": 1801061558.129733,
       "status": "not_found"
+    },
+    "2603.06495": {
+      "last_attempt": 1798552691.351543,
+      "result": null,
+      "retry_after": 1801144691.6705794,
+      "status": "not_found"
+    },
+    "2603.06497": {
+      "last_attempt": 1798552693.7707098,
+      "result": "https://github.com/srl-ethz/codesign-embedding",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06498": {
+      "last_attempt": 1798552696.1999428,
+      "result": null,
+      "retry_after": 1801144696.3961287,
+      "status": "not_found"
+    },
+    "2603.06501": {
+      "last_attempt": 1798552698.4962554,
+      "result": null,
+      "retry_after": 1798553598.7870781,
+      "status": "transient_error"
+    },
+    "2603.06502": {
+      "last_attempt": 1798552700.8872187,
+      "result": null,
+      "retry_after": 1801144701.0900316,
+      "status": "not_found"
+    },
+    "2603.06503": {
+      "last_attempt": 1798552703.190136,
+      "result": null,
+      "retry_after": 1801144703.3873546,
+      "status": "not_found"
+    },
+    "2603.06504": {
+      "last_attempt": 1798552705.4874496,
+      "result": null,
+      "retry_after": 1801144705.7051344,
+      "status": "not_found"
+    },
+    "2603.06506": {
+      "last_attempt": 1798552707.8052511,
+      "result": null,
+      "retry_after": 1798553608.0638773,
+      "status": "transient_error"
+    },
+    "2603.06508": {
+      "last_attempt": 1798552710.1639783,
+      "result": null,
+      "retry_after": 1798553610.4647164,
+      "status": "transient_error"
+    },
+    "2603.06509": {
+      "last_attempt": 1798552712.564808,
+      "result": null,
+      "retry_after": 1801144712.9792604,
+      "status": "not_found"
+    },
+    "2603.06511": {
+      "last_attempt": 1798552715.079512,
+      "result": null,
+      "retry_after": 1801144715.2608755,
+      "status": "not_found"
+    },
+    "2603.06512": {
+      "last_attempt": 1798552717.3609815,
+      "result": "https://github.com/HumanoidsBonn/SG-DOR",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06513": {
+      "last_attempt": 1798552719.7499666,
+      "result": null,
+      "retry_after": 1798553620.0155897,
+      "status": "transient_error"
+    },
+    "2603.06514": {
+      "last_attempt": 1798552722.1157835,
+      "result": null,
+      "retry_after": 1801144722.3197923,
+      "status": "not_found"
+    },
+    "2603.06516": {
+      "last_attempt": 1798552724.4199085,
+      "result": null,
+      "retry_after": 1801144724.7140667,
+      "status": "not_found"
+    },
+    "2603.06525": {
+      "last_attempt": 1798552726.8141756,
+      "result": null,
+      "retry_after": 1798553627.0920658,
+      "status": "transient_error"
+    },
+    "2603.06529": {
+      "last_attempt": 1798552729.1922178,
+      "result": null,
+      "retry_after": 1801144729.4101295,
+      "status": "not_found"
+    },
+    "2603.06530": {
+      "last_attempt": 1798552731.5102937,
+      "result": null,
+      "retry_after": 1801144731.7355607,
+      "status": "not_found"
+    },
+    "2603.06531": {
+      "last_attempt": 1798552733.8356636,
+      "result": null,
+      "retry_after": 1798553634.1436267,
+      "status": "transient_error"
+    },
+    "2603.06533": {
+      "last_attempt": 1798552736.2437344,
+      "result": null,
+      "retry_after": 1801144736.5351574,
+      "status": "not_found"
+    },
+    "2603.06534": {
+      "last_attempt": 1798552738.6352556,
+      "result": null,
+      "retry_after": 1801144738.837112,
+      "status": "not_found"
+    },
+    "2603.06538": {
+      "last_attempt": 1798552740.9372144,
+      "result": null,
+      "retry_after": 1798553641.2176433,
+      "status": "transient_error"
+    },
+    "2603.06540": {
+      "last_attempt": 1798552743.3177586,
+      "result": null,
+      "retry_after": 1798553643.6085634,
+      "status": "transient_error"
+    },
+    "2603.06541": {
+      "last_attempt": 1798552745.7086651,
+      "result": null,
+      "retry_after": 1801144745.9138024,
+      "status": "not_found"
+    },
+    "2603.06542": {
+      "last_attempt": 1798552748.0139577,
+      "result": null,
+      "retry_after": 1801144748.3067813,
+      "status": "not_found"
+    },
+    "2603.06543": {
+      "last_attempt": 1798552750.4069006,
+      "result": "https://github.com/fangde/SurgFormer",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06544": {
+      "last_attempt": 1798552752.7577322,
+      "result": null,
+      "retry_after": 1798553653.012531,
+      "status": "transient_error"
+    },
+    "2603.06545": {
+      "last_attempt": 1798552755.1127577,
+      "result": null,
+      "retry_after": 1801144755.4083803,
+      "status": "not_found"
+    },
+    "2603.06546": {
+      "last_attempt": 1798552757.5084958,
+      "result": null,
+      "retry_after": 1801144757.7232947,
+      "status": "not_found"
+    },
+    "2603.06547": {
+      "last_attempt": 1798552759.823482,
+      "result": null,
+      "retry_after": 1801144760.0141847,
+      "status": "not_found"
+    },
+    "2603.06548": {
+      "last_attempt": 1798552762.114487,
+      "result": null,
+      "retry_after": 1801144762.367234,
+      "status": "not_found"
+    },
+    "2603.06549": {
+      "last_attempt": 1798552764.4673345,
+      "result": null,
+      "retry_after": 1801144764.7182653,
+      "status": "not_found"
+    },
+    "2603.06551": {
+      "last_attempt": 1798552766.818375,
+      "result": null,
+      "retry_after": 1801144767.0134528,
+      "status": "not_found"
+    },
+    "2603.06552": {
+      "last_attempt": 1798552769.113596,
+      "result": "https://github.com/semeval-2026-kclarity/clarity",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06554": {
+      "last_attempt": 1798552771.442268,
+      "result": null,
+      "retry_after": 1801144771.7238464,
+      "status": "not_found"
+    },
+    "2603.06555": {
+      "last_attempt": 1798552773.8239777,
+      "result": null,
+      "retry_after": 1798553674.1058428,
+      "status": "transient_error"
+    },
+    "2603.06557": {
+      "last_attempt": 1798552776.2059765,
+      "result": null,
+      "retry_after": 1801144776.4197628,
+      "status": "not_found"
+    },
+    "2603.06558": {
+      "last_attempt": 1798552778.5198743,
+      "result": null,
+      "retry_after": 1798553678.7321548,
+      "status": "transient_error"
+    },
+    "2603.06559": {
+      "last_attempt": 1798552780.8323584,
+      "result": null,
+      "retry_after": 1798553681.1047745,
+      "status": "transient_error"
+    },
+    "2603.06561": {
+      "last_attempt": 1798552783.2048736,
+      "result": null,
+      "retry_after": 1798553683.4697032,
+      "status": "transient_error"
     }
   },
   "retry_after": 1795622751.1325839,
