@@ -6,7 +6,7 @@ layout: default
 
 [Pipeline operation and recovery](https://github.com/eerstar/LLM-Agent-paper-daily/blob/main/docs/operations.md)
 
-## Updated on 2026-12-28
+## Updated on 2026-12-29
 
 ## Agent
 
@@ -26845,6 +26845,7 @@ layout: default
 |**2026-05-16**|**Reverse Item Response Theory for Sparsity-Robust Ranking in Fragmented Cancer Drug-Response Matrices**|Jung Min Kang et.al.|[2610.00002](https://arxiv.org/abs/2610.00002)|null|null|
 |**2026-06-22**|**When Is Availability-Aware Training Worth It? A Benchmark and Empirical Study of Interruption-Resilient Optimization Under Predictable Compute Schedules**|Subhadip Mitra et.al.|[2609.22087](https://arxiv.org/abs/2609.22087)|null|null|
 |**2026-05-23**|**Few-Shot Degradation Is Not What It Seems: Behavioral Evidence, Representation Analysis, and a Random-Text Control Across 12 Models, 2 Tasks, and 2 Architectures**|Volodymyr Ovcharov et.al.|[2609.15990](https://arxiv.org/abs/2609.15990)|null|**[link](https://huggingface.co/datasets/overthelex)**|
+|**2026-07-02**|**The Limits of Reference-Free Speech Quality Metrics as Evaluators and Rewards on Modern Text-to-Speech**|Antonis Asonitis et.al.|[2609.13150](https://arxiv.org/abs/2609.13150)|null|null|
 |**2026-07-01**|**BudgetBench: A Budget-Tiered Protocol and Pilot Harness for Memory Strategy Evaluation in Local Large Language Model Agents**|Aditya Karnam Gururaj Rao et.al.|[2609.13149](https://arxiv.org/abs/2609.13149)|**[link](https://github.com/aviskaar/budgetbench)**|null|
 |**2026-06-03**|**When Can You Trust Your Synthetic Users? Diagnostics and Corrections for LLM Consumer Panels**|Robson Tigre et.al.|[2609.13148](https://arxiv.org/abs/2609.13148)|null|null|
 |**2026-06-12**|**Fundamental Dynamical Units for Physics-Informed Structural Inference from Perturbation Time-Series in Networked Systems**|Nima Nouri et.al.|[2609.11934](https://arxiv.org/abs/2609.11934)|null|null|
@@ -26866,6 +26867,7 @@ layout: default
 |**2026-05-22**|**STORE: Self-Provisioning Storage-as-a-Service for Serverless Functions**|Florian Trimmel et.al.|[2609.05422](https://arxiv.org/abs/2609.05422)|null|null|
 |**2026-05-20**|**Toward a Formally Verified Optimality Certificate for OGR(29): A SAT-Encoding Methods Note with Small-Case Demos**|Tong Niu et.al.|[2609.05421](https://arxiv.org/abs/2609.05421)|null|null|
 |**2026-05-20**|**Sustained 70B-Class AWQ Inference on a Single NVIDIA L20: Throughput, Stability, Energy, and Quality Characterization**|Yin Li et.al.|[2609.05420](https://arxiv.org/abs/2609.05420)|null|null|
+|**2026-07-02**|**Large Language Models for Fuzz Testing in Microservices: A Systematic Literature Review**|Ying Song et.al.|[2609.04219](https://arxiv.org/abs/2609.04219)|null|null|
 |**2026-06-25**|**At Equal Inference Cost, Multi-Agent Structure Does Not Beat a Single Frozen Agent**|David Dylan et.al.|[2609.04217](https://arxiv.org/abs/2609.04217)|null|null|
 |**2026-06-22**|**Engineering as Code: Bringing Software Engineering Methodology to Engineering Design**|Song Difei et.al.|[2609.04216](https://arxiv.org/abs/2609.04216)|null|null|
 |**2026-06-21**|**A systematic literature review on logging smell detection**|Nora Madi et.al.|[2609.04215](https://arxiv.org/abs/2609.04215)|null|null|
@@ -26874,6 +26876,7 @@ layout: default
 |**2026-06-06**|**AI Writes Code, Humans Pay the Debt. An Empirical Study on the Sustainability and Evolution of Agent-Generated Code**|Antonino Coppola et.al.|[2609.04208](https://arxiv.org/abs/2609.04208)|null|null|
 |**2026-05-18**|**Auditing Bias and Safety in Voice AI Customer Care**|Vignesh Ethiraj et.al.|[2609.04206](https://arxiv.org/abs/2609.04206)|null|null|
 |**2026-05-16**|**DTM: Deterministic Approaches for Black-box Test Suite Minimization with Tree-based Similarity**|Md Siam et.al.|[2609.04205](https://arxiv.org/abs/2609.04205)|null|null|
+|**2026-07-02**|**BharatGather: A Culturally-Informed Benchmark Dataset for Misinformation and Fake News Detection in Indian Public Events**|Parth Bramhecha et.al.|[2609.02895](https://arxiv.org/abs/2609.02895)|null|null|
 |**2026-07-01**|**R$^{2}$Adapter: A Routing and Rewriting Adapter for Efficient Hybrid RAG**|Yucan Guo et.al.|[2609.02894](https://arxiv.org/abs/2609.02894)|null|null|
 |**2026-07-01**|**Counterexamples as Feedback for Agent Self-Correction**|Sidhesh Badrinarayan et.al.|[2609.02892](https://arxiv.org/abs/2609.02892)|null|null|
 |**2026-06-25**|**Bounded Personas Match Retrieval on Classification but Not Regression for a Frozen Agent**|JaeHa Yoon et.al.|[2609.02890](https://arxiv.org/abs/2609.02890)|null|null|
@@ -27033,6 +27036,7 @@ layout: default
 |**2026-06-26**|**Don't Claim Benchmark-Oriented Optimization Improves General Coding Capability -- Diverse Evaluation Is Required**|Egor Shibaev et.al.|[2608.13566](https://arxiv.org/abs/2608.13566)|null|null|
 |**2026-06-25**|**Depth-Aware Sensitivity Analysis of Mixture-of-Experts Models via Magnitude-Based Expert Masking**|Pradeep Kumar Sharma et.al.|[2608.13565](https://arxiv.org/abs/2608.13565)|null|null|
 |**2026-06-25**|**Inducing Reward-Free Judging Rubrics that Reduce Over-Crediting in Agent Evaluation**|Darragh Quinn et.al.|[2608.13564](https://arxiv.org/abs/2608.13564)|null|null|
+|**2026-07-02**|**Assessment Design in the GenAI Era: The X1-X2-X3 Assessment Pattern for Testing Students' AI Literacy, Learning Outcomes, and Reflection**|Riasat Islam et.al.|[2608.12351](https://arxiv.org/abs/2608.12351)|null|null|
 |**2026-06-13**|**DCBA: Detection of Collaborative Black-Hole Attacks in Connected Dominated Set using Baiting Process**|Lata B T et.al.|[2608.12347](https://arxiv.org/abs/2608.12347)|null|null|
 |**2026-06-03**|**IntegrityBench: Can LLMs Be Trusted as Co-Scientists? A Research Integrity Benchmark**|Sai Sidhanth Manoharan Jayanthi et.al.|[2608.12345](https://arxiv.org/abs/2608.12345)|null|null|
 |**2026-06-03**|**Predicting consumer-technology ownership without a diffusion history**|Irina Vartanova et.al.|[2608.12344](https://arxiv.org/abs/2608.12344)|null|null|
@@ -27062,6 +27066,7 @@ layout: default
 |**2026-06-02**|**HyperShape: Hyperelasticity Across Diverse Shapes**|Leo Widmer et.al.|[2608.09938](https://arxiv.org/abs/2608.09938)|null|null|
 |**2026-05-29**|**Carefully Considering Culture: Analyzing LLM Alignment in Single- and Multi-Cultural Settings using Cultural Consensus Theory**|Krishna Pothugunta et.al.|[2608.09937](https://arxiv.org/abs/2608.09937)|null|null|
 |**2026-05-21**|**Evaluating Shrinking (Experience Report)**|Alperen Keles et.al.|[2608.09935](https://arxiv.org/abs/2608.09935)|null|null|
+|**2026-07-02**|**Representation Matters in Longitudinal Affective Computing**|Igor Matias et.al.|[2608.07518](https://arxiv.org/abs/2608.07518)|null|null|
 |**2026-07-01**|**Open Technical Problems in Open-Weight AI Model Risk Management**|Stephen Casper et.al.|[2608.07514](https://arxiv.org/abs/2608.07514)|null|null|
 |**2026-06-30**|**Democratizing Ski Safety: Real-Time Turn Segmentation with Smartphone IMU and Causal LSTM Networks**|Michał Szymocha et.al.|[2608.07513](https://arxiv.org/abs/2608.07513)|null|null|
 |**2026-06-29**|**How sensitive do we want AI to be? Socio-communicative competencies of large language models in healthcare**|Dorothee Amelung et.al.|[2608.07511](https://arxiv.org/abs/2608.07511)|null|null|
@@ -27178,6 +27183,7 @@ layout: default
 |**2026-05-21**|**VLD-RAG: Agentic Vision-Language Retrieval-Augmented Generation for Long, Visually-Rich Multi-Page Documents**|Seonok Kim et.al.|[2607.24748](https://arxiv.org/abs/2607.24748)|null|null|
 |**2026-05-19**|**Multimodal User Authentication Method via Fusion of Keystroke Dynamics and Glove-Based Hand Kinematics**|Issei Hyakuda et.al.|[2607.24747](https://arxiv.org/abs/2607.24747)|null|null|
 |**2026-05-18**|**Human-Humanoid Collaboration and Ergonomic Risk: An Anthropometric Perspective**|He Wen et.al.|[2607.24746](https://arxiv.org/abs/2607.24746)|null|null|
+|**2026-07-02**|**The Capacitated $p$-Location Problem with Territorial Coverage Constraints: Efficient Solution and Case Study**|Felipe Albuquerque et.al.|[2607.22666](https://arxiv.org/abs/2607.22666)|null|null|
 |**2026-06-30**|**Obliviate: Efficient Unlearning in Recommender Systems**|Tushar Prakash et.al.|[2607.22665](https://arxiv.org/abs/2607.22665)|null|null|
 |**2026-06-29**|**Beyond Block Boundaries: Multi-Block Editing for Diffusion Large Language Models**|Xingyu Mou et.al.|[2607.22663](https://arxiv.org/abs/2607.22663)|null|null|
 |**2026-06-29**|**CuraWeb: Joint Optimization of Quality, Redundancy, and Diversity for Web-Scale Pretraining Data**|Peiguang Li et.al.|[2607.22662](https://arxiv.org/abs/2607.22662)|null|null|
@@ -27249,6 +27255,7 @@ layout: default
 |**2026-05-16**|**Spectral Flow Certificates for Depth-Aware Long-Range Propagation in Graph Neural Networks**|Ranjan Veerabhadraswamy et.al.|[2607.21607](https://arxiv.org/abs/2607.21607)|null|null|
 |**2026-05-15**|**Natural Language Processing in Health Professions Education: A Scoping Review**|Javad Mohammad Alizadeh et.al.|[2607.21605](https://arxiv.org/abs/2607.21605)|null|null|
 |**2026-05-15**|**AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems**|Nilesh Prasad Pandey et.al.|[2607.21604](https://arxiv.org/abs/2607.21604)|null|null|
+|**2026-07-02**|**HERMES: Heterogeneous Edge-Relational Multi-Head Embedded SSM Attention for Traffic Conflict Prediction at Signalized Intersections**|Md Monzurul Islam et.al.|[2607.20505](https://arxiv.org/abs/2607.20505)|null|null|
 |**2026-06-26**|**LeanFlow: A Case Study in Workflow-Driven Lean Autoformalization**|Lazar Milikic et.al.|[2607.20503](https://arxiv.org/abs/2607.20503)|null|null|
 |**2026-06-18**|**ExecuGraph: A Multi-Agent, Execution-Grounded Framework for Reliable Backend Code Synthesis with Large Language Models**|Sai Deekshith Lekkala et.al.|[2607.20499](https://arxiv.org/abs/2607.20499)|null|null|
 |**2026-06-16**|**AISE-Bench: A Full-Cycle Curated Benchmark for Information Seeking on Academic Knowledge Graphs**|Fanjin Zhang et.al.|[2607.20498](https://arxiv.org/abs/2607.20498)|null|null|
@@ -27283,6 +27290,10 @@ layout: default
 |**2026-05-15**|**Instruct-FD: Can Your Full-Duplex Speech System Follow Turn-Taking Instructions?**|Yuzhi Tang et.al.|[2607.20460](https://arxiv.org/abs/2607.20460)|null|null|
 |**2026-05-15**|**THOR: A Theta-Gamma Hierarchical Oscillatory Reasoning Framework for Multi-hop QA**|Ziyang Ling et.al.|[2607.20459](https://arxiv.org/abs/2607.20459)|null|null|
 |**2026-05-15**|**CAMeR: Keyword-Gated Hybrid Activation for Adaptive Memory Retention in LLM Agents**|Haowen Lai et.al.|[2607.20458](https://arxiv.org/abs/2607.20458)|null|null|
+|**2026-07-02**|**Decodable but Not Detectable: A Leakage Fingerprint for Near-OOD Benchmarks**|Vishnu Bindu Balachandran et.al.|[2607.19393](https://arxiv.org/abs/2607.19393)|null|null|
+|**2026-07-02**|**Predicting Groundwater Arsenic Concentrations Using Graph Neural Networks**|William Xing et.al.|[2607.19392](https://arxiv.org/abs/2607.19392)|null|null|
+|**2026-07-02**|**LAARA: Layer-Aware Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning**|Ashutosh Tripathi et.al.|[2607.19391](https://arxiv.org/abs/2607.19391)|null|null|
+|**2026-07-02**|**The Orthogonalized Read Is a Removable Training Scaffold for Recurrent Memory**|Keston Aquino-Michaels et.al.|[2607.19390](https://arxiv.org/abs/2607.19390)|**[link](https://github.com/no-way-labs/recurrent-memory-scaffold)**|null|
 |**2026-07-01**|**Building Fast, Evaluating Slow: Pipeline Choices Dominate Autointerpretability Score Variance**|Sinie van der Ben et.al.|[2607.19386](https://arxiv.org/abs/2607.19386)|null|null|
 |**2026-07-01**|**STN-TGAT: Top-K Portfolio Construction via Prior-Guided Graph Attention with Learnable Soft-Threshold Sparsification**|Haoran Guo et.al.|[2607.19385](https://arxiv.org/abs/2607.19385)|null|null|
 |**2026-07-01**|**SUM: Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors for Federated Class Incremental Learning**|Jaeik Kim et.al.|[2607.19384](https://arxiv.org/abs/2607.19384)|null|null|
@@ -27310,6 +27321,7 @@ layout: default
 |**2026-05-22**|**Information Discernment in Large Language Models**|Joshua Ashkinaze et.al.|[2607.19355](https://arxiv.org/abs/2607.19355)|null|null|
 |**2026-05-21**|**FormulaSPIN: Self-Play Fine-Tuning for Natural Language to Spreadsheet Formula Generation**|Cy Xie et.al.|[2607.19354](https://arxiv.org/abs/2607.19354)|null|null|
 |**2026-05-20**|**Benchmarking Confidential GPU Inference on NVIDIA H100 under Intel TDX**|Wei Wang et.al.|[2607.19353](https://arxiv.org/abs/2607.19353)|null|null|
+|**2026-07-02**|**Deep Reinforcement Learning to Master the Asymmetric Strategy of Baghchal**|Ranjit Raut et.al.|[2607.18296](https://arxiv.org/abs/2607.18296)|null|null|
 |**2026-07-01**|**On the Limits of Bounded Filtering: What Ranking and Refusal Each Remove from Jailbreak Harm**|Aryan Dutt et.al.|[2607.18295](https://arxiv.org/abs/2607.18295)|null|null|
 |**2026-06-30**|**Uncertainty Quantification for AI-Driven Crash Simulation Surrogates: A Comparative Study of Monte Carlo Dropout and Deep Ensemble on Open-Source Bumper Beam Benchmark**|Sudeep Chavare et.al.|[2607.18294](https://arxiv.org/abs/2607.18294)|null|null|
 |**2026-06-30**|**One Student, Many Teachers: Multi-Task On-Policy Distillation via Soft-Prompt Privileged Context**|Yingzi Ma et.al.|[2607.18293](https://arxiv.org/abs/2607.18293)|null|null|
@@ -27333,6 +27345,7 @@ layout: default
 |**2026-05-16**|**When JSON Is Not Enough: Semantic Reliability of Schema-Constrained LLM Ordering Agents**|Yin Li et.al.|[2607.18261](https://arxiv.org/abs/2607.18261)|null|null|
 |**2026-05-16**|**FindStatBench: Evaluating Large Language Models on Combinatorial Code Synthesis**|Soham Dan et.al.|[2607.18260](https://arxiv.org/abs/2607.18260)|null|null|
 |**2026-05-15**|**Probabilistic Concept-Aware Steering for Trustworthy LLM Inference**|Brian Becker et.al.|[2607.18259](https://arxiv.org/abs/2607.18259)|null|null|
+|**2026-07-02**|**Relativistic bound-state solutions for a non-central Schiöberg-type hyperbolic potential with double ring-shaped angular terms**|Shakir. M. Nagiyev et.al.|[2607.16265](https://arxiv.org/abs/2607.16265)|null|null|
 |**2026-06-29**|**Preference-based Antibody Expression Ranking: Scaling with Large-scale Weak Supervision**|Josh Qixuan Sun et.al.|[2607.16263](https://arxiv.org/abs/2607.16263)|null|null|
 |**2026-06-28**|**Reducing Per-Sample Interference in Stochastic Optimization**|Apostolos Avranas et.al.|[2607.16261](https://arxiv.org/abs/2607.16261)|null|null|
 |**2026-06-28**|**AdaSurvMamba: Dynamic Fusion and Semantic Scanning for Multimodal Survival Analysis**|Jialong Zhong et.al.|[2607.16260](https://arxiv.org/abs/2607.16260)|**[link](https://github.com/zjlGO/AdaSurvMamba)**|null|
@@ -27377,6 +27390,8 @@ layout: default
 |**2026-06-30**|**GraphCast Skill and Systematic Biases in Indian Summer Monsoon Forecasts: Evaluation Against ERA5 and IMERG**|Somnath Luitel et.al.|[2607.11905](https://arxiv.org/abs/2607.11905)|null|null|
 |**2026-06-13**|**TAKE: Trajectory-Aware Knowledge Estimation for Text Dataset Distillation**|Tri-Nhan Vo et.al.|[2607.11898](https://arxiv.org/abs/2607.11898)|**[link](https://github.com/votrinhan88/take)**|null|
 |**2026-06-12**|**OmniPMNet: Bridging discrete and gridded PM10 forecasts via omni-query neural processes**|Shuangshuang He et.al.|[2607.11896](https://arxiv.org/abs/2607.11896)|null|null|
+|**2026-07-02**|**Coresets Before Score Sets: Evaluation-Unsupervised Prompt Subset Selection for LLM Benchmarks**|Jihan Yao et.al.|[2607.09739](https://arxiv.org/abs/2607.09739)|null|null|
+|**2026-07-02**|**Saturation-Aware Robust Trajectory Optimization for Reusable Launch Vehicles via Differentiable Physics**|Liwei Chen et.al.|[2607.09736](https://arxiv.org/abs/2607.09736)|null|null|
 |**2026-07-01**|**Multimodal EEG-IMU Fusion for Motor Assessment: Leveraging Task-Dependent Complementarity for Robustness**|Zhenan Yin et.al.|[2607.09730](https://arxiv.org/abs/2607.09730)|null|null|
 |**2026-06-30**|**Quantum Thermodynamics of Electron Transport along Chains of Redox Centers**|Fabrizio Cleri et.al.|[2607.09728](https://arxiv.org/abs/2607.09728)|null|null|
 |**2026-06-30**|**The Universal Language of CSI:Unifying Wireless Sensing Across Devices and Environments**|Jiayi Chen et.al.|[2607.09727](https://arxiv.org/abs/2607.09727)|**[link](https://github.com/cjychenjiayi/WiLLM)**|null|
@@ -27419,6 +27434,75 @@ layout: default
 |**2026-06-09**|**Position: Preventing AI-Generated CSAM Necessitates New Approaches to AI Safety**|Neil Kale et.al.|[2607.05407](https://arxiv.org/abs/2607.05407)|null|null|
 |**2026-06-08**|**CCBENCH: Assessing LLM Cultural Competence via Implicitly Signaled Norms using Health Queries**|Vasudha Varadarajan et.al.|[2607.05405](https://arxiv.org/abs/2607.05405)|null|null|
 |**2026-05-19**|**The Role of Rigor in Artificial Intelligence**|Timothy Nguyen et.al.|[2607.03634](https://arxiv.org/abs/2607.03634)|null|null|
+|**2026-07-02**|**Less Tokens, Better Forecasts: Sparse Residual Routing for Efficient Weather Prediction**|Janet Wang et.al.|[2607.02829](https://arxiv.org/abs/2607.02829)|null|null|
+|**2026-07-02**|**JavaVulBench: A Java Vulnerability Benchmark with Realistic Splits, a Unified Multi-Backend Harness, and a Leakage-Aware Evaluation Mode**|Norbert Sandor Szolnoki et.al.|[2607.02825](https://arxiv.org/abs/2607.02825)|null|null|
+|**2026-07-02**|**Auditing Collector-Generated Graduation Labels on Pump.fun: Measurement Error and Temporal Non-Generalization**|Arati Uday Kamat et.al.|[2607.02823](https://arxiv.org/abs/2607.02823)|null|null|
+|**2026-07-02**|**Vision Token Manipulation Attacks on Cloud-Edge Inference of Large Vision-Language Models**|Zikai Zhang et.al.|[2607.02819](https://arxiv.org/abs/2607.02819)|null|null|
+|**2026-07-02**|**Session-Level Optimization for Large-Scale Retrieval using REINFORCE with Multi-Step Off-Policy Correction**|Artem Matveev et.al.|[2607.02818](https://arxiv.org/abs/2607.02818)|null|null|
+|**2026-07-02**|**Body Habitus Dominates Solver Choice as a Source of Uncertainty in MRI Safety Assessment of Active Implantable Medical Devices**|Safa Hameed et.al.|[2607.02816](https://arxiv.org/abs/2607.02816)|null|null|
+|**2026-07-02**|**SovereignNegotiation-Bench: Evaluating User-Owned Personal Agents In Delegated Bargaining Under Privacy, Consent, Evidence, And Institutional Pressure**|Dylan Zongmin Liu et.al.|[2607.02814](https://arxiv.org/abs/2607.02814)|null|null|
+|**2026-07-02**|**Theoretical investigation of power absorbed by superconductors with Rashba spin-orbit coupling in the presence external time-dependent perturbation**|Reza Afzali et.al.|[2607.02812](https://arxiv.org/abs/2607.02812)|null|null|
+|**2026-07-02**|**A Systematic Methodology for Evaluating Failure Independence in LLM-Generated Code**|Rodrigo Pato Nogueira et.al.|[2607.02808](https://arxiv.org/abs/2607.02808)|null|null|
+|**2026-07-02**|**Singularities in Multi-Objective Optimization and their Crossing during Continuation**|Arjun Manoj et.al.|[2607.02803](https://arxiv.org/abs/2607.02803)|null|null|
+|**2026-07-02**|**Assessing Rule Adherence of LLM Adjudicators in Call of Cthulhu TRPG**|Weiying Chen et.al.|[2607.02802](https://arxiv.org/abs/2607.02802)|**[link](https://github.com/answerrtx/CoC-Seduce)**|null|
+|**2026-07-02**|**Conversational Human Audio-visual Talking Dialogue Generation**|Junhao Song et.al.|[2607.02799](https://arxiv.org/abs/2607.02799)|null|null|
+|**2026-07-02**|**Track the Noise, Move the World:3D-Grounded Motion-Consistent Noise for Controllable Video Generation**|Long Vu et.al.|[2607.02798](https://arxiv.org/abs/2607.02798)|null|null|
+|**2026-07-02**|**Biomechanics-aware Multi-view Markerless Motion Capture of Dexterous Hand Movements**|Pouyan Firouzabadi et.al.|[2607.02796](https://arxiv.org/abs/2607.02796)|null|null|
+|**2026-07-02**|**Reducing quantum measurements in qubit-based overlapping grouping methods for quantum energy estimation through better initializations**|Isaac L. Huidobro-Meezs et.al.|[2607.02794](https://arxiv.org/abs/2607.02794)|null|null|
+|**2026-07-02**|**When Does Trial-Real-World Data Fusion Improve Precision? Model Auditing and Selection-Aware Inference for Adaptive-TMLE**|M. Ehsan Karim et.al.|[2607.02787](https://arxiv.org/abs/2607.02787)|**[link](https://github.com/ehsanx/atmle-efficiency)**|null|
+|**2026-07-02**|**A Bayesian Joint Model for Multiple Point Processes with Application to Presence-Only Data**|Laura C. M. Teixeira et.al.|[2607.02786](https://arxiv.org/abs/2607.02786)|null|null|
+|**2026-07-02**|**Auditing Haldane Consistency in Reversible Enzyme Kinetics: A Curated Two-Sided Backbone and a Labeled Fold-Error Benchmark**|Megan Simons et.al.|[2607.02784](https://arxiv.org/abs/2607.02784)|null|null|
+|**2026-07-02**|**First measurement of flux of the neutron background induced by accelerated neutrinos at the J-PARC facility**|Hiroshi Ito et.al.|[2607.02783](https://arxiv.org/abs/2607.02783)|null|null|
+|**2026-07-02**|**A Preliminary Study on Explaining Risk of Code Changes using LLM-Based Prediction Models**|Yalin Liu et.al.|[2607.02782](https://arxiv.org/abs/2607.02782)|null|null|
+|**2026-07-02**|**Safe Inference-Time Alignment via Lagrangian Reward Augmentation**|Yaswanth Chittepu et.al.|[2607.02781](https://arxiv.org/abs/2607.02781)|null|null|
+|**2026-07-02**|**From Codebases to LLMs: Non-Inclusive Naming in Linux Foundation Repositories**|Honghao Tan et.al.|[2607.02772](https://arxiv.org/abs/2607.02772)|null|null|
+|**2026-07-02**|**Automated Data Readiness for Scientific AI**|Sean R. Wilkinson et.al.|[2607.02771](https://arxiv.org/abs/2607.02771)|null|null|
+|**2026-07-02**|**Gemma 4 Technical Report**|Gemma Team et.al.|[2607.02770](https://arxiv.org/abs/2607.02770)|null|null|
+|**2026-07-02**|**Self-Attention for Quantum Entanglement Prediction**|Anuj Gore et.al.|[2607.02767](https://arxiv.org/abs/2607.02767)|null|null|
+|**2026-07-02**|**Epistemic Horizon Minority Games: When Abundance Reduces Strategic Value**|Faruk Alpay et.al.|[2607.02765](https://arxiv.org/abs/2607.02765)|null|null|
+|**2026-07-02**|**LuxSQA: Ask Me in Luxembourgish with TTS-Augmented Spoken Question Answering**|Nina Hosseini-Kivanani et.al.|[2607.02763](https://arxiv.org/abs/2607.02763)|null|null|
+|**2026-07-02**|**Out-of-Distribution Generalization of Risk Aversion in Language Models**|Kristina Zhang et.al.|[2607.02755](https://arxiv.org/abs/2607.02755)|null|null|
+|**2026-07-02**|**Graph-VQE: A CUDA-Q Multi-QPU Simulation Framework for Hamiltonian-Aware Protein-Folding VQE**|Yujun Feng et.al.|[2607.02749](https://arxiv.org/abs/2607.02749)|null|null|
+|**2026-07-02**|**Characterizing and Bridging the Diagnostic Gap in eBPF Verifier Rejections**|Yusheng Zheng et.al.|[2607.02748](https://arxiv.org/abs/2607.02748)|**[link](https://github.com/eunomia-bpf/bpfix)**|null|
+|**2026-07-02**|**CodeJeNN: A simple C++ neural network generator for physics applications**|Jay Arcities et.al.|[2607.02746](https://arxiv.org/abs/2607.02746)|null|null|
+|**2026-07-02**|**Benefits of Applying Software Design Patterns to Backend Rust Applications**|Leon Heuer et.al.|[2607.02744](https://arxiv.org/abs/2607.02744)|null|null|
+|**2026-07-02**|**Optimality-Informed Neural Networks for Lunar Landing Trajectory Optimization**|Zhenbo Wang et.al.|[2607.02741](https://arxiv.org/abs/2607.02741)|null|null|
+|**2026-07-02**|**Echoes of Unrest: A Multimodal NLP Framework for Early Warning of Fake News and Violence-Driven Mob Activity**|Md. Maruf Bangabashi et.al.|[2607.02734](https://arxiv.org/abs/2607.02734)|null|null|
+|**2026-07-02**|**Ultrafast All-Optical Polarization Control in a Plasmonic Metasurface by Selective Hot-Electron Heating of Orthogonal Gold Nanorods**|Nikolaos Matthaiakakis et.al.|[2607.02733](https://arxiv.org/abs/2607.02733)|null|null|
+|**2026-07-02**|**HyNoC: A Hybrid Circuit-Switch/Wormhole Network-on-Chip for Distributed VLIW Computing on FPGA**|Christophe Clienti et.al.|[2607.02729](https://arxiv.org/abs/2607.02729)|**[link](https://github.com/cclienti/verilog-ip)**|null|
+|**2026-07-02**|**Weighted Conformal Prediction for Lab-to-Track Thermal Transfer in EV Motorsport Powertrains**|Varshith Roy Kotla et.al.|[2607.02722](https://arxiv.org/abs/2607.02722)|**[link](https://github.com/nearpot/Weighted-Conformal-Thermal-Transfer)**|null|
+|**2026-07-02**|**Diagnosing Aerial-View Object Detectors with Foundational Image Generative Models**|Stanislav Panev et.al.|[2607.02718](https://arxiv.org/abs/2607.02718)|null|null|
+|**2026-07-02**|**Evaluating Large Language Models for Decision-Making in Agent-Based Urban Mobility Simulations**|Bruno Cascaes Alves et.al.|[2607.02716](https://arxiv.org/abs/2607.02716)|null|null|
+|**2026-07-02**|**LiNO: Lifting based multiresolution neural operator**|Himanshu Pandey et.al.|[2607.02715](https://arxiv.org/abs/2607.02715)|null|null|
+|**2026-07-02**|**When Does Resolution Help a Frozen Backbone? Global Attention at Resolution Predicts Scalable Adaptation for Camouflaged and Marine Animal Segmentation**|Tyler Rust et.al.|[2607.02708](https://arxiv.org/abs/2607.02708)|null|null|
+|**2026-07-02**|**VLRC: Vision-Language Reprojection Consistency as a scalable signal for better feed-forward 3D pretraining**|Marwane Hariat et.al.|[2607.02707](https://arxiv.org/abs/2607.02707)|null|null|
+|**2026-07-02**|**LLMoxie: Exploring Agentic AI for Scientific Software Development**|Landung Setiawan et.al.|[2607.02703](https://arxiv.org/abs/2607.02703)|null|null|
+|**2026-07-02**|**Financial Epiplexity: A Theory of Learnable Market Structure under Bounded Computation**|Miquel Noguer i Alonso et.al.|[2607.02695](https://arxiv.org/abs/2607.02695)|null|null|
+|**2026-07-02**|**An Automated Multimodal Glaucoma Detection Framework Using ViT and a Stacking-Based Ensemble**|Ishrat Jahan et.al.|[2607.02692](https://arxiv.org/abs/2607.02692)|null|null|
+|**2026-07-02**|**Multistage Rocket Optimization, Geophysics, and the Spacefaring Envelope of Habitable Super-Earths**|Sanjoy M. Som et.al.|[2607.02691](https://arxiv.org/abs/2607.02691)|null|null|
+|**2026-07-02**|**S-EMBER: A Large-Scale Benchmark for Streaming Egocentric Memory Retrieval**|Xiaodong Wang et.al.|[2607.02689](https://arxiv.org/abs/2607.02689)|null|null|
+|**2026-07-02**|**RES-DARE: Failure-Aware Expert Adaptation and Rollback-Safe Self-Repair for Intrusion Detection**|Rahil Aftab et.al.|[2607.02687](https://arxiv.org/abs/2607.02687)|null|null|
+|**2026-07-02**|**Can Coding Agents Implement Missed Compiler Optimizations? Evaluating LLM Agents on LLVM Peephole Optimizations**|Hongxu Xu et.al.|[2607.02684](https://arxiv.org/abs/2607.02684)|null|null|
+|**2026-07-02**|**The Binomial Channel: On Capacity, Optimal Inputs, and Beta-Binomial Approximation**|Antonino Favano et.al.|[2607.02683](https://arxiv.org/abs/2607.02683)|null|null|
+|**2026-07-02**|**Contaminated Multi-task Learning with Heterogeneity: Fundamental Limits and Optimal Algorithms**|Ye Tian et.al.|[2607.02681](https://arxiv.org/abs/2607.02681)|null|null|
+|**2026-07-02**|**K9-Bench: Evaluating Multimodal LLMs on Canine-Centric Videos**|Khush Attarde et.al.|[2607.02680](https://arxiv.org/abs/2607.02680)|null|null|
+|**2026-07-02**|**Physics-Informed Dynamic State Estimation for Current Transformers Using Graph Neural Networks**|Michael A. Boateng et.al.|[2607.02679](https://arxiv.org/abs/2607.02679)|null|null|
+|**2026-07-02**|**Detection and identification of asteroids with the 4-m ILMT**|Sara Filali et.al.|[2607.02675](https://arxiv.org/abs/2607.02675)|null|null|
+|**2026-07-02**|**EmoteGPT: 3D Human Facial Expressions from Natural Language Descriptions**|Haoran Wang et.al.|[2607.02674](https://arxiv.org/abs/2607.02674)|null|null|
+|**2026-07-02**|**Internal Pluralism and the Limits of Pairwise Comparisons**|Bailey Flanigan et.al.|[2607.02672](https://arxiv.org/abs/2607.02672)|null|null|
+|**2026-07-02**|**A Granularity-Aware EEG Feature Framework for Psychopathology Dimension Prediction**|Haofan Cheng et.al.|[2607.02670](https://arxiv.org/abs/2607.02670)|null|null|
+|**2026-07-02**|**Improving LLMs via Validator-to-Generator Alignment**|Juan Diego Rodriguez et.al.|[2607.02668](https://arxiv.org/abs/2607.02668)|null|null|
+|**2026-07-02**|**Dark Matter in the General 2HDM with Extra Top Yukawa Couplings**|Leon M. G. de la Vega et.al.|[2607.02659](https://arxiv.org/abs/2607.02659)|null|null|
+|**2026-07-02**|**Time-Dependent Integrability from Gauge Theory, I**|Shota Komatsu et.al.|[2607.02648](https://arxiv.org/abs/2607.02648)|null|null|
+|**2026-07-02**|**EVA-Client: A Unified Data Collection, Inference, and Deployment Framework for Embodied Policies on Real Robots**|Heqing Yang et.al.|[2607.02646](https://arxiv.org/abs/2607.02646)|null|null|
+|**2026-07-02**|**GigaWorld-1: A Roadmap to Build World Models for Robot Policy Evaluation**|GigaWorld Team et.al.|[2607.02642](https://arxiv.org/abs/2607.02642)|null|null|
+|**2026-07-02**|**Post-Generation Curation of Synthetic Images via Homogeneous-Heterogeneous Splitting**|Disheng Liu et.al.|[2607.02637](https://arxiv.org/abs/2607.02637)|null|null|
+|**2026-07-02**|**GRAFT: Grafted Reference Audio for Fine-grained Pronunciation in Zero-shot Text-to-Speech**|Antonis Asonitis et.al.|[2607.02633](https://arxiv.org/abs/2607.02633)|null|null|
+|**2026-07-02**|**QuantFlow: A Compact Time-Series Foundation Model with Bidirectional Mamba and Federated Learning**|Shah Nawaz Haider et.al.|[2607.02632](https://arxiv.org/abs/2607.02632)|null|null|
+|**2026-07-02**|**High-Entropy Nitride Photocatalysts for Visible-Light Antibiotic Degradation: Structural Stability, In Situ Interfacial Visualization, and Molecular-Level Mechanistic Insights**|Zahoor Manzoor et.al.|[2607.02629](https://arxiv.org/abs/2607.02629)|null|null|
+|**2026-07-02**|**Evaluating Time Series Foundation Models for Electricity Price Forecasting: Contamination Risk, Distributional Shifts, and Covariate Dependence**|Zhenghua Pan et.al.|[2607.02623](https://arxiv.org/abs/2607.02623)|null|null|
+|**2026-07-02**|**Seed-applied biocontrol: towards a new generation of protective strategies**|Tracy Francois et.al.|[2607.02621](https://arxiv.org/abs/2607.02621)|null|null|
+|**2026-07-02**|**Comparing the Performance of Leading VQE Algorithms for Computing Ground-State Energies of Amino Acids**|Sanskriti Shindadkar et.al.|[2607.02620](https://arxiv.org/abs/2607.02620)|null|null|
 |**2026-07-01**|**Dependencies that Bundle Code and Execution**|Aman Sharma et.al.|[2607.02618](https://arxiv.org/abs/2607.02618)|null|null|
 |**2026-07-01**|**MLIR for Quantum Beyond Gate Cancellation: Quantum Circuit Mapping Reimagined**|Matthias Reumann et.al.|[2607.02616](https://arxiv.org/abs/2607.02616)|**[link](https://github.com/munich-quantum-toolkit/core)**|null|
 |**2026-07-01**|**TAG: A Lightweight Framework for Test-Driven Agentic Artifact Generation**|Yaniv Melamed et.al.|[2607.02615](https://arxiv.org/abs/2607.02615)|null|null|
@@ -27463,7 +27547,304 @@ layout: default
 |**2026-06-21**|**Physics-Informed Domain-Invariant Feature Learning with Autoencoder-Driven Gaussian Clustering for Robust Non-line-of-Sight Scenarios**|Nisha L. Raichur et.al.|[2607.02537](https://arxiv.org/abs/2607.02537)|null|null|
 |**2026-06-16**|**Centralized PPO-Based DRL for Multi-UAV-BS Positioning and Trajectory Optimization in Disaster Response Networks**|Azim Akhtarshenas et.al.|[2607.02533](https://arxiv.org/abs/2607.02533)|**[link](https://github.com/aakhtarshenas/centralized-ppo-multi-uav-bs)**|null|
 |**2026-05-22**|**Operational Memory Architecture for Kubernetes: Evidence Horizon Taxonomy and Extended Causal Pattern Preservation**|Shamsher Khan et.al.|[2607.02528](https://arxiv.org/abs/2607.02528)|**[link](https://github.com/opscart/k8s-causal-memory)**|null|
+|**2026-07-02**|**Alignment Is All You Need For X-to-4D Generation**|Qiaowei Miao et.al.|[2607.02516](https://arxiv.org/abs/2607.02516)|null|null|
+|**2026-07-02**|**Distributed Attacks in Persistent-State AI Control**|Josh Hills et.al.|[2607.02514](https://arxiv.org/abs/2607.02514)|null|null|
+|**2026-07-02**|**LACUNA: A Testbed for Evaluating Localization Precision for LLM Unlearning**|Matteo Boglioni et.al.|[2607.02513](https://arxiv.org/abs/2607.02513)|null|null|
+|**2026-07-02**|**What LLM Agents Say When No One Is Watching: Social Structure and Latent Objective Emergence in Multi-Agent Debates**|Arman Ghaffarizadeh et.al.|[2607.02507](https://arxiv.org/abs/2607.02507)|null|null|
+|**2026-07-02**|**Reasoning LLM Improves Speaker Recognition in Long-form TV Dramas**|Yuxuan Li et.al.|[2607.02504](https://arxiv.org/abs/2607.02504)|null|null|
+|**2026-07-02**|**DemoPSD: Disagreement-Modulated Policy Self-Distillation**|Yunhe Li et.al.|[2607.02502](https://arxiv.org/abs/2607.02502)|null|null|
+|**2026-07-02**|**Embodied.cpp: A Portable Inference Runtime of Embodied AI Models on Heterogeneous Robots**|Ling Xu et.al.|[2607.02501](https://arxiv.org/abs/2607.02501)|**[link](https://github.com/SEU-PAISys/Embodied.cpp)**|null|
+|**2026-07-02**|**Alleviating prior dependencies for DESI DR1 clustering fits through reparameterization**|Marco Bonici et.al.|[2607.02498](https://arxiv.org/abs/2607.02498)|null|null|
+|**2026-07-02**|**Seek to Segment: Active Perception for Panoramic Referring Segmentation**|Song Tang et.al.|[2607.02497](https://arxiv.org/abs/2607.02497)|null|null|
+|**2026-07-02**|**Controllable Sim Agents with Behavior Latents**|Juanwu Lu et.al.|[2607.02496](https://arxiv.org/abs/2607.02496)|null|null|
+|**2026-07-02**|**Visually Grounded Self-Reflection for Vision-Language Models via Reinforcement Learning**|Liyan Tang et.al.|[2607.02490](https://arxiv.org/abs/2607.02490)|null|null|
+|**2026-07-02**|**Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning**|Xuehui Wang et.al.|[2607.02484](https://arxiv.org/abs/2607.02484)|null|null|
+|**2026-07-02**|**Automated logical Clifford gadgets for heterogeneous architectures via chain maps**|Asmae Benhemou et.al.|[2607.02482](https://arxiv.org/abs/2607.02482)|null|null|
+|**2026-07-02**|**QuadRocket: An Aerial Robotic Testbed for Adaptive Thrust-Vector Control of Rocket-Like Vehicles**|Pedro Santos et.al.|[2607.02474](https://arxiv.org/abs/2607.02474)|null|null|
+|**2026-07-02**|**TestEvo-Bench: An Executable and Live Benchmark for Test and Code Co-Evolution**|Jiale Amber Wang et.al.|[2607.02469](https://arxiv.org/abs/2607.02469)|null|null|
+|**2026-07-02**|**Human Capital, Not Model Benchmarks, Predicts Hybrid Intelligence in Forecasting**|Vivienne Ming et.al.|[2607.02467](https://arxiv.org/abs/2607.02467)|null|null|
+|**2026-07-02**|**Learning to Move Before Learning to Do: Task-Agnostic pretraining for VLAs**|Junhao Shi et.al.|[2607.02466](https://arxiv.org/abs/2607.02466)|null|null|
+|**2026-07-02**|**Will Scaling Improve Social Simulation with LLMs?**|Caleb Ziems et.al.|[2607.02464](https://arxiv.org/abs/2607.02464)|null|null|
+|**2026-07-02**|**Neuron-Aware Data Selection for Annotation-Free LLM Self-Distillation**|Zhuowei Chen et.al.|[2607.02460](https://arxiv.org/abs/2607.02460)|null|null|
+|**2026-07-02**|**Language Models as Measurement Apparatus for Culture**|Kent K. Chang et.al.|[2607.02459](https://arxiv.org/abs/2607.02459)|null|null|
+|**2026-07-02**|**Adoption and Ecosystem Health: A Longitudinal Analysis of Open-Source Multi-Agent Frameworks**|Xi Zhang et.al.|[2607.02453](https://arxiv.org/abs/2607.02453)|null|null|
+|**2026-07-02**|**The $D_{s1}(2460)$ and other open-charm $1^+$ states in relativistic chiral effective field theory**|Ze-Rui Liang et.al.|[2607.02452](https://arxiv.org/abs/2607.02452)|null|null|
+|**2026-07-02**|**HTTP REST API Structure Learning**|Ran Dubin et.al.|[2607.02442](https://arxiv.org/abs/2607.02442)|null|null|
+|**2026-07-02**|**EvoPolicyGym: Evaluating Autonomous Policy Evolution in Interactive Environments**|Zhilin Wang et.al.|[2607.02440](https://arxiv.org/abs/2607.02440)|null|null|
+|**2026-07-02**|**Reasoning effort, not tool access, buys first-try reliability in agentic code generation: an observational study**|Achint Mehta et.al.|[2607.02436](https://arxiv.org/abs/2607.02436)|null|null|
+|**2026-07-02**|**MARVEL: Margin-Aware Robust von Mises-Fischer Expert Learning for Long-Tailed Out-of-Distribution Detection**|A. S. Anudeep et.al.|[2607.02435](https://arxiv.org/abs/2607.02435)|**[link](https://github.com/redboxup/MARVEL)**|null|
+|**2026-07-02**|**Automated grading of Linux/bash examinations using large language models: a four-level cognitive taxonomy approach**|Manuel Alonso-Carracedo et.al.|[2607.02432](https://arxiv.org/abs/2607.02432)|null|null|
+|**2026-07-02**|**Self-Auditing Residual Drifting for Pathology-Preserving Accelerated Knee MRI**|Qing Lyu et.al.|[2607.02428](https://arxiv.org/abs/2607.02428)|null|null|
+|**2026-07-02**|**Optimal stellar rank approximation of squeezed cat states with photon catalysis**|Julian K. Nauth et.al.|[2607.02427](https://arxiv.org/abs/2607.02427)|null|null|
+|**2026-07-02**|**Learning to Evolve Scenes: Reasoning about Human Activities with Scene Graphs**|Francesca Pistilli et.al.|[2607.02425](https://arxiv.org/abs/2607.02425)|null|null|
+|**2026-07-02**|**Chebyshev Approximations of Feynman Integrals for Collider Physics**|Samuel Abreu et.al.|[2607.02411](https://arxiv.org/abs/2607.02411)|null|null|
+|**2026-07-02**|**Text-Driven 3D Indoor Scene Synthesis in Non-Manhattan Environments**|Xianhui Meng et.al.|[2607.02407](https://arxiv.org/abs/2607.02407)|null|null|
+|**2026-07-02**|**Show Me Examples: Inferring Visual Concepts from Image Sets**|Nick Stracke et.al.|[2607.02402](https://arxiv.org/abs/2607.02402)|**[link](https://github.com/CompVis/set-learner)**|null|
+|**2026-07-02**|**FlintKV: A Fast Durable Storage Engine for Modern Databases**|Sergey Egorov et.al.|[2607.02401](https://arxiv.org/abs/2607.02401)|null|null|
+|**2026-07-02**|**Masked complex non-decimated wavelet features for patient-level classification of contrast-enhanced mammography**|Sara Antonijevic et.al.|[2607.02394](https://arxiv.org/abs/2607.02394)|**[link](https://github.com/saraantonijevic/Masked_Mammograms)**|null|
+|**2026-07-02**|**WattGPU: Predicting Inference Power and Latency on Unseen GPUs and LLMs**|Mauricio Fadel Argerich et.al.|[2607.02391](https://arxiv.org/abs/2607.02391)|**[link](https://github.com/maufadel/wattgpu)**|null|
+|**2026-07-02**|**DecompRL: Solving Harder Problems by Learning Modular Code Generation**|Juliette Decugis et.al.|[2607.02390](https://arxiv.org/abs/2607.02390)|null|null|
+|**2026-07-02**|**Bringing Agentic Search to Earth Observation Data Discovery**|Minghan Yu et.al.|[2607.02387](https://arxiv.org/abs/2607.02387)|null|null|
+|**2026-07-02**|**Robust Transmission Design for RIS-Assisted RSMA-SWIPT Systems With Movable Antennas Under Hardware Distortions**|Muhammad Asif et.al.|[2607.02384](https://arxiv.org/abs/2607.02384)|null|null|
+|**2026-07-02**|**MEDIAREF: A Public Knowledge Store for Media Background Checks**|Benjamin Nichols et.al.|[2607.02383](https://arxiv.org/abs/2607.02383)|**[link](https://github.com/nedjmaou/mediaref)**|null|
+|**2026-07-02**|**HULAT2 at MER-TRANS 2026: Governed Multi-Agent Simplification for Spanish Easy-to-Read Generation**|Lourdes Moreno et.al.|[2607.02381](https://arxiv.org/abs/2607.02381)|null|null|
+|**2026-07-02**|**Generative Autonomous Grid Control: Integrating Decision Transformers with a Two-Stage Safety Stack**|Mohamed Shamseldein et.al.|[2607.02379](https://arxiv.org/abs/2607.02379)|null|null|
+|**2026-07-02**|**Representation Distribution Matching for One-Step Visual Generation**|Lan Feng et.al.|[2607.02375](https://arxiv.org/abs/2607.02375)|null|null|
+|**2026-07-02**|**DRIFTLENS: Measuring Memory-Induced Reasoning Drift in Personalized Language Models**|Xi Fang et.al.|[2607.02374](https://arxiv.org/abs/2607.02374)|null|null|
+|**2026-07-02**|**Understanding Agent-Based Patching of Compiler Missed Optimizations**|Batu Guan et.al.|[2607.02370](https://arxiv.org/abs/2607.02370)|null|null|
+|**2026-07-02**|**The Weight Distribution of the Third-Order Reed-Muller Code of Length 2048**|Kirill Khoruzhii et.al.|[2607.02365](https://arxiv.org/abs/2607.02365)|null|null|
+|**2026-07-02**|**Stable Self-Modulating Quantum Fast-Weight Programmers with Bounded Memory Gates**|Kuo-Chung Peng et.al.|[2607.02363](https://arxiv.org/abs/2607.02363)|null|null|
+|**2026-07-02**|**Data Comics for Education: Evaluating Effectiveness, Benefits, and the Ethics of AI-Assisted Creation**|Zirui Shan et.al.|[2607.02361](https://arxiv.org/abs/2607.02361)|null|null|
+|**2026-07-02**|**GAP-GDRNet: Geometry-aware monocular 6D pose estimation for spacecraft using synthetic geometric supervision**|Zongwu Xie et.al.|[2607.02360](https://arxiv.org/abs/2607.02360)|null|null|
+|**2026-07-02**|**Self-Gating Attention for Efficient Time Series Forecasting**|Dezheng Wang et.al.|[2607.02344](https://arxiv.org/abs/2607.02344)|null|null|
+|**2026-07-02**|**Graph-Based Nearest-Neighbor Search with Recall Guarantees Using Graph Spanners**|Minghao Li et.al.|[2607.02338](https://arxiv.org/abs/2607.02338)|null|null|
+|**2026-07-02**|**Coalesced Matrix-Free Finite Elements in Cell-Wise Storage**|Michał Wichrowski et.al.|[2607.02335](https://arxiv.org/abs/2607.02335)|null|null|
+|**2026-07-02**|**Guiding Human Validation of LLM-Generated Code via Verifiable Literate Programming**|Ziqi Yuan et.al.|[2607.02333](https://arxiv.org/abs/2607.02333)|null|null|
+|**2026-07-02**|**Instrumented difference-in-differences under case-control sampling**|Tran Trong Khoi Le et.al.|[2607.02327](https://arxiv.org/abs/2607.02327)|null|null|
+|**2026-07-02**|**Personality Without Persons? A Psychometric Critique of Big Five Testing in Large Language Models**|Kim Zierahn et.al.|[2607.02325](https://arxiv.org/abs/2607.02325)|null|null|
+|**2026-07-02**|**The Moving Eye: Enhancing VLA Spatial Generalization via Hybrid Dynamic Data Collection**|Jincheng Tang et.al.|[2607.02322](https://arxiv.org/abs/2607.02322)|null|null|
+|**2026-07-02**|**Hybridizing a Grouping Metaheuristic with Reinforcement Learning for the One-Dimensional Bin Packing Problem**|Zitouni Rania et.al.|[2607.02315](https://arxiv.org/abs/2607.02315)|null|null|
+|**2026-07-02**|**AI usage patterns are shaped by perceived gains in human agency**|Ian Beacock et.al.|[2607.02313](https://arxiv.org/abs/2607.02313)|null|null|
+|**2026-07-02**|**On the Role of Directionality in Structural Generalization**|Zichao Wei et.al.|[2607.02307](https://arxiv.org/abs/2607.02307)|null|null|
+|**2026-07-02**|**Beyond Beamforming: Phase-and-Gain Channel Shaping via Rotatable Antenna Arrays**|Xingxiang Peng et.al.|[2607.02305](https://arxiv.org/abs/2607.02305)|null|null|
+|**2026-07-02**|**Search-based Testing of Vision Language Models for In-Car Scene Understanding**|Lev Sorokin et.al.|[2607.02300](https://arxiv.org/abs/2607.02300)|null|null|
+|**2026-07-02**|**Coding Agents Are Guessing: Measuring Action-Boundary Violations in Underspecified DevOps Instructions**|Zimo Ji et.al.|[2607.02294](https://arxiv.org/abs/2607.02294)|null|null|
+|**2026-07-02**|**Optimizing Visual Generative Models via Distribution-wise Rewards**|Ruihang Li et.al.|[2607.02291](https://arxiv.org/abs/2607.02291)|null|null|
+|**2026-07-02**|**DisciplineGen-1M: A Large-Scale Dataset for Multidisciplinary Visual Generation and Editing**|Zhaokai Wang et.al.|[2607.02290](https://arxiv.org/abs/2607.02290)|null|null|
+|**2026-07-02**|**Unitriangular R-matrices of quantum affine algebras and Yangians via Theta series**|Huafeng Zhang et.al.|[2607.02287](https://arxiv.org/abs/2607.02287)|null|null|
+|**2026-07-02**|**FlowCIR: Semantic Transport via Flow Matching for Zero-Shot Composed Image Retrieval**|Zhenqi He et.al.|[2607.02284](https://arxiv.org/abs/2607.02284)|null|null|
+|**2026-07-02**|**Dendritic In-Context Learning in a Single-Layer Spiking Neural Network**|Juwei Shen et.al.|[2607.02283](https://arxiv.org/abs/2607.02283)|null|null|
+|**2026-07-02**|**NEUROSYMLAND: Neuro-Symbolic Landing-Site Assessment for Robust and Edge-Deployable UAV Autonomy**|Weixian Qian et.al.|[2607.02277](https://arxiv.org/abs/2607.02277)|null|null|
+|**2026-07-02**|**A Comprehensive Analysis of $B_s \to D_s^{**}\ellν_\ell$ Decays Within and Beyond the Standard Model**|Karthik Jain et.al.|[2607.02276](https://arxiv.org/abs/2607.02276)|null|null|
+|**2026-07-02**|**Localization and Topological Properties of SU(3) Fermions in non-Abelian Gauge Fields: Color-Orbit Coupling and Color-Flip Fields**|Bar Alluf et.al.|[2607.02274](https://arxiv.org/abs/2607.02274)|null|null|
+|**2026-07-02**|**AGVBench: A Reliability-Oriented Benchmark of Data Augmentation for Vein Recognition**|Haiyang Li et.al.|[2607.02271](https://arxiv.org/abs/2607.02271)|**[link](https://github.com/Advance-VeinTech-Innovators/AGVBench)**|null|
+|**2026-07-02**|**AnyGroundBench: A Multi-Domain Adaptation Benchmark for Video Grounding in VLMs**|Rintaro Otsubo et.al.|[2607.02269](https://arxiv.org/abs/2607.02269)|null|null|
+|**2026-07-02**|**BamiBERT: A New BERT-based Language Model for Vietnamese**|Dat Quoc Nguyen et.al.|[2607.02259](https://arxiv.org/abs/2607.02259)|null|**[link](https://huggingface.co/Qualcomm-AI-Research/BamiBERT)**|
+|**2026-07-02**|**AgenticSTS: A Bounded-Memory Testbed for Long-Horizon LLM Agents**|Xiangchen Cheng et.al.|[2607.02255](https://arxiv.org/abs/2607.02255)|null|null|
+|**2026-07-02**|**Patagium and tail morphology shape aerodynamic performance and control authority in gliding-mammal-inspired wings**|Liming Zheng et.al.|[2607.02246](https://arxiv.org/abs/2607.02246)|null|null|
+|**2026-07-02**|**Copewell: A Multi-Agent Swarm Architecture for Equitable Mental Wellness Support**|Seren Yenikent et.al.|[2607.02245](https://arxiv.org/abs/2607.02245)|null|null|
+|**2026-07-02**|**When Token Compression Breaks: Structural Pruning vs. Token Reduction for Robust ViT Segmentation under High Compression**|Tien-Phat Nguyen et.al.|[2607.02237](https://arxiv.org/abs/2607.02237)|**[link](https://github.com/phatnguyencs/vit-seg-compression)**|null|
+|**2026-07-02**|**Challenges and Recommendations for LLM-as-a-Judge in Multilingual Settings and for Low-Resource Languages**|A. Seza Doğruöz et.al.|[2607.02235](https://arxiv.org/abs/2607.02235)|null|null|
+|**2026-07-02**|**Efficient Waste Sorting for Circular Economy: A Confidence-guided comparison between One-Vs-All and One-Vs-Rest Classification Strategies with Human-in-the-Loop for Automated Waste Sorting**|Mohammed Fahad Ali et.al.|[2607.02230](https://arxiv.org/abs/2607.02230)|null|null|
+|**2026-07-02**|**Separating charm and bottom decay electrons with point-cloud deep learning on the charged-hadron environment**|Jingyu Zhang et.al.|[2607.02225](https://arxiv.org/abs/2607.02225)|null|null|
+|**2026-07-02**|**CoFL-S: Spatially Queryable Sector Flow Fields for Local Language-Conditioned Navigation**|Haokun Liu et.al.|[2607.02222](https://arxiv.org/abs/2607.02222)|**[link](https://github.com/ut-dragon-lab/CoFL)**|null|
+|**2026-07-02**|**DetailAnywhere: Fashion Detail Generation via Cross-Modal Feature Alignment Distillation**|Zijun Li et.al.|[2607.02220](https://arxiv.org/abs/2607.02220)|null|null|
+|**2026-07-02**|**Criticality-Based Guard Rail Validation for AI Agent Decisions in Autonomous Telecom Networks**|Ravi Kant Sharma et.al.|[2607.02210](https://arxiv.org/abs/2607.02210)|null|null|
+|**2026-07-02**|**MedSaab-US: A Backpropagation-Free Multi-Scale Wavelet-Saab Framework for Thyroid Nodule Segmentation in Ultrasound Images**|Mohammad Amanour Rahman et.al.|[2607.02209](https://arxiv.org/abs/2607.02209)|null|null|
+|**2026-07-02**|**Self-explainable Operator Learning for Discovering Spatial Patterns in Functional Data**|Mojgan Alishiri et.al.|[2607.02203](https://arxiv.org/abs/2607.02203)|null|null|
+|**2026-07-02**|**The Eticas AI Risk Taxonomy: Open Infrastructure for Operationalizing AI Audits**|Gemma Galdon Clavell et.al.|[2607.02201](https://arxiv.org/abs/2607.02201)|null|null|
+|**2026-07-02**|**Free-breathing Pulmonary Relaxometry at 0.55T**|Pavlos Panos et.al.|[2607.02200](https://arxiv.org/abs/2607.02200)|null|null|
+|**2026-07-02**|**Bridge-WA: Learning Action-Relevant World Dynamics for Robotic Manipulation**|Yongjie Bai et.al.|[2607.02195](https://arxiv.org/abs/2607.02195)|null|null|
+|**2026-07-02**|**Complexity-Scalable Direct Geolocation and Cancellation of Terrestrial GNSS Jammers: Single-Satellite and Multi-Antenna Experiments in Low Earth Orbit**|Giacomo Pojani et.al.|[2607.02190](https://arxiv.org/abs/2607.02190)|null|null|
+|**2026-07-02**|**Privacy-Preserving and Verifiable Approximate Distributed Coded Computing**|Xavier Martínez-Luaña et.al.|[2607.02187](https://arxiv.org/abs/2607.02187)|null|null|
+|**2026-07-02**|**UA-ChatDev: Uncertainty-Aware Multi-Agent Collaboration for Reliable Software Development**|Temitayo Olamilekan Ogunsusi et.al.|[2607.02186](https://arxiv.org/abs/2607.02186)|null|null|
+|**2026-07-02**|**A rubric-based controlled comparison of frontier language models on expert-authored clinical reasoning tasks**|Samiha A. Ismail et.al.|[2607.02175](https://arxiv.org/abs/2607.02175)|null|null|
+|**2026-07-02**|**Theory of collective learning in populations of adaptive agents**|Gerhard Jung et.al.|[2607.02171](https://arxiv.org/abs/2607.02171)|null|null|
+|**2026-07-02**|**Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs**|Altay Toktassyn et.al.|[2607.02158](https://arxiv.org/abs/2607.02158)|null|null|
+|**2026-07-02**|**Thermodynamics of Quantum Reservoir Computing**|Lixiang Ding et.al.|[2607.02157](https://arxiv.org/abs/2607.02157)|null|null|
+|**2026-07-02**|**SAMoR: Motion Modelling for Articulated Objects of Any Skeleton and Topology**|Yuhao Zhang et.al.|[2607.02148](https://arxiv.org/abs/2607.02148)|null|null|
+|**2026-07-02**|**Extending the computational reach of Quantum Annealing using Reverse Annealing**|Lucas Joshua Menger et.al.|[2607.02146](https://arxiv.org/abs/2607.02146)|null|null|
+|**2026-07-02**|**A$^{2}$utoLPBench: An Auto-Generated, Agent-Friendly LP Benchmark via Inverse-KKT Construction**|Shuo Ren et.al.|[2607.02141](https://arxiv.org/abs/2607.02141)|null|null|
+|**2026-07-02**|**AdaCount: Training-Free Similarity-Guided Spatial and Feature Adaptation for Zero-Shot Object Counting**|Muhammad Ibraheem Siddiqui et.al.|[2607.02139](https://arxiv.org/abs/2607.02139)|null|null|
+|**2026-07-02**|**Adaptive Reparametrized Time for Score-Based Diffusion Sampling**|Yilie Huang et.al.|[2607.02137](https://arxiv.org/abs/2607.02137)|null|null|
+|**2026-07-02**|**Quantum Convolutional Autoencoders for Reconstruction-Based Anomaly Detection**|Donovan Slabbert et.al.|[2607.02135](https://arxiv.org/abs/2607.02135)|null|null|
+|**2026-07-02**|**Coding-agents can replicate scientific machine learning papers**|Atharva Hans et.al.|[2607.02134](https://arxiv.org/abs/2607.02134)|null|null|
+|**2026-07-02**|**Quaternion Nondecimated Wavelet Descriptors for Multiclass Breast Histology Classification**|Sara Antonijevic et.al.|[2607.02133](https://arxiv.org/abs/2607.02133)|**[link](https://github.com/saraantonijevic/QNDWT2D-histology)**|null|
+|**2026-07-02**|**AbsoluteDegradation: A Physics-Inspired Synthetic Film-Degradation Pipeline and Archival Film Restoration Benchmark**|Mikołaj Jastrzębski et.al.|[2607.02131](https://arxiv.org/abs/2607.02131)|**[link](https://github.com/TytanMikJas/AbsoluteDegradation)**|null|
+|**2026-07-02**|**Reachability-Based Safe-Start Regions for Approach to a Tumbling Target with Rotating LOS Constraints**|Omer Burak Iskender et.al.|[2607.02128](https://arxiv.org/abs/2607.02128)|null|null|
+|**2026-07-02**|**Population-Scale Segmentation of Penile Tissue in DIXON MRI using Deep Learning for Quantitative Phenotyping in Male Reproductive Health**|Jan Ernsting et.al.|[2607.02127](https://arxiv.org/abs/2607.02127)|null|null|
+|**2026-07-02**|**Predictive Conformal Slip Monitoring: An Empirical Evaluation of Rolling Split Conformal Prediction for Pre-Incident Traction Loss Detection**|Varshith Roy Kotla et.al.|[2607.02124](https://arxiv.org/abs/2607.02124)|**[link](https://github.com/nearpot/predictive-conformal-slip-monitoring)**|null|
+|**2026-07-02**|**Enhancing Fitness Intelligence through Domain-Specific LLM Post-Training**|Xingtao Zhao et.al.|[2607.02118](https://arxiv.org/abs/2607.02118)|null|null|
+|**2026-07-02**|**When Can You Debias an LLM Judge? Identifiability Limits, a Test, and Designs for Top-k Ranking**|Jian Xu et.al.|[2607.02104](https://arxiv.org/abs/2607.02104)|null|null|
+|**2026-07-02**|**Structured Gaussian Processes for Uncertainty-Aware Classification of High-Dimensional, Small-Sampled Omics Data**|Yue Zhang et.al.|[2607.02103](https://arxiv.org/abs/2607.02103)|null|null|
+|**2026-07-02**|**From Finite Cayley Graphs to Growth of Infinite Groups**|Tal Weissblat et.al.|[2607.02102](https://arxiv.org/abs/2607.02102)|null|null|
+|**2026-07-02**|**X-Splat: Geometry-Constrained Gaussian Splatting for 3D CBCT Generation from a Single Panoramic X-Ray**|Tomasz Szczepański et.al.|[2607.02099](https://arxiv.org/abs/2607.02099)|**[link](https://github.com/tomek1911/X-Splat)**|null|
+|**2026-07-02**|**WBMM: Windowed Batch Matrix Multiplication for Efficient Large Receptive Field Convolution**|Wan Song et.al.|[2607.02097](https://arxiv.org/abs/2607.02097)|**[link](https://github.com/wansong-s/WBMM)**|null|
+|**2026-07-02**|**LongEgoRefer: A Benchmark for Long-Form Egocentric Video Referring Expression Comprehension**|Shunya Kato et.al.|[2607.02096](https://arxiv.org/abs/2607.02096)|**[link](https://github.com/shunya-kato/LongEgoRefer)**|null|
+|**2026-07-02**|**Guided Action Flow: Value-Guided Sampling for Frozen Vision-Language-Action Policies**|Liuhaichen Yang et.al.|[2607.02092](https://arxiv.org/abs/2607.02092)|null|null|
+|**2026-07-02**|**Multimodal Fusion for Fine-Grained Classification of Breast Fibroadenoma and Phyllodes Tumors**|Chuxi Nan et.al.|[2607.02091](https://arxiv.org/abs/2607.02091)|null|null|
+|**2026-07-02**|**TCG-AR: Real-Time Multi-View Augmented Reality for Trading Card Game Streaming**|Anthony Cioppa et.al.|[2607.02090](https://arxiv.org/abs/2607.02090)|null|null|
 |**2026-07-01**|**ESC: Emotional Self-Correction for Reliable Vision-Language Models**|Tien-Huy Nguyen et.al.|[2607.02089](https://arxiv.org/abs/2607.02089)|null|null|
+|**2026-07-02**|**Fourier Neural Operators for Rayleigh-Bénard Convection**|Chelsea Maria John et.al.|[2607.02088](https://arxiv.org/abs/2607.02088)|null|null|
+|**2026-07-02**|**Evolutionary Wave Function Collapse**|Dipika Rajesh et.al.|[2607.02082](https://arxiv.org/abs/2607.02082)|null|null|
+|**2026-07-02**|**HaloGuard 1.0: An Open Weights Constitutional Classifier for Multilingual AI Safety**|Navaneeth Sangameswaran et.al.|[2607.02079](https://arxiv.org/abs/2607.02079)|null|**[link](https://huggingface.co/collections/astroware)**|
+|**2026-07-02**|**WavePID: Low-energy flavor identification using single-PMT time series in IceCube**|The IceCube Collaboration et.al.|[2607.02078](https://arxiv.org/abs/2607.02078)|null|null|
+|**2026-07-02**|**Comprehensive Robustness Analysis of LiDAR-based 3D Object Detection in Autonomous Driving**|Adwait Chandorkar et.al.|[2607.02074](https://arxiv.org/abs/2607.02074)|null|null|
+|**2026-07-02**|**A Time-to-Boundary Margin for Transient Stability: Unifying Critical Clearing Time and Operating-Point Drift**|Marián Mešter et.al.|[2607.02070](https://arxiv.org/abs/2607.02070)|null|null|
+|**2026-07-02**|**Prompt Coverage Adequacy**|Florian Tambon et.al.|[2607.02057](https://arxiv.org/abs/2607.02057)|null|null|
+|**2026-07-02**|**Beyond the Performance Illusion: Structure-Aware Stratified Partitioning and Curriculum Distributionally Robust Optimization for Spatially Correlated Domains**|Prathamesh Patil et.al.|[2607.02055](https://arxiv.org/abs/2607.02055)|null|null|
+|**2026-07-02**|**SPLIT: Cross-Lingual Empathy and Cultural Grounding in English and Ukrainian LLM Responses**|Anna Chorna et.al.|[2607.02049](https://arxiv.org/abs/2607.02049)|null|null|
+|**2026-07-02**|**OpenSafeIntent: A Diagnostic Benchmark for Intent-Calibrated Safe Completion**|Rheeya Uppaal et.al.|[2607.02047](https://arxiv.org/abs/2607.02047)|null|null|
+|**2026-07-02**|**Fast and Accurate Anomaly Detection in Time Series**|Emanuele Mele et.al.|[2607.02046](https://arxiv.org/abs/2607.02046)|null|null|
+|**2026-07-02**|**Towards Load-Aware Prefill Deflection for Disaggregated LLM Serving**|Shrikara Arun et.al.|[2607.02043](https://arxiv.org/abs/2607.02043)|null|null|
+|**2026-07-02**|**ComplexMimic: Human-Scene Interaction Imitation in Complex 3D Environments**|Lu Pan et.al.|[2607.02034](https://arxiv.org/abs/2607.02034)|null|null|
+|**2026-07-02**|**PACE: A Proxy for Agentic Capability Evaluation**|Yueqi Song et.al.|[2607.02032](https://arxiv.org/abs/2607.02032)|null|null|
+|**2026-07-02**|**Benchmarking Quantum Software Testing with Scalable Quantum Programs**|Yuechen Li et.al.|[2607.02029](https://arxiv.org/abs/2607.02029)|null|null|
+|**2026-07-02**|**Evaluating Vision-Language Models as a Zero-Shot Learning Alternative to You Only Look Once and Optical Character Recognition for Nigerian License Plate Recognition**|Ismail Ismail Tijjani et.al.|[2607.02025](https://arxiv.org/abs/2607.02025)|null|null|
+|**2026-07-02**|**UnderOneFacade: Worldwide Facade Semantic Segmentation Benchmark Dataset**|Yi Wang et.al.|[2607.02018](https://arxiv.org/abs/2607.02018)|null|null|
+|**2026-07-02**|**Transition-Metal Tailored $Ga_{2}O_{2}$ Monolayer: From Room-Temperature Gas Sensing to Chemical Scavenging**|Afreen Anamul Haque et.al.|[2607.02012](https://arxiv.org/abs/2607.02012)|null|null|
+|**2026-07-02**|**Integrated Wake-Up Radio and MIMO Solution for Cellular IoT Networks**|Israa Khaled et.al.|[2607.02008](https://arxiv.org/abs/2607.02008)|null|null|
+|**2026-07-02**|**EduArt: An educational-level benchmark for evaluating art history knowledge in large language models**|Gianmarco Spinaci et.al.|[2607.02007](https://arxiv.org/abs/2607.02007)|null|null|
+|**2026-07-02**|**A Stereo Visual SLAM System Using Object-Level Motion Estimation and Geometric Filtering Based on Cross Disparity**|Sujan Kumar Dhali et.al.|[2607.02005](https://arxiv.org/abs/2607.02005)|null|null|
+|**2026-07-02**|**Convergence fragility in probit Bayesian kernel machine regression implemented in the bkmr R package for binary-outcome environmental mixture analyses: a simulation study**|Akifumi Eguchi et.al.|[2607.02000](https://arxiv.org/abs/2607.02000)|null|null|
+|**2026-07-02**|**HVAF Spraying of NiTi Coatings: Microstructure, Phase Transformation and Shape Memory Behavior**|Sneha Samal et.al.|[2607.01997](https://arxiv.org/abs/2607.01997)|null|null|
+|**2026-07-02**|**Meshfree versus grid-based Schrödinger solvers for modeling the interactions between free-electron wave packets and light**|Mitja Funk et.al.|[2607.01996](https://arxiv.org/abs/2607.01996)|null|null|
+|**2026-07-02**|**Scalable and Distributed Silhouette Approximation**|Ilie Sarpe et.al.|[2607.01993](https://arxiv.org/abs/2607.01993)|null|null|
+|**2026-07-02**|**Traceable Fault Diagnosis for Battery Energy Storage Systems via Retrieval-Augmented Multi-Agent O&M Assistant**|Jiangdi Ru et.al.|[2607.01992](https://arxiv.org/abs/2607.01992)|null|null|
+|**2026-07-02**|**Liquid Latent State Dynamics for Interpretable Turbofan Degradation Modeling**|Weizhi Nie et.al.|[2607.01986](https://arxiv.org/abs/2607.01986)|null|null|
+|**2026-07-02**|**Do Newer Lightweight CNNs Perform Better Under Resource Constraints? A Controlled Multigenerational Study of Architecture, Initialization, Training Budget, and Efficiency**|Tasnim Shahriar et.al.|[2607.01984](https://arxiv.org/abs/2607.01984)|null|null|
+|**2026-07-02**|**Open-Weather Robust 3D Detection via Dual-Critic Diffusion Alignment**|Shuyao Li et.al.|[2607.01983](https://arxiv.org/abs/2607.01983)|null|null|
+|**2026-07-02**|**Epic-Organized vs. Requirement-Aligned Gherkin: An Empirical Evaluation of LLM-Based Acceptance Criteria Generation**|Shahbaz Siddeeq et.al.|[2607.01980](https://arxiv.org/abs/2607.01980)|null|null|
+|**2026-07-02**|**Multimodal Knowledge Edit-Scoped Generalization for Online Recursive MLLM Editing**|Siyuan Li et.al.|[2607.01978](https://arxiv.org/abs/2607.01978)|**[link](https://github.com/lab-klc/ScopeEdit)**|null|
+|**2026-07-02**|**OntoLearner: A Modular Python Library for Ontology Learning with Large Language Models**|Hamed Babaei Giglou et.al.|[2607.01977](https://arxiv.org/abs/2607.01977)|**[link](https://github.com/sciknoworg/OntoLearner)**|null|
+|**2026-07-02**|**A Multi-Branch Hierarchy-Aware Framework for Heterogeneous Audio Classification**|Beile Ning et.al.|[2607.01974](https://arxiv.org/abs/2607.01974)|null|null|
+|**2026-07-02**|**Assessing VLM Reliability for Medical Image Quality Evaluation Under Corruption and Bias**|Sofiane Ouaari et.al.|[2607.01973](https://arxiv.org/abs/2607.01973)|null|null|
+|**2026-07-02**|**Probabilistic Low-Voltage Peak Load Forecasting with Time Series Foundation Models Evaluated on Application-Oriented Metrics**|Benedikt Kaas et.al.|[2607.01966](https://arxiv.org/abs/2607.01966)|null|null|
+|**2026-07-02**|**Towards a Phonology-Informed Evaluation of Multilingual TTS**|Sneha Ray Barman et.al.|[2607.01965](https://arxiv.org/abs/2607.01965)|null|null|
+|**2026-07-02**|**Accelerating MRI Colon Volume Measurements and Reducing Inter-Observer Variation through Automatic Segmentation and Human-in-the-Loop Correction**|Abi Spicer et.al.|[2607.01963](https://arxiv.org/abs/2607.01963)|null|null|
+|**2026-07-02**|**NeoMap: Training-free Novel-View Synthesis from Single Images and Videos**|Jinxi Li et.al.|[2607.01962](https://arxiv.org/abs/2607.01962)|**[link](https://github.com/vLAR-group/NeoMap)**|null|
+|**2026-07-02**|**Autorelevance function and other feature relevance measures for univariate time series**|Julian Cardenas et.al.|[2607.01959](https://arxiv.org/abs/2607.01959)|null|null|
+|**2026-07-02**|**A More Accurate Algorithm Comparison through A/B Testing using Offline Evaluation Methods**|Koki Konishi et.al.|[2607.01958](https://arxiv.org/abs/2607.01958)|null|null|
+|**2026-07-02**|**Underspecification does not imply Incoherence: The Risks of Semantic Collapse in Coding Models**|Cedric Richter et.al.|[2607.01953](https://arxiv.org/abs/2607.01953)|null|null|
+|**2026-07-02**|**Robust for the Wrong Reasons: The Representational Geometry of LLM Robustness to Science Skepticism**|Minjong Cheon et.al.|[2607.01951](https://arxiv.org/abs/2607.01951)|null|null|
+|**2026-07-02**|**Atomic Task Graph: A Unified Framework for Agentic Planning and Execution**|Yue Zhang et.al.|[2607.01942](https://arxiv.org/abs/2607.01942)|null|null|
+|**2026-07-02**|**PhysMani: Physics-principled 3D World Model for Dynamic Object Manipulation**|Peng Yun et.al.|[2607.01938](https://arxiv.org/abs/2607.01938)|**[link](https://github.com/vLAR-group/PhysMani)**|null|
+|**2026-07-02**|**A-TMA: Decoupling State-Aware Memory Failures in Long-Term Agent Memory**|Zitong Shi et.al.|[2607.01935](https://arxiv.org/abs/2607.01935)|null|null|
+|**2026-07-02**|**AIriskEval-edu: New Dataset for Risk Assessment in AI-mediated K-12 Educational Explanations**|Javier Irigoyen et.al.|[2607.01934](https://arxiv.org/abs/2607.01934)|null|null|
+|**2026-07-02**|**Beyond Textual Repository Exploration: Dual-Modal Structural Reasoning for Agentic Issue Resolution**|Jiayi Zhang et.al.|[2607.01929](https://arxiv.org/abs/2607.01929)|null|null|
+|**2026-07-02**|**TUDUM: A Turkish-Thinking Reasoning Pipeline for Qwen3.5-27B**|Baran Bingol et.al.|[2607.01927](https://arxiv.org/abs/2607.01927)|null|null|
+|**2026-07-02**|**SPLC: Social Preference Learning for Crowd Robot Navigation**|Zixuan Chen et.al.|[2607.01925](https://arxiv.org/abs/2607.01925)|**[link](https://github.com/sklus949/SPLC)**|null|
+|**2026-07-02**|**$J$ and $H$ band sky brightness measurements from polar day to polar night at Dome A, Antarctica**|Jinji Li et.al.|[2607.01923](https://arxiv.org/abs/2607.01923)|null|null|
+|**2026-07-02**|**Low-Latency Task-Oriented Image Transmission with Opportunistic Spectrum Access**|João Henrique Inacio de Souza et.al.|[2607.01921](https://arxiv.org/abs/2607.01921)|null|null|
+|**2026-07-02**|**ElephantAgent: Contextual State Continuity in Agentic Systems**|Jiankai Jin et.al.|[2607.01919](https://arxiv.org/abs/2607.01919)|null|null|
+|**2026-07-02**|**ContextSniper: AntTrail's Token-Efficient Code Memory for Repository-Level Program Repair**|Chiwang Luk et.al.|[2607.01916](https://arxiv.org/abs/2607.01916)|null|null|
+|**2026-07-02**|**Robust Image Processing Techniques for Construction Environment Monitoring Using Underwater Robots**|Seunghee Yun et.al.|[2607.01915](https://arxiv.org/abs/2607.01915)|null|null|
+|**2026-07-02**|**Beyond Laplace: Closed-form wrapped Gaussian posterior approximations on statistical manifolds**|Marcelo Hartmann et.al.|[2607.01909](https://arxiv.org/abs/2607.01909)|null|null|
+|**2026-07-02**|**SFKD: Spatial--Frequency Joint-Aware Heterogeneous Knowledge Distillation via Multi-Level Wavelet Spectral Interaction**|Cuipeng Wang et.al.|[2607.01906](https://arxiv.org/abs/2607.01906)|null|null|
+|**2026-07-02**|**Measuring Opportunity Cost with Stock Lifetime Value**|Geoffrey Decrouez et.al.|[2607.01905](https://arxiv.org/abs/2607.01905)|null|null|
+|**2026-07-02**|**Rethinking Post-Hoc Calibration in Semantic Segmentation**|Tristan Kirscher et.al.|[2607.01902](https://arxiv.org/abs/2607.01902)|null|null|
+|**2026-07-02**|**FoundDP: Revisiting Weak Disparity Observability in Dual-Pixel Depth Estimation**|Fengchen He et.al.|[2607.01900](https://arxiv.org/abs/2607.01900)|**[link](https://github.com/EchoLighting/FoundDP)**|null|
+|**2026-07-02**|**Rank-Then-Act: Reward-Free Control from Frame-Order Progress**|Yuriy Maksyuta et.al.|[2607.01897](https://arxiv.org/abs/2607.01897)|null|null|
+|**2026-07-02**|**Spec-AUF: Accept-Until-Fail Training under Train-Inference Misalignment for Masked Block Drafters**|Tianjian Yang et.al.|[2607.01893](https://arxiv.org/abs/2607.01893)|null|null|
+|**2026-07-02**|**Predicting Heterogeneous Treatment Effects Of Building Energy Saving Retrofits Using Causal Machine Learning**|Kevin Zalipski et.al.|[2607.01891](https://arxiv.org/abs/2607.01891)|null|null|
+|**2026-07-02**|**Understanding Build Reproducibility in the F-Droid Ecosystem**|Denise Nanni et.al.|[2607.01890](https://arxiv.org/abs/2607.01890)|null|null|
+|**2026-07-02**|**LUCI on IBM Hardware: Routing Around Noisy Couplers with Dynamic Codes**|Younghun Kim et.al.|[2607.01887](https://arxiv.org/abs/2607.01887)|null|null|
+|**2026-07-02**|**PairCoder++: Pair Programming as a Universal Paradigm for Verified Code-Driven Multimodal and Structured-Artifact Generation**|Junhao Chen et.al.|[2607.01883](https://arxiv.org/abs/2607.01883)|null|null|
+|**2026-07-02**|**A Variational Nonlocal Phase-Field Model for Dynamic Fracture in Elastic Solids**|Qing Cheng et.al.|[2607.01881](https://arxiv.org/abs/2607.01881)|null|null|
+|**2026-07-02**|**SkillCoach: Self-Evolving Rubrics for Evaluating and Enhancing Agentic Skill-Use**|Jiayin Zhu et.al.|[2607.01874](https://arxiv.org/abs/2607.01874)|null|null|
+|**2026-07-02**|**Descriptor: LYNRED Mobility Dataset Multimodal Detection Subset (LYNRED-MDS)**|Loïc Arbez et.al.|[2607.01871](https://arxiv.org/abs/2607.01871)|null|null|
+|**2026-07-02**|**CamoNAS: Neural Architecture Search for Enhanced Camouflaged Object Detection**|Dawei Ren et.al.|[2607.01870](https://arxiv.org/abs/2607.01870)|**[link](https://github.com/rendaweiSIMIT/CamoNAS)**|null|
+|**2026-07-02**|**Using Mechanistic Interpretability to Attack the Multilingual Gap in Safety Alignment**|Joshua Adrian Cahyono et.al.|[2607.01859](https://arxiv.org/abs/2607.01859)|null|null|
+|**2026-07-02**|**Regression Accumulation in Multi-Turn LLM Programming Conversations**|Yonghui et.al.|[2607.01855](https://arxiv.org/abs/2607.01855)|null|null|
+|**2026-07-02**|**Has This Checkpoint Been Abliterated? A Two-Signal Audit and Its Failure Map**|Gabriel Hurtado et.al.|[2607.01854](https://arxiv.org/abs/2607.01854)|null|null|
+|**2026-07-02**|**Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts**|Valentin J. J. Kreileder et.al.|[2607.01852](https://arxiv.org/abs/2607.01852)|null|null|
+|**2026-07-02**|**Decomposer: Learning to Decompile Symbolic Music to Programs**|Yewon Kim et.al.|[2607.01849](https://arxiv.org/abs/2607.01849)|null|null|
+|**2026-07-02**|**CLAP: Closed-Loop Training, Evaluation, and Release Control for Domain Agent Post-training**|Fangfei Li et.al.|[2607.01846](https://arxiv.org/abs/2607.01846)|null|null|
+|**2026-07-02**|**Understanding Software Defect Prediction: A Large-scale Empirical Study Across Uncertainty Quantification and Performance Evaluation**|Ranjun Peng et.al.|[2607.01842](https://arxiv.org/abs/2607.01842)|null|null|
+|**2026-07-02**|**Lebesgue constants of Leja sequences: a universal lower bound and improved upper bounds on the real line**|Camille Pouchol et.al.|[2607.01836](https://arxiv.org/abs/2607.01836)|null|null|
+|**2026-07-02**|**Many Voices, One Reward: Multi-Role Rubric Generation for LLM Judging and Reward Modeling**|Dazhi Fu et.al.|[2607.01830](https://arxiv.org/abs/2607.01830)|null|null|
+|**2026-07-02**|**Pre-Flight: A Benchmark for Evaluating Large Language Models on Aviation Operational Knowledge**|Alex Brooker et.al.|[2607.01829](https://arxiv.org/abs/2607.01829)|null|null|
+|**2026-07-02**|**Gaming Consensus: Coordinated Manipulation in Crowdsourced Fact-Checking**|Nikil Roashan Selvam et.al.|[2607.01824](https://arxiv.org/abs/2607.01824)|null|null|
+|**2026-07-02**|**Gravitational Waves from Primordial Black Holes: Connecting Low-Frequency Scalar-Induced Signatures to High-Frequency Binary Mergers**|Ashu Kushwaha et.al.|[2607.01818](https://arxiv.org/abs/2607.01818)|null|null|
+|**2026-07-02**|**MMIR-TCM: Memory-Integrated Multimodal Inference and Retrieval for TCM Clinical Decision Support**|Lihui Luo et.al.|[2607.01814](https://arxiv.org/abs/2607.01814)|null|null|
+|**2026-07-02**|**MMBench-Live: A Continuously Evolving Benchmark for Multimodal Models**|Yuanzhi Liu et.al.|[2607.01813](https://arxiv.org/abs/2607.01813)|**[link](https://github.com/PRIS-CV/MMBench-Live)**|null|
+|**2026-07-02**|**TO-Master: an LLM-agent framework for automated topology optimization**|Haoju Lin et.al.|[2607.01812](https://arxiv.org/abs/2607.01812)|null|null|
+|**2026-07-02**|**Extracting Work from Discrete Quantum Polytropic Processes**|Vishal Anand et.al.|[2607.01811](https://arxiv.org/abs/2607.01811)|null|null|
+|**2026-07-02**|**Archer: Towards Agentic Review for Compiler Optimizations**|Yunbo Ni et.al.|[2607.01808](https://arxiv.org/abs/2607.01808)|null|null|
+|**2026-07-02**|**On the Limits of Steering Vectors for Preference-Aligned Generation**|Melanie Subbiah et.al.|[2607.01802](https://arxiv.org/abs/2607.01802)|null|null|
+|**2026-07-02**|**Benchmarking SOPPA-based methods for the calculation of static and dynamic polarizabilities**|Joep van den Brink et.al.|[2607.01801](https://arxiv.org/abs/2607.01801)|null|null|
+|**2026-07-02**|**Approximate Attention Weighting for Sustainable FPGA-Based Vision Transformer Inference**|Muhammad Usman et.al.|[2607.01798](https://arxiv.org/abs/2607.01798)|null|null|
+|**2026-07-02**|**Hybrid Residual Correction of VMC Charmonium Masses with a Screened Funnel Interaction**|Tarik Akan et.al.|[2607.01797](https://arxiv.org/abs/2607.01797)|null|null|
+|**2026-07-02**|**Single-Channel EEG-Based Cognitive Load Assessment in Online Learning: A Hybrid Deep Learning Approach**|Rowan Hussein et.al.|[2607.01795](https://arxiv.org/abs/2607.01795)|null|null|
+|**2026-07-02**|**Safety Testing LLM Agents at Scale: From Risk Discovery to Evidence-Grounded Verification**|Yunhao Feng et.al.|[2607.01793](https://arxiv.org/abs/2607.01793)|**[link](https://github.com/Yunhao-Feng/Vera)**|null|
+|**2026-07-02**|**PARTREP: Learning What to Repeat for Decoder-only LLMs**|Andikawati P Widjaja et.al.|[2607.01792](https://arxiv.org/abs/2607.01792)|null|null|
+|**2026-07-02**|**EHHN: An Event-driven Heterogeneous Hypergraph Network for Object-Centric Next Activity Prediction**|Jiaxing Wang et.al.|[2607.01785](https://arxiv.org/abs/2607.01785)|**[link](https://github.com/chenkaitao1112/EHHN)**|null|
+|**2026-07-02**|**SpaceEra++: A Unified Framework Towards 3D Spatial Reasoning in Video**|Weili Guan et.al.|[2607.01784](https://arxiv.org/abs/2607.01784)|null|null|
+|**2026-07-02**|**Is the 2026 East Asia Summer Extreme Heat Forecast Credible?**|Xiaolei Liu et.al.|[2607.01781](https://arxiv.org/abs/2607.01781)|null|null|
+|**2026-07-02**|**Density functional study of native point defects in CaO**|Yunhwa Jo et.al.|[2607.01779](https://arxiv.org/abs/2607.01779)|null|null|
+|**2026-07-02**|**Scene-Conditioned PINN-GNN for Multipath RF Maps: Cross-Scene Generation and In-Scene Completion**|Lizhou Liu et.al.|[2607.01777](https://arxiv.org/abs/2607.01777)|null|null|
+|**2026-07-02**|**AI Virtue: What is "Good" Knowledge in the Age of Artificial Intelligence?**|Alan Liu et.al.|[2607.01776](https://arxiv.org/abs/2607.01776)|null|null|
+|**2026-07-02**|**Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis**|Yujin Yang et.al.|[2607.01773](https://arxiv.org/abs/2607.01773)|null|null|
+|**2026-07-02**|**Repair the Core, Not the Symptom: Planning-Graph Repair for Long-Horizon Agents**|Xinyuan Song et.al.|[2607.01767](https://arxiv.org/abs/2607.01767)|null|null|
+|**2026-07-02**|**SimWorlds: A Multi-Agent System for Dynamic 3D Scene Creation**|Chunjiang Liu et.al.|[2607.01766](https://arxiv.org/abs/2607.01766)|null|null|
+|**2026-07-02**|**A Cap-Axis Integral Diagnostic of Factor Models**|Useong Shin et.al.|[2607.01765](https://arxiv.org/abs/2607.01765)|null|null|
+|**2026-07-02**|**Mastermind: Strategy-grounded Learning for Repository-Scale Vulnerability Reproduction**|Mingzhe Du et.al.|[2607.01764](https://arxiv.org/abs/2607.01764)|null|null|
+|**2026-07-02**|**Role-Aware Neural Convex Divergence Heads for Asymmetric Representation Learning**|He Huang et.al.|[2607.01762](https://arxiv.org/abs/2607.01762)|null|null|
+|**2026-07-02**|**Refploit: Facilitating Exploit Construction via Code-Agent Trajectory Repair**|Zirui Chen et.al.|[2607.01760](https://arxiv.org/abs/2607.01760)|null|null|
+|**2026-07-02**|**DL-VINS-Factory: A Modular Framework for Learned Visual Front-Ends in Visual-Inertial SLAM**|Shoon Kit Lim et.al.|[2607.01757](https://arxiv.org/abs/2607.01757)|**[link](https://github.com/limshoonkit/DL-VINS-Factory-ROS2)**|null|
+|**2026-07-02**|**ProSAC-CT: Progressive Spectral-Anatomical Co-Guided Multi-Stage Diffusion Model for Low-Dose CT Denoising**|Xuepeng Liu et.al.|[2607.01756](https://arxiv.org/abs/2607.01756)|null|null|
+|**2026-07-02**|**Path-level Hindsight Instructions for Semantic Exploration in Vision-Language Navigation**|Sung June Kim et.al.|[2607.01754](https://arxiv.org/abs/2607.01754)|null|null|
+|**2026-07-02**|**The Turning Point of 3D Plant Phenotyping: 3D Foundation Models Enable Minute-to-Second Cross-Crop Reconstruction and Beyond**|Hanyue Jia et.al.|[2607.01753](https://arxiv.org/abs/2607.01753)|null|null|
+|**2026-07-02**|**MedStreamBench: A Time-Aware Benchmark for Streaming and Proactive Medical Video Understanding**|Yuan Wang et.al.|[2607.01751](https://arxiv.org/abs/2607.01751)|null|**[link](https://huggingface.co/datasets/Venn2024)**|
+|**2026-07-02**|**RTE-FM-Dehazer: Radiative Transfer Equation Inspired Flow Matching for Real-World Image Dehazing**|Chenfeng Wei et.al.|[2607.01748](https://arxiv.org/abs/2607.01748)|null|null|
+|**2026-07-02**|**Knowledge Over Parameters: Evolving Smart Contract Vulnerability Detection**|Yuqiang Sun et.al.|[2607.01742](https://arxiv.org/abs/2607.01742)|null|null|
+|**2026-07-02**|**Meta-Benchmarks for Financial-Services LLM Evaluation**|Blair Hudson et.al.|[2607.01740](https://arxiv.org/abs/2607.01740)|null|null|
+|**2026-07-02**|**Exploiting Task-Based Parallelism for the Red-Black Gauss-Seidel Method on 2D Grids**|Shiting Long et.al.|[2607.01735](https://arxiv.org/abs/2607.01735)|null|null|
+|**2026-07-02**|**Beyond Pixel Diffs: Benchmarking Image Change Captioning for Web UI Visual Regression Testing**|Licheng Zhang et.al.|[2607.01728](https://arxiv.org/abs/2607.01728)|null|null|
+|**2026-07-02**|**When Does Generating More Help? Disentangling Fixed-Source Synthesis from Source Expansion in Synthetic Data Scaling**|Xu Guo et.al.|[2607.01727](https://arxiv.org/abs/2607.01727)|null|null|
+|**2026-07-02**|**When Algebraic Symmetry Breaking Meets Solvers: An Experimental Study**|Madalina Erascu et.al.|[2607.01726](https://arxiv.org/abs/2607.01726)|null|null|
+|**2026-07-02**|**GlycoMAC: A Multiscale Metabolic-Glycosylation Framework for Predicting Glycosylation Across Conditions in Mammalian Cell Cultures**|Yuming Zeng et.al.|[2607.01725](https://arxiv.org/abs/2607.01725)|null|null|
+|**2026-07-02**|**An Adaptive Glicko-2 Rating Framework for Probabilistic Football Forecasting and Season Simulation**|Nam Anh Tran et.al.|[2607.01722](https://arxiv.org/abs/2607.01722)|null|null|
+|**2026-07-02**|**Prediction of Radiotherapy-Induced Hematologic Toxicity in Cervical Cancer with Cohort-Aware Framework**|Haotian Feng et.al.|[2607.01714](https://arxiv.org/abs/2607.01714)|null|null|
+|**2026-07-02**|**Generic Expert Coverage for Pruning SparseMixture-of-Experts Language Models**|Yongqin Zeng et.al.|[2607.01710](https://arxiv.org/abs/2607.01710)|null|null|
+|**2026-07-02**|**COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows**|Zongxia Li et.al.|[2607.01709](https://arxiv.org/abs/2607.01709)|null|null|
+|**2026-07-02**|**LASER: A Corrective Lens for LVLMs via Visual Attention Preservation and Sink Suppression**|Bowen Yuan et.al.|[2607.01707](https://arxiv.org/abs/2607.01707)|null|null|
+|**2026-07-02**|**Arachne: Orchestrating Cascades for Efficient Text-to-Video Model Training**|Peng Yu et.al.|[2607.01701](https://arxiv.org/abs/2607.01701)|null|null|
+|**2026-07-02**|**Structure-Preserving Reduced-Order Modeling via Low-Rank Transport Signatures**|Jiajia Yu et.al.|[2607.01696](https://arxiv.org/abs/2607.01696)|null|null|
+|**2026-07-02**|**Frequency Shift Physics-Informed Extreme Learning Machine for Solving High-Frequency Partial Differential Equations**|Xiong Xiong et.al.|[2607.01694](https://arxiv.org/abs/2607.01694)|**[link](https://github.com/xgxgnpu/Physics-informed-vibe-coding)**|null|
+|**2026-07-02**|**Epistemic Goggles: A Pretrained Module that Induces an Epistemic Frame via Gradient Editing**|Joshua Penman et.al.|[2607.01690](https://arxiv.org/abs/2607.01690)|**[link](https://github.com/JoshuaSP/epistemic-goggles)**|**[link](https://huggingface.co/datasets/joshuapenman)**|
+|**2026-07-02**|**A Dynamic Phasor Framework for Analysis of Subsynchronous Oscillations in Multi-Machine Systems with IBRs and Large Loads**|Fiaz Hossain et.al.|[2607.01688](https://arxiv.org/abs/2607.01688)|null|null|
+|**2026-07-02**|**Bayesian Monotone Metrics for Multiparameter Quantum Estimation**|Jianchao Zhang et.al.|[2607.01685](https://arxiv.org/abs/2607.01685)|null|null|
+|**2026-07-02**|**Imagining the Sense of Touch: Touch-Informed Manipulation via Imagined Tactile Representations**|Zhiyuan Zhang et.al.|[2607.01684](https://arxiv.org/abs/2607.01684)|null|null|
+|**2026-07-02**|**Many-body benchmarking of DFT local-registry energetics in bilayer InSe**|Jeonghwan Ahn et.al.|[2607.01682](https://arxiv.org/abs/2607.01682)|null|null|
+|**2026-07-02**|**Beyond Gradient-Based Attacks: Adversarial Robustness and Explainability Stability in Cybersecurity Classifiers**|Mona Rajhans et.al.|[2607.01679](https://arxiv.org/abs/2607.01679)|null|null|
+|**2026-07-02**|**SCAPE: Accurate and Efficient LLM Training with Extreme Sparse Communication**|Mingkai Zheng et.al.|[2607.01678](https://arxiv.org/abs/2607.01678)|null|null|
+|**2026-07-02**|**ICDepth: Taming Video Diffusion Models for Video Depth Estimation via In-Context Conditioning**|Xuanhua He et.al.|[2607.01677](https://arxiv.org/abs/2607.01677)|null|null|
+|**2026-07-02**|**A Deep Learning Earth System Model Simulation of Indian Monsoon Intraseasonal and Interannual Variability**|Bijit Kumar Banerjee et.al.|[2607.01676](https://arxiv.org/abs/2607.01676)|null|null|
+|**2026-07-02**|**HistoSeg++: Delving deeper with attention and multiscale feature fusion for biomarker segmentation**|Saad Wazir et.al.|[2607.01675](https://arxiv.org/abs/2607.01675)|**[link](https://github.com/saadwazir/histosegplusplus)**|null|
+|**2026-07-02**|**Intrinsically low thermal conductivity of stoichiometric lithium niobate:Experimental measurement and microscopic origin**|Wenjiang Zhou et.al.|[2607.01673](https://arxiv.org/abs/2607.01673)|null|null|
+|**2026-07-02**|**Self-Referential $K$-SAT and the Finite Analogue of Gödel's Incompleteness Theorem**|Wen Fang et.al.|[2607.01671](https://arxiv.org/abs/2607.01671)|null|null|
+|**2026-07-02**|**UT-AISTimprt submission for ICME 2026 Grand Challenge on Academic Text-to-Music Generation**|Shunsuke Yoshida et.al.|[2607.01669](https://arxiv.org/abs/2607.01669)|null|null|
+|**2026-07-02**|**VeriChat: An Agentic Conversational AI Assistant for Hardware Security Verification**|Dipayan Saha et.al.|[2607.01668](https://arxiv.org/abs/2607.01668)|null|null|
+|**2026-07-02**|**Temporal and Cross-Modal Alignment for Enhanced Audiovisual Video Captioning**|Chen Zhao et.al.|[2607.01667](https://arxiv.org/abs/2607.01667)|null|null|
+|**2026-07-02**|**Diverse Evidence, Better Forecasts: Multi-Agent Deliberation Under Information Asymmetry**|Yuante Li et.al.|[2607.01661](https://arxiv.org/abs/2607.01661)|null|null|
+|**2026-07-02**|**Linking effective Ratner equidistribution to the semicircle law for skew-shift matrices**|Cong Chen et.al.|[2607.01655](https://arxiv.org/abs/2607.01655)|null|null|
+|**2026-07-02**|**One Demonstration Is Enough for Real-World Robotic Reinforcement Learning**|Yuwan Liu et.al.|[2607.01651](https://arxiv.org/abs/2607.01651)|null|null|
+|**2026-07-02**|**Joint elastic full waveform inversion of multi-component geophone and distributed acoustic sensing data**|Hoang Anh Nguyen et.al.|[2607.01649](https://arxiv.org/abs/2607.01649)|null|null|
+|**2026-07-02**|**AgenticDataBench: A Comprehensive Benchmark for Data Agents**|Zhaoyan Sun et.al.|[2607.01647](https://arxiv.org/abs/2607.01647)|null|null|
+|**2026-07-02**|**PHOENIX: Resilient LLM Training with Hot-Swapping via Zero-Overhead Checkpoint**|Haotian Xie et.al.|[2607.01646](https://arxiv.org/abs/2607.01646)|null|null|
+|**2026-07-02**|**When Agents Do Not Stop: Uncovering Infinite Agentic Loops in LLM Agents**|Xinyi Hou et.al.|[2607.01641](https://arxiv.org/abs/2607.01641)|null|null|
+|**2026-07-02**|**AgentFlow: Building Agent Dependency Graphs for Static Analysis of Agent Programs**|Shenao Wang et.al.|[2607.01640](https://arxiv.org/abs/2607.01640)|null|null|
+|**2026-07-02**|**Bridging 3D Gaussians and Semantic Occupancy for Comprehensive Open-Vocabulary Scene Understanding from Unposed Images**|Hu Zhu et.al.|[2607.01633](https://arxiv.org/abs/2607.01633)|null|null|
+|**2026-07-02**|**MKGR: Multimodal Knowledge-Graph Representation Learning for Cold-Start Protein-Protein Interaction Prediction**|Wenbo Zhang et.al.|[2607.01627](https://arxiv.org/abs/2607.01627)|null|null|
+|**2026-07-02**|**Evaluating Glanceable Multi-Device Family Health Tracking with Smartwatches and Home Displays**|Lucas M. Silva et.al.|[2607.01618](https://arxiv.org/abs/2607.01618)|null|null|
+|**2026-07-02**|**Scaling with Confidence: Calibrating Confidence of LLMs for Adaptive Test Time Scaling**|Xuqing Yang et.al.|[2607.01612](https://arxiv.org/abs/2607.01612)|null|null|
+|**2026-07-02**|**pykci: A Compact Urban Knowledge Graph for Semantic and Spatial Queries using LLMs**|Huynh Duc An Son Nguyen et.al.|[2607.01605](https://arxiv.org/abs/2607.01605)|null|null|
+|**2026-07-02**|**ProWAFT: A ROMA-LPD Instance for Workload-Aware and Dynamic Fault Tolerance in FPGA-Based CNN Accelerators**|Xinxin Chen et.al.|[2607.01602](https://arxiv.org/abs/2607.01602)|null|null|
+|**2026-07-02**|**A Single Patch Is Not Enough: Deterministic Fusion of Repair Candidates**|Boyang Yang et.al.|[2607.01597](https://arxiv.org/abs/2607.01597)|null|null|
+|**2026-07-02**|**Enhancing Acoustic-to-Articulatory Inversion with Multi-Target Pretraining for Low-Resource Settings**|Jesuraj Bandekar et.al.|[2607.01594](https://arxiv.org/abs/2607.01594)|null|null|
+|**2026-07-02**|**Made to Feel: How Designers Bring Emotions into Affective Visualization**|Yixin Bai et.al.|[2607.01593](https://arxiv.org/abs/2607.01593)|null|null|
+|**2026-07-02**|**Calibration of DOI-Capable PET Detector Panels Using Uncollimated Front-Face Irradiation**|Francisco E. Enríquez-Mier-y-Terán et.al.|[2607.01592](https://arxiv.org/abs/2607.01592)|null|null|
+|**2026-07-02**|**Verification and Performance Assessment of NuDEAL, a GPU-Accelerated Deterministic Transport Framework on Unstructured Meshes**|Kyung Min Kim et.al.|[2607.01591](https://arxiv.org/abs/2607.01591)|null|null|
+|**2026-07-02**|**Hawk: Harnessing Hardware-Aware Knowledge for High-Performance NPU Kernel Generation**|Junyi Wen et.al.|[2607.01590](https://arxiv.org/abs/2607.01590)|null|null|
+|**2026-07-02**|**VLAFlow: A Unified Training Framework for Vision-Language-Action Models via Co-training and Future Latent Alignment**|Guoyang Xia et.al.|[2607.01586](https://arxiv.org/abs/2607.01586)|null|null|
+|**2026-07-02**|**EO-Agents: A Three-Agent LLM Pipeline for Earth Observation Hypothesis Generation**|Mahyar Ghazanfari et.al.|[2607.01584](https://arxiv.org/abs/2607.01584)|null|null|
+|**2026-07-02**|**Enabling Real-Time AI in O-RAN: Deploying and Measuring AI Inside a Near-RT RIC xApp**|Lawrence Obiuwevwi et.al.|[2607.01583](https://arxiv.org/abs/2607.01583)|null|null|
+|**2026-07-02**|**Beyond Skepticism: Evaluating LLMs Pedagogical Intent Reasoning with the Adaptive Pedagogical Vigilance Framework**|Minghao Chen et.al.|[2607.01581](https://arxiv.org/abs/2607.01581)|null|null|
+|**2026-07-02**|**OmniPilot: An Uncertainty-Aware LLM Inference Advisor for Heterogeneous GPU Clusters**|D. Balamurugan et.al.|[2607.01579](https://arxiv.org/abs/2607.01579)|null|null|
+|**2026-07-02**|**MVFusion-GS: Motion-Variance Guided Temporal Attention for High-Quality Dynamic Gaussian Splatting**|Jianwei Hu et.al.|[2607.01578](https://arxiv.org/abs/2607.01578)|null|null|
+|**2026-07-02**|**A second-order diffusive-interface immersed boundary method for incompressible flow with phase change and moving interfaces**|Wenyuan Chen et.al.|[2607.01575](https://arxiv.org/abs/2607.01575)|null|null|
+|**2026-07-02**|**Detection of Doppler velocity differences between ions and neutrals in an erupting prominence**|Yuwei Huang et.al.|[2607.01570](https://arxiv.org/abs/2607.01570)|null|null|
+|**2026-07-02**|**A Validation Framework for Quantum Simulation of Spin Dynamics against Inelastic Neutron Scattering and Classical Simulation**|Gilles Buchs et.al.|[2607.01568](https://arxiv.org/abs/2607.01568)|null|null|
+|**2026-07-02**|**Scaling Trends for Lie Detector Oversight in Preference Learning**|Oskar J. Hollinsworth et.al.|[2607.01567](https://arxiv.org/abs/2607.01567)|null|null|
+|**2026-07-02**|**H-SAGE: Holistic Speaker-Aware Guided Experts for MoE-based Multi-Talker ASR**|Yujie Guo et.al.|[2607.01566](https://arxiv.org/abs/2607.01566)|**[link](https://github.com/NKU-HLT/H-SAGE)**|null|
+|**2026-07-02**|**DiPS: Dialogue Policy Selection for High-Stakes Persuasion Agents**|Tianyi Zhang et.al.|[2607.01557](https://arxiv.org/abs/2607.01557)|null|null|
+|**2026-07-02**|**Mind the Gap: Standard 3DGS Evaluation Primarily Measures Near-Trajectory Interpolation**|Gaoxiang Jia et.al.|[2607.01556](https://arxiv.org/abs/2607.01556)|null|null|
+|**2026-07-02**|**Boosting Infrared Small Target Detection via Logit-Domain Contrast and Adaptive Shape Refinement**|Handong Zeng et.al.|[2607.01555](https://arxiv.org/abs/2607.01555)|null|null|
+|**2026-07-02**|**A Reconfigurable Rocker-Bogie Robot for High Step Climbing and Turning**|Kento Koizumi et.al.|[2607.01554](https://arxiv.org/abs/2607.01554)|null|null|
+|**2026-07-02**|**X-LogSMask: Expand Transformer for Graph-Structured Data**|Leyan Li et.al.|[2607.01553](https://arxiv.org/abs/2607.01553)|**[link](https://github.com/LiLeyan-0120/X-LogSMask)**|null|
+|**2026-07-02**|**MMAO: Mechanism and Stability Analysis of Metabolic Closed-Loop Metaheuristics**|Jinliang Xu et.al.|[2607.01551](https://arxiv.org/abs/2607.01551)|null|null|
+|**2026-07-02**|**Is Trend Still Your Friend?: A Microstructural Account of the Demise of Short-Term Trend-Following**|Jutta G. Kurth et.al.|[2607.01550](https://arxiv.org/abs/2607.01550)|null|null|
 |**2026-07-01**|**The General Stability of Ranking**|Houming Chen et.al.|[2607.01546](https://arxiv.org/abs/2607.01546)|**[link](https://github.com/umich-dbgroup/General-Stability-of-Ranking)**|null|
 |**2026-07-01**|**Formalized $q$-series: The Rogers-Ramanujan Identities and Beyond**|Kenny Lau et.al.|[2607.01544](https://arxiv.org/abs/2607.01544)|null|null|
 |**2026-07-01**|**An unsupervised kernel norm monitoring for fault detection in a time series photovoltaic system**|Victoria Jorry et.al.|[2607.01541](https://arxiv.org/abs/2607.01541)|null|null|
@@ -48061,11 +48442,26 @@ layout: default
 |**2026-06-27**|**Evolution of Thunderstorm Charge Structure Revealed by Particle Composition and Near-Surface Electric Field**|A. Chilingarian et.al.|[2607.11903](https://arxiv.org/abs/2607.11903)|null|null|
 |**2026-06-22**|**Quantum-Inspired Contextual Learning for Sparse-Ring Fraud Detection in Dynamic Transaction Graphs**|Behnam Tonekaboni et.al.|[2607.09704](https://arxiv.org/abs/2607.09704)|null|null|
 |**2026-06-21**|**Track-Consistency-Based GNSS RFI Monitoring Using Crowdsourced ADS-B Sensor Networks**|Sanghyeon Park et.al.|[2607.09700](https://arxiv.org/abs/2607.09700)|null|null|
+|**2026-07-02**|**An Automated Multimodal Glaucoma Detection Framework Using ViT and a Stacking-Based Ensemble**|Ishrat Jahan et.al.|[2607.02692](https://arxiv.org/abs/2607.02692)|null|null|
+|**2026-07-02**|**A Granularity-Aware EEG Feature Framework for Psychopathology Dimension Prediction**|Haofan Cheng et.al.|[2607.02670](https://arxiv.org/abs/2607.02670)|null|null|
+|**2026-07-02**|**Helical radio jets as probes of magnetised cluster environments: Periodic Faraday Rotation Revealed in the Corkscrew Galaxy by POSSUM**|Sarah N. Bradbury et.al.|[2607.02665](https://arxiv.org/abs/2607.02665)|null|null|
 |**2026-07-01**|**Latent Visual Cache for Video Reasoning**|Yongheng Zhang et.al.|[2607.02607](https://arxiv.org/abs/2607.02607)|null|null|
 |**2026-07-01**|**An automated method of identifying incorrectly labelled images based on the sequences of loss functions of deep learning networks**|Zhipeng Zhang et.al.|[2607.02594](https://arxiv.org/abs/2607.02594)|null|null|
 |**2026-07-01**|**H-OPD: Confidence Aware Heterogeneous Multi-Teacher Multimodal On-policy Distillation**|Qixiang Yin et.al.|[2607.02592](https://arxiv.org/abs/2607.02592)|null|null|
 |**2026-06-30**|**Uncertainty-Aware Last-Layer Adaptation of RETFound for Referable Diabetic Retinopathy Screening Under Dataset Shift**|Karim Mardhani et.al.|[2607.02569](https://arxiv.org/abs/2607.02569)|**[link](https://github.com/kmardhani/uncertainty-aware-retfound)**|null|
 |**2026-06-27**|**Do Diabetic Foot Ulcer Segmentation Models Generalize? A Cross-Dataset Benchmark of CNN and Transformer Architectures**|Abderrahmane Benfatah et.al.|[2607.02555](https://arxiv.org/abs/2607.02555)|null|null|
+|**2026-07-02**|**Visually Grounded Self-Reflection for Vision-Language Models via Reinforcement Learning**|Liyan Tang et.al.|[2607.02490](https://arxiv.org/abs/2607.02490)|null|null|
+|**2026-07-02**|**SPIRAL-360: Stratified Panoramic Instruction Replay and Angular Learning for Visual Grounding**|Jingtao Xu et.al.|[2607.02479](https://arxiv.org/abs/2607.02479)|null|null|
+|**2026-07-02**|**Generative Autonomous Grid Control: Integrating Decision Transformers with a Two-Stage Safety Stack**|Mohamed Shamseldein et.al.|[2607.02379](https://arxiv.org/abs/2607.02379)|null|null|
+|**2026-07-02**|**Algorithms for hyperelliptic Mumford Curves $p$-adic Uniformization, $p$-adic integrals and $p$-adic heights**|Enis Kaya et.al.|[2607.02160](https://arxiv.org/abs/2607.02160)|null|null|
+|**2026-07-02**|**Hybrid Residual Correction of VMC Charmonium Masses with a Screened Funnel Interaction**|Tarik Akan et.al.|[2607.01797](https://arxiv.org/abs/2607.01797)|null|null|
+|**2026-07-02**|**Open Source Is Not One Thing: A Typology of Open-Source Software Sub-Genres**|Mohamed Ouf et.al.|[2607.01750](https://arxiv.org/abs/2607.01750)|null|null|
+|**2026-07-02**|**Reward Observability and the Limits of Offline Checkpoint Selection in RSSM World Models**|Nikolai Smolyanskiy et.al.|[2607.01736](https://arxiv.org/abs/2607.01736)|**[link](https://github.com/nsmoly/LunarLander_RSSM)**|null|
+|**2026-07-02**|**Beyond Pixel Diffs: Benchmarking Image Change Captioning for Web UI Visual Regression Testing**|Licheng Zhang et.al.|[2607.01728](https://arxiv.org/abs/2607.01728)|null|null|
+|**2026-07-02**|**Predicting Novel Stable Materials for Experimental Synthesis**|Yuqi An et.al.|[2607.01713](https://arxiv.org/abs/2607.01713)|null|null|
+|**2026-07-02**|**LASER: A Corrective Lens for LVLMs via Visual Attention Preservation and Sink Suppression**|Bowen Yuan et.al.|[2607.01707](https://arxiv.org/abs/2607.01707)|null|null|
+|**2026-07-02**|**From Answer Generators to Reasoning Facilitators: Designing AI Tutors for Mathematical Reasoning in High-Stakes Environments**|Yuming Feng et.al.|[2607.01692](https://arxiv.org/abs/2607.01692)|null|null|
+|**2026-07-02**|**Computed emissivity of carbon dioxide, water vapor, and their mixtures for a wide range of temperatures and pressure-pathlengths**|Osama A. Marzouk et.al.|[2607.01650](https://arxiv.org/abs/2607.01650)|null|null|
 |**2026-07-01**|**Noninvasive H3 K27M screening in pediatric diffuse midline glioma using radiomics on heterogeneous T2-weighted MRI**|Arthur Zagitov et.al.|[2607.01497](https://arxiv.org/abs/2607.01497)|null|null|
 |**2026-07-01**|**NeuroBridge: Bridging Multi-Task MRI Knowledge for Neurodegenerative Disease Diagnosis**|Mengyu Li et.al.|[2607.01401](https://arxiv.org/abs/2607.01401)|null|null|
 |**2026-07-01**|**Lagrangian evaluation of polymeric stress in viscoelastic fluids**|Mohammad Majidi et.al.|[2607.01380](https://arxiv.org/abs/2607.01380)|null|null|
@@ -63633,6 +64029,7 @@ layout: default
 |**2026-05-26**|**Measurement-Driven Diagnosis and Mitigation of Host-CPU Co-location Interference in Single-GPU LLM Serving on a Multi-GPU Server**|Guanjie Cheng et.al.|[2609.05425](https://arxiv.org/abs/2609.05425)|null|null|
 |**2026-05-24**|**Seeing Without Understanding: Large Language Model Evaluation of Mobile User Interface Quality, Failure Taxonomy, and Architectural Explanation**|Md Rejaul Korim Sadi et.al.|[2609.05423](https://arxiv.org/abs/2609.05423)|null|null|
 |**2026-05-20**|**Sustained 70B-Class AWQ Inference on a Single NVIDIA L20: Throughput, Stability, Energy, and Quality Characterization**|Yin Li et.al.|[2609.05420](https://arxiv.org/abs/2609.05420)|null|null|
+|**2026-07-03**|**Robustness and Trade-offs for Code LLMs on Protected Code**|Jin Wen et.al.|[2609.04220](https://arxiv.org/abs/2609.04220)|null|null|
 |**2026-07-02**|**Large Language Models for Fuzz Testing in Microservices: A Systematic Literature Review**|Ying Song et.al.|[2609.04219](https://arxiv.org/abs/2609.04219)|null|null|
 |**2026-06-25**|**At Equal Inference Cost, Multi-Agent Structure Does Not Beat a Single Frozen Agent**|David Dylan et.al.|[2609.04217](https://arxiv.org/abs/2609.04217)|null|null|
 |**2026-06-22**|**Engineering as Code: Bringing Software Engineering Methodology to Engineering Design**|Song Difei et.al.|[2609.04216](https://arxiv.org/abs/2609.04216)|null|null|
@@ -63642,6 +64039,8 @@ layout: default
 |**2026-06-06**|**AI Writes Code, Humans Pay the Debt. An Empirical Study on the Sustainability and Evolution of Agent-Generated Code**|Antonino Coppola et.al.|[2609.04208](https://arxiv.org/abs/2609.04208)|null|null|
 |**2026-05-22**|**Breaking the Alphabet: Rethinking File Ordering in Code Review**|Md Shamimur Rahman et.al.|[2609.04207](https://arxiv.org/abs/2609.04207)|null|null|
 |**2026-05-18**|**Auditing Bias and Safety in Voice AI Customer Care**|Vignesh Ethiraj et.al.|[2609.04206](https://arxiv.org/abs/2609.04206)|null|null|
+|**2026-07-03**|**Margins, Not Windows: Training-Free Per-Step Lossy Speculative Decoding**|Oszkár Urbán et.al.|[2609.02897](https://arxiv.org/abs/2609.02897)|null|null|
+|**2026-07-03**|**PiPMRE: A Pipeline Based on Language Model for Medical Relation Extraction**|Jiaxin Duan et.al.|[2609.02896](https://arxiv.org/abs/2609.02896)|null|null|
 |**2026-07-02**|**BharatGather: A Culturally-Informed Benchmark Dataset for Misinformation and Fake News Detection in Indian Public Events**|Parth Bramhecha et.al.|[2609.02895](https://arxiv.org/abs/2609.02895)|null|null|
 |**2026-07-01**|**R$^{2}$Adapter: A Routing and Rewriting Adapter for Efficient Hybrid RAG**|Yucan Guo et.al.|[2609.02894](https://arxiv.org/abs/2609.02894)|null|null|
 |**2026-07-01**|**Probe Generalization as Subspace Selection for OOD Deception Detection**|Daniel Yoo et.al.|[2609.02893](https://arxiv.org/abs/2609.02893)|null|null|
@@ -63653,6 +64052,7 @@ layout: default
 |**2026-06-24**|**Skim and Skip: Hierarchical Adaptive Inference for Efficient Multimodal Retrieval**|Meng Gao et.al.|[2609.01613](https://arxiv.org/abs/2609.01613)|null|null|
 |**2026-06-08**|**EvalDetectBench: A Benchmark for Measuring Evaluation Awareness in Frontier Language Models**|Xinning Li et.al.|[2609.01611](https://arxiv.org/abs/2609.01611)|**[link](https://github.com/freeze-lasr/aware_bench)**|**[link](https://huggingface.co/datasets/el7982)**|
 |**2026-06-02**|**WMLLM: Self-Evolving Optimization Agents via Predict-Then-Act World Modeling**|Zhongzheng Li et.al.|[2609.01608](https://arxiv.org/abs/2609.01608)|null|null|
+|**2026-07-03**|**Corporate Loyalty: Some AI Systems Differentially Downplay their Creators' Controversies**|Lennart Finke et.al.|[2609.00373](https://arxiv.org/abs/2609.00373)|null|null|
 |**2026-06-30**|**Neurosymbolics for Data Engineering: Achieving Long Context Token Reduction Without Finetuning**|Vishvesh Bhat et.al.|[2609.00367](https://arxiv.org/abs/2609.00367)|null|null|
 |**2026-06-22**|**How Does LGBTQIA+ Identity Affect LLM Behavior? Implications for Requirements Engineering of Mental Health AI Systems**|Shailyn Callihoo et.al.|[2609.00352](https://arxiv.org/abs/2609.00352)|null|null|
 |**2026-05-29**|**Detecting Hidden Behaviors in LLMs via Activation-matched Finetuning**|Robin Haselhorst et.al.|[2609.00351](https://arxiv.org/abs/2609.00351)|null|null|
@@ -63667,6 +64067,9 @@ layout: default
 |**2026-07-01**|**SciReC: Diagnostic Evaluation of Multimodal, Multi-Turn Relational Reasoning with Adaptive Interaction**|Nilay Yilmaz et.al.|[2608.27461](https://arxiv.org/abs/2608.27461)|null|null|
 |**2026-07-01**|**Accelerating LLM Inference via Vector Index Based Output Embeddings**|Martin Loretz et.al.|[2608.27460](https://arxiv.org/abs/2608.27460)|null|null|
 |**2026-06-16**|**Time Capsule of Testable Human Knowledge: 41 Years of Jeopardy! in a Single Free Local Model**|David Noever et.al.|[2608.27459](https://arxiv.org/abs/2608.27459)|null|null|
+|**2026-07-03**|**Evaluating AI Generated Summaries for Cancer Patients**|Muhammad Aurangzeb Ahmad et.al.|[2608.26154](https://arxiv.org/abs/2608.26154)|null|null|
+|**2026-07-03**|**EEG-to-Report: An Annotation and Feature-Text Framework for Training Language Models on Clinical EEG**|Xuan-The Tran et.al.|[2608.26153](https://arxiv.org/abs/2608.26153)|null|null|
+|**2026-07-03**|**AI Models Can Predict and Collaboratively Modulate Human Memory Search**|Eric Lacosse et.al.|[2608.26152](https://arxiv.org/abs/2608.26152)|null|null|
 |**2026-07-01**|**Leveraging Large Language Models for Systematic Literature Review of Disease Spread Models**|Orhan Yagizer Cinar et.al.|[2608.26150](https://arxiv.org/abs/2608.26150)|null|null|
 |**2026-06-29**|**CARE: Causally-Aligned Reasoning Exploration for Medical Large Language Models**|Yucheng Zhou et.al.|[2608.26147](https://arxiv.org/abs/2608.26147)|null|null|
 |**2026-06-28**|**LLMs for Academic Workflows: An Evaluation of Literature Reviews Generated with Short and Long Context Windows of LLMs**|Muhammad Ali Chaudhry et.al.|[2608.26145](https://arxiv.org/abs/2608.26145)|null|null|
@@ -63697,6 +64100,7 @@ layout: default
 |**2026-05-16**|**Reliable LLM-Powered Decision Engines for Large-Scale Supply Chain Operations: Architecture, Safety, and Performance Guarantees**|Nirmal Kumar Jingar et.al.|[2608.24889](https://arxiv.org/abs/2608.24889)|null|null|
 |**2026-06-14**|**Taming Visual Neglect: A Variational Information Bottleneck Framework for Adaptive Attention in Multimodal In-Context Learning**|Kaito Tanaka et.al.|[2608.23570](https://arxiv.org/abs/2608.23570)|null|null|
 |**2026-06-05**|**RENDER: Controlling Reader-Facing Evidence in LLM Memory Evaluation**|Yuan Si et.al.|[2608.23568](https://arxiv.org/abs/2608.23568)|null|null|
+|**2026-07-03**|**SchemaRouter: Field-Aware Tool Routing for Efficient Heterogeneous Agentic RAG**|Yong-eun Cho et.al.|[2608.21375](https://arxiv.org/abs/2608.21375)|**[link](https://github.com/JDeun/SchemaRouter_research)**|null|
 |**2026-07-01**|**LitReview Arena: Evaluating Literature Review Agents with Battle-Style Peer Review Platform**|Ruotong Zhao et.al.|[2608.21374](https://arxiv.org/abs/2608.21374)|**[link](https://github.com/VanellopeAsher/LitReview-Arena)**|null|
 |**2026-06-21**|**Wazobia Eval: A Benchmark for Nigerian Pidgin Emotion Understanding, Sarcasm Detection, and Cultural Reasoning**|Stephanie Okoye et.al.|[2608.21369](https://arxiv.org/abs/2608.21369)|**[link](https://github.com/steffokoye/wazobia-eval)**|null|
 |**2026-06-18**|**PepLLM: ESM-Guided Llama for Structured Protein-Peptide Binding Interface Analysis**|Hao Qian et.al.|[2608.21367](https://arxiv.org/abs/2608.21367)|null|null|
@@ -63780,6 +64184,7 @@ layout: default
 |**2026-06-04**|**Entity tracking emerges in sub-billion parameter language models and exceeds human performance in naturalistic narratives**|Karolina Drożdż et.al.|[2608.18083](https://arxiv.org/abs/2608.18083)|null|null|
 |**2026-05-31**|**Large Language Models in Mental Health: A Systematic Review of Applications, Innovations, and Ethical Challenges**|Yisong Chen et.al.|[2608.18080](https://arxiv.org/abs/2608.18080)|null|null|
 |**2026-05-29**|**Position: Collusion Risks Among AI Reasoning Agents Justify Certification Requirements for Making Market Decisions**|Matthew Riemer et.al.|[2608.18078](https://arxiv.org/abs/2608.18078)|null|null|
+|**2026-07-03**|**Wiola 13M, a Gated Spiral Attention Architecture for Parameter Efficient Small Language Models**|Aryuemaan Kumar Chowdhury et.al.|[2608.14604](https://arxiv.org/abs/2608.14604)|null|null|
 |**2026-07-02**|**Recommended Selves: Authenticity and Algorithmic Filtering**|Etienne Brown et.al.|[2608.14602](https://arxiv.org/abs/2608.14602)|null|null|
 |**2026-06-26**|**Geometry Is Not Robustness: A Trajectory-Level Study of PGD Evaluation**|Dhairysheel Durgule et.al.|[2608.14594](https://arxiv.org/abs/2608.14594)|null|null|
 |**2026-06-24**|**6G Native AI and Channel Foundation Models**|Shugong Xu et.al.|[2608.14591](https://arxiv.org/abs/2608.14591)|**[link](https://github.com/GREAT-ISAC/Awesome-Channel-Foundation-Models)**|null|
@@ -63797,6 +64202,8 @@ layout: default
 |**2026-05-28**|**Position: AI Lock-In Is in Progress, and We Must Be Prepared**|Jaeho Kim et.al.|[2608.14565](https://arxiv.org/abs/2608.14565)|null|null|
 |**2026-05-26**|**Forward Pass Domain Adaptation (Without Cross-Layer Backpropagation)**|Rivaan Patil et.al.|[2608.14563](https://arxiv.org/abs/2608.14563)|null|null|
 |**2026-05-26**|**A Biophysically-Inspired Feedback Controller for Multi-Class Cache Fairness**|Matt R. Flax et.al.|[2608.14561](https://arxiv.org/abs/2608.14561)|**[link](https://github.com/flatmax/membrane.cache)**|null|
+|**2026-07-03**|**A Year in LLM Serving: Workload Evolution, Caching and Load-Balancing**|William Nixon et.al.|[2608.13573](https://arxiv.org/abs/2608.13573)|**[link](https://github.com/HarvardMadSys/chutes_workload)**|null|
+|**2026-07-03**|**The Architect: Interactive Visualization of Deep Learning Mathematics Directly in Microsoft Excel**|Mohammad Imrul Jubair et.al.|[2608.13572](https://arxiv.org/abs/2608.13572)|null|null|
 |**2026-07-02**|**Not All Tokens Are Equal: Inflation-Aware Routing for Agentic LLM Systems**|Heming Fu et.al.|[2608.13571](https://arxiv.org/abs/2608.13571)|null|null|
 |**2026-07-01**|**Think in Latent, Explain in Language: Self-Explainable Latent Reasoning**|Dayuan Zhao et.al.|[2608.13570](https://arxiv.org/abs/2608.13570)|null|null|
 |**2026-06-27**|**Modular Cognitive Architecture Emerges in Large Language Models**|Pengrui Han et.al.|[2608.13567](https://arxiv.org/abs/2608.13567)|null|null|
@@ -63804,6 +64211,7 @@ layout: default
 |**2026-06-25**|**Depth-Aware Sensitivity Analysis of Mixture-of-Experts Models via Magnitude-Based Expert Masking**|Pradeep Kumar Sharma et.al.|[2608.13565](https://arxiv.org/abs/2608.13565)|null|null|
 |**2026-06-25**|**Inducing Reward-Free Judging Rubrics that Reduce Over-Crediting in Agent Evaluation**|Darragh Quinn et.al.|[2608.13564](https://arxiv.org/abs/2608.13564)|null|null|
 |**2026-06-03**|**Proxy-Validated LLM UX Micro-Simulations: An Artifact-First Protocol for Early-Stage Decision Support**|Alexandre Cristovão Maiorano et.al.|[2608.13563](https://arxiv.org/abs/2608.13563)|null|null|
+|**2026-07-03**|**Why AI Governance Frameworks Are Hard to Adopt: A Role-Based Stress Test of the NIST AI RMF**|Joseph R. Simons et.al.|[2608.12352](https://arxiv.org/abs/2608.12352)|null|null|
 |**2026-07-02**|**From Caveman to Expert Analyst: Energy Consumption of Variable LLM Tasks**|Diego Manya et.al.|[2608.12350](https://arxiv.org/abs/2608.12350)|null|null|
 |**2026-06-17**|**Can Large Language Models Reason about Event-Time Stream-Processing Semantics?**|Zhuoxi Wang et.al.|[2608.12348](https://arxiv.org/abs/2608.12348)|null|null|
 |**2026-06-05**|**Position: The Alignment Community is Unintentionally Building a Censor's Toolkit**|Sarah Ball et.al.|[2608.12346](https://arxiv.org/abs/2608.12346)|null|null|
@@ -63828,6 +64236,7 @@ layout: default
 |**2026-05-29**|**Why Do AI Agents Break Rules? How Framing, Context, and Social Signals Shape Compliance**|Mika Okamoto et.al.|[2608.12323](https://arxiv.org/abs/2608.12323)|null|null|
 |**2026-05-29**|**What Drives LLM Self-Reflection? A Controlled Ablation of Uncertainty Routing in Armed Conflict Forecasting**|Poli Nemkova et.al.|[2608.12322](https://arxiv.org/abs/2608.12322)|null|null|
 |**2026-05-29**|**LLMs Know the Constraint But Do Not Use It: Activation Bottlenecks in Pragmatic Constraint Reasoning**|Yubo Li et.al.|[2608.12321](https://arxiv.org/abs/2608.12321)|null|null|
+|**2026-07-03**|**HoosierHelp: Benchmarking LLM Agents for Social Service Navigation**|Yiyang Li et.al.|[2608.09946](https://arxiv.org/abs/2608.09946)|null|null|
 |**2026-07-01**|**Navigation Alone Is Not Enough: Evaluating Explanatory Assistive UI Agents**|Santosh Patapati et.al.|[2608.09944](https://arxiv.org/abs/2608.09944)|null|null|
 |**2026-07-01**|**EweAcT: Ewe behaviour aligned to accelerometer data for activity monitoring in extensive grazing systems**|Lucile Riaboff et.al.|[2608.09943](https://arxiv.org/abs/2608.09943)|null|null|
 |**2026-06-23**|**When Chain-of-Thought Helps and When It Hurts: An Empirical Investigation of the Serial-Depth Bottleneck in LLM Reasoning**|Tughanbulut Kurtulush et.al.|[2608.09942](https://arxiv.org/abs/2608.09942)|null|null|
@@ -63882,6 +64291,7 @@ layout: default
 |**2026-06-24**|**When More Becomes Less: Position-Dependent Repetition Effects in Language Models**|Han-yu Wang et.al.|[2608.04021](https://arxiv.org/abs/2608.04021)|null|null|
 |**2026-06-24**|**Artificial Institutions: How Institutional Design Shapes LLM Simulations**|Maxim Chupilkin et.al.|[2608.04020](https://arxiv.org/abs/2608.04020)|null|null|
 |**2026-05-26**|**Transfer Learning for Named Entity Recognition of Classical Latin through LLM Prompting**|Callum Chan et.al.|[2608.04015](https://arxiv.org/abs/2608.04015)|null|null|
+|**2026-07-03**|**Knowing the Form, Not the Function: Automatically Auditing Answer--Authority Decoupling in Legal Benchmarks**|Hsien-Jyh Liao et.al.|[2608.02621](https://arxiv.org/abs/2608.02621)|null|null|
 |**2026-07-01**|**JudgeArena: A Unified Framework for Reproducible LLM-Judge Evaluation**|Erlis Lushtaku et.al.|[2608.02620](https://arxiv.org/abs/2608.02620)|null|null|
 |**2026-06-12**|**Axiomatic shared-medium coordination for stigmergic systems**|Fernando Paredes García et.al.|[2608.02619](https://arxiv.org/abs/2608.02619)|null|null|
 |**2026-05-31**|**Beyond the Hivemind: Escaping LLM Homogeneity via Meta-Persona Anchoring and Sequential Temperature Scaling**|Tairan Fu et.al.|[2608.02618](https://arxiv.org/abs/2608.02618)|null|null|
@@ -63925,6 +64335,7 @@ layout: default
 |**2026-06-21**|**Do Methods Support the Claims? Intra-Paper Verification for Peer Review**|Ranjitha Shivaprasad Ballakuraya et.al.|[2607.26066](https://arxiv.org/abs/2607.26066)|**[link](https://github.com/Ranjitha2493/intra-paper-claim-method-verification)**|null|
 |**2026-06-16**|**Identifying Implicit Bias in LLM-based Chat AI Toward People with Intellectual Disabilities**|Karly V. Coffey et.al.|[2607.26062](https://arxiv.org/abs/2607.26062)|null|null|
 |**2026-05-15**|**Large-Scale ChatBot Validation Through Customer Digital Twin Simulations**|Cristovao Iglesias et.al.|[2607.26060](https://arxiv.org/abs/2607.26060)|null|null|
+|**2026-07-03**|**Prediction Is Not Memory: Dual-Timescale Gated Profile Writing for Persistent User Modeling**|Ziyide Li et.al.|[2607.24798](https://arxiv.org/abs/2607.24798)|null|null|
 |**2026-07-02**|**Reading Without a Reader: Large Language Models Collapse Reading and Writing into a Single Entangled Code**|Diego Saldaña Ulloa et.al.|[2607.24797](https://arxiv.org/abs/2607.24797)|null|null|
 |**2026-06-30**|**Reasoning with Memory: A Temporal Granularity-Adaptive Framework for Training-Free Long Video Understanding**|Linghao Meng et.al.|[2607.24794](https://arxiv.org/abs/2607.24794)|null|null|
 |**2026-06-29**|**Retrieval, not hallucinations, will be the limiting factor for LLM-based clinical AI tools**|Kirk Roberts et.al.|[2607.24793](https://arxiv.org/abs/2607.24793)|null|null|
@@ -64035,6 +64446,7 @@ layout: default
 |**2026-05-15**|**Natural Language Processing in Health Professions Education: A Scoping Review**|Javad Mohammad Alizadeh et.al.|[2607.21605](https://arxiv.org/abs/2607.21605)|null|null|
 |**2026-05-15**|**AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems**|Nilesh Prasad Pandey et.al.|[2607.21604](https://arxiv.org/abs/2607.21604)|null|null|
 |**2026-05-15**|**Analyzing Middle School Students' Dialogue and Behaviors during Collaborative AI Chatbot Development Using Ordered Network Analysis**|Shan Zhang et.al.|[2607.21603](https://arxiv.org/abs/2607.21603)|null|null|
+|**2026-07-03**|**CacheSpec: Finding the Sweet Spot for Small Models in Large Language Models**|Jingquan Chen et.al.|[2607.20507](https://arxiv.org/abs/2607.20507)|**[link](https://github.com/chenjqQAQ/CacheSpec)**|null|
 |**2026-07-02**|**Optimizing Hypergraph-Based RAG: Toward Better Fact Extraction and Chunk Retrieval**|Houda Khrouf et.al.|[2607.20506](https://arxiv.org/abs/2607.20506)|null|null|
 |**2026-06-26**|**LeanFlow: A Case Study in Workflow-Driven Lean Autoformalization**|Lazar Milikic et.al.|[2607.20503](https://arxiv.org/abs/2607.20503)|null|null|
 |**2026-06-20**|**MKEvolve: A Modular Multi-Agent Framework for Kernel Code Generation**|Jason Yoo et.al.|[2607.20501](https://arxiv.org/abs/2607.20501)|null|null|
@@ -64071,6 +64483,9 @@ layout: default
 |**2026-05-15**|**Can Valence Reflect Morality in Natural Language? A Preliminary Annotation Study**|Jonny O'Dwyer et.al.|[2607.20461](https://arxiv.org/abs/2607.20461)|null|null|
 |**2026-05-15**|**Instruct-FD: Can Your Full-Duplex Speech System Follow Turn-Taking Instructions?**|Yuzhi Tang et.al.|[2607.20460](https://arxiv.org/abs/2607.20460)|null|null|
 |**2026-05-15**|**CAMeR: Keyword-Gated Hybrid Activation for Adaptive Memory Retention in LLM Agents**|Haowen Lai et.al.|[2607.20458](https://arxiv.org/abs/2607.20458)|null|null|
+|**2026-07-03**|**CrackedPDFs: A Controlled Benchmark for Hidden Prompt Injection in PDFs**|Pukaphol Thienpreecha et.al.|[2607.19396](https://arxiv.org/abs/2607.19396)|**[link](https://github.com/volkthienpreecha/crackedpdfs)**|**[link](https://huggingface.co/datasets/volkthienpreecha)**|
+|**2026-07-03**|**From Trajectories to Prefixes: Reusing Teacher Trajectories via Replayed Prefixes and Online Continuation**|Yihan Wang et.al.|[2607.19395](https://arxiv.org/abs/2607.19395)|**[link](https://github.com/HappynessI/Prefix_GRPO)**|null|
+|**2026-07-03**|**Cross-Subject Semantic Decoding with Shared-Space Alignment for Generalized Neural Representation Learning**|Ji-Hoon Heo et.al.|[2607.19394](https://arxiv.org/abs/2607.19394)|null|null|
 |**2026-07-02**|**Scale-Aware Learning of Chaotic Dynamics on Unstructured Meshes via Binned Spectral Losses**|Kanad Sen et.al.|[2607.19387](https://arxiv.org/abs/2607.19387)|null|null|
 |**2026-07-01**|**Building Fast, Evaluating Slow: Pipeline Choices Dominate Autointerpretability Score Variance**|Sinie van der Ben et.al.|[2607.19386](https://arxiv.org/abs/2607.19386)|null|null|
 |**2026-07-01**|**STN-TGAT: Top-K Portfolio Construction via Prior-Guided Graph Attention with Learnable Soft-Threshold Sparsification**|Haoran Guo et.al.|[2607.19385](https://arxiv.org/abs/2607.19385)|null|null|
@@ -64158,6 +64573,8 @@ layout: default
 |**2026-06-16**|**Predictive Modeling of High-Altitude Clear Air Turbulence in the United States: A Machine Learning Approach**|Kadir Gokdeniz et.al.|[2607.11899](https://arxiv.org/abs/2607.11899)|null|null|
 |**2026-06-12**|**Semidirect Fourier Delta Attention: Phase-Controlled Delta Memory with Constructive Chunk-WY Kernels**|Tiantian Zhang et.al.|[2607.11897](https://arxiv.org/abs/2607.11897)|null|null|
 |**2026-06-11**|**AgentSociety 2: An Integrated Research Environment for Executable Social Science**|Jinghua Piao et.al.|[2607.11895](https://arxiv.org/abs/2607.11895)|null|null|
+|**2026-07-03**|**MorphologyFM: A Foundation Model for Morphology-Aware Representation Learning from ECG and Pulse Oximetry Waveforms**|Saiyang Feng et.al.|[2607.09749](https://arxiv.org/abs/2607.09749)|null|null|
+|**2026-07-03**|**Scaffolding the Strategist: Architecture-Dependent Reasoning Interventions in Hotelling Spatial Markets**|Pratyush Singh et.al.|[2607.09743](https://arxiv.org/abs/2607.09743)|null|null|
 |**2026-07-02**|**Coresets Before Score Sets: Evaluation-Unsupervised Prompt Subset Selection for LLM Benchmarks**|Jihan Yao et.al.|[2607.09739](https://arxiv.org/abs/2607.09739)|null|null|
 |**2026-06-30**|**The Universal Language of CSI:Unifying Wireless Sensing Across Devices and Environments**|Jiayi Chen et.al.|[2607.09727](https://arxiv.org/abs/2607.09727)|**[link](https://github.com/cjychenjiayi/WiLLM)**|null|
 |**2026-06-24**|**Closed-Loop Control with Rule-Aligned Small Language Models and Multi-Agent Self-Correction**|Yuchen Wang et.al.|[2607.09713](https://arxiv.org/abs/2607.09713)|null|null|
@@ -64181,6 +64598,10 @@ layout: default
 |**2026-06-12**|**Signed Symmetric Quantization for Few-Bit Integers**|Ian Colbert et.al.|[2607.08779](https://arxiv.org/abs/2607.08779)|null|null|
 |**2026-06-12**|**iLENS: Interpretable LLM-Guided Mixture-of-Experts for Neuroimaging Survival Analysis**|Farica Zhuang et.al.|[2607.08778](https://arxiv.org/abs/2607.08778)|null|null|
 |**2026-06-15**|**Towards a Pseudo-Labeling Workflow for Celltype-Classification from Explanted Brain Slice Recordings**|Cora Jostock et.al.|[2607.06569](https://arxiv.org/abs/2607.06569)|null|null|
+|**2026-07-03**|**PORTS: Preference-Optimized Retrievers for Tool Selection with Large Language Models**|Lorenzo Molfetta et.al.|[2607.05441](https://arxiv.org/abs/2607.05441)|null|null|
+|**2026-07-03**|**Retrieval over Reasoning: A Cost-Controlled Benchmark of Language Models for Energy-Retrofit Recommendation**|Eliseo Curcio et.al.|[2607.05440](https://arxiv.org/abs/2607.05440)|null|null|
+|**2026-07-03**|**Modality Relevance is not Modality Utility: Post-hoc Selective Modality Escalation for Cost-Aware Multimodal RAG**|Xue Li et.al.|[2607.05438](https://arxiv.org/abs/2607.05438)|null|null|
+|**2026-07-03**|**Statistically Meaningful Geometry and Gauge Symmetry Breaking: A Geometric Foundation for Scientific Discovery and Intelligence Emergence**|Bing Cheng et.al.|[2607.05436](https://arxiv.org/abs/2607.05436)|null|null|
 |**2026-07-02**|**Grover-Based PLS: AUD and Beamforming with Artificial Noise in CD-NOMA**|Deemah H. Tashman et.al.|[2607.05429](https://arxiv.org/abs/2607.05429)|null|null|
 |**2026-06-22**|**How Stable Is a PNT Resilience Score? Decision-Instability of Single-Number Resilience Ratings under Framework-Aligned Weighting**|Chakshu Baweja et.al.|[2607.05415](https://arxiv.org/abs/2607.05415)|null|null|
 |**2026-06-10**|**Why does AI unlock new possibilities in STEM education? A Bibliometric Analysis of Trends and Future Agenda**|Jesse Yusuf Chan et.al.|[2607.05412](https://arxiv.org/abs/2607.05412)|null|null|
@@ -64191,6 +64612,193 @@ layout: default
 |**2026-06-08**|**CCBENCH: Assessing LLM Cultural Competence via Implicitly Signaled Norms using Health Queries**|Vasudha Varadarajan et.al.|[2607.05405](https://arxiv.org/abs/2607.05405)|null|null|
 |**2026-06-08**|**AI tools in Arab University English classrooms: Looking back and forward**|Mohammed Q. Shormani et.al.|[2607.05403](https://arxiv.org/abs/2607.05403)|null|null|
 |**2026-05-24**|**Catalyst Papers in Artificial Intelligence Research: A Landscape on ICLR from 2017 to 2025**|Fan Huang et.al.|[2607.05401](https://arxiv.org/abs/2607.05401)|null|null|
+|**2026-07-03**|**Moonstone: A Multimodal Foundation Model and Benchmark for Lunar Remote Sensing**|Ayush Prasad et.al.|[2607.03644](https://arxiv.org/abs/2607.03644)|**[link](https://github.com/ayushprd/Moonstone)**|**[link](https://huggingface.co/datasets/ayushprd)**|
+|**2026-07-03**|**Revealing Hidden Model Behaviors with Task-Specific Self-Reports**|Taras Kutsyk et.al.|[2607.03640](https://arxiv.org/abs/2607.03640)|null|null|
+|**2026-07-03**|**Rotation-Optimal Noncommutative Prefix Scans in Bit-Reversed Homomorphic Layouts**|Anis Bkakria et.al.|[2607.03631](https://arxiv.org/abs/2607.03631)|null|null|
+|**2026-07-03**|**Swarm-Driven Multi-Agent Reasoning for Smart City Security**|Saeid Jamshidi et.al.|[2607.03628](https://arxiv.org/abs/2607.03628)|null|null|
+|**2026-07-03**|**RADIO1D: Elastic Representations for Condensed Vision Modeling**|Greg Heinrich et.al.|[2607.03624](https://arxiv.org/abs/2607.03624)|null|null|
+|**2026-07-03**|**The Powerless Noise: How Experimental Settings Shape the Reported Power of Noise**|Michał Mazuryk et.al.|[2607.03615](https://arxiv.org/abs/2607.03615)|**[link](https://github.com/ina0105/The-Power-of-Noise-Reproduction)**|null|
+|**2026-07-03**|**IDEAL-Bench: Indoor Dataset and Evaluation suite for Analyzing 3D Layout reasoning**|Yuening Cai et.al.|[2607.03614](https://arxiv.org/abs/2607.03614)|null|null|
+|**2026-07-03**|**Implicit Bias of SGD in Multivariate ReLU Networks: Effective Width Collapse**|Shuang Liang et.al.|[2607.03613](https://arxiv.org/abs/2607.03613)|null|null|
+|**2026-07-03**|**Development of a Bio-Inspired Routing Algorithm According to Values of Solidarity and a Freirean Perspective of Engineering**|Gustavo N. Gonçalves et.al.|[2607.03607](https://arxiv.org/abs/2607.03607)|null|null|
+|**2026-07-03**|**ArchEval v0.5: Measuring AI Agents as Computer Architects**|Chenyu Wang et.al.|[2607.03601](https://arxiv.org/abs/2607.03601)|null|null|
+|**2026-07-03**|**A Step Towards Robust Unsupervised Domain Adaptation via Fine-Tuning and Reinforcement Learning**|Sushant Dagaji Desale et.al.|[2607.03600](https://arxiv.org/abs/2607.03600)|null|null|
+|**2026-07-03**|**LogSemFuse: Semantic Evidence Fusion for Explainable Log Anomaly Detection**|Hassan Jabri et.al.|[2607.03599](https://arxiv.org/abs/2607.03599)|null|null|
+|**2026-07-03**|**They Infer What You Meant: Models Represent Communicative Intent More Reliably Than They Act On It**|Alex Kwon et.al.|[2607.03598](https://arxiv.org/abs/2607.03598)|null|null|
+|**2026-07-03**|**Token-Based Affordance Grounding with Large Vision-Language Models**|Seung Il Lee et.al.|[2607.03595](https://arxiv.org/abs/2607.03595)|null|null|
+|**2026-07-03**|**Responsibility Distribution Estimation in Ego-View Accident Videos with Multimodal Large Language Models**|Ryosei Tamura et.al.|[2607.03591](https://arxiv.org/abs/2607.03591)|null|null|
+|**2026-07-03**|**Modular Foundation Models for Time-Series Perception in Digital Twins**|Quang Hung Pham et.al.|[2607.03585](https://arxiv.org/abs/2607.03585)|null|null|
+|**2026-07-03**|**When Geometry Aligns: Dihedral Hidden-State Transformations in UNet, ViT, and DiT Architectures**|Mojtaba Faramarzi et.al.|[2607.03580](https://arxiv.org/abs/2607.03580)|null|null|
+|**2026-07-03**|**Differentiate the Evaluator, Not the Program: An Efficient Runtime Representation for Neuro-Symbolic Learning**|Lucas Sheneman et.al.|[2607.03574](https://arxiv.org/abs/2607.03574)|null|null|
+|**2026-07-03**|**Teacher Supervision over Representation Equivalence Classes**|Sang Il Han et.al.|[2607.03572](https://arxiv.org/abs/2607.03572)|null|null|
+|**2026-07-03**|**How to Avoid Debate: Scalable AI Safety via Doubly-Efficient Interactive Proofs**|Liyan Chen et.al.|[2607.03561](https://arxiv.org/abs/2607.03561)|null|null|
+|**2026-07-03**|**Latent Clarity: Bridging World-Model Kinematics to Semantic Manifolds for Video Anomaly Anticipation**|Abu Anas Ibn Samad et.al.|[2607.03558](https://arxiv.org/abs/2607.03558)|null|null|
+|**2026-07-03**|**iVISION-2DCD: A Long-Term Change Detection Dataset for Large-Scale Outdoor Construction Monitoring**|Dayou Mao et.al.|[2607.03553](https://arxiv.org/abs/2607.03553)|null|null|
+|**2026-07-03**|**WeightCLIP: Aligning Datasets and Models for Weight Space Learning**|Aron Asefaw et.al.|[2607.03551](https://arxiv.org/abs/2607.03551)|**[link](https://github.com/HSG-AIML/WeightCLIP)**|null|
+|**2026-07-03**|**Macro-Prudential AI Governance: A Two-Layer Early Warning and Response System for Frontier AI**|Pranav Mehta et.al.|[2607.03542](https://arxiv.org/abs/2607.03542)|null|null|
+|**2026-07-03**|**MentalThink: Shaping Thoughts in Mental SVG World**|Kangheng Lin et.al.|[2607.03530](https://arxiv.org/abs/2607.03530)|null|null|
+|**2026-07-03**|**Aligning Language Models with Selective Prediction**|Gaoxiang Luo et.al.|[2607.03528](https://arxiv.org/abs/2607.03528)|null|null|
+|**2026-07-03**|**Anchored Self-Play for Code Repair**|Caroline Choi et.al.|[2607.03523](https://arxiv.org/abs/2607.03523)|null|null|
+|**2026-07-03**|**Mixture-of-Gaussians-Guided Schedule Design for Brownian Bridge Diffusion Models**|Ron Levi et.al.|[2607.03517](https://arxiv.org/abs/2607.03517)|null|null|
+|**2026-07-03**|**AGL-1: The Enterprise AI Governance Layer as a Control Plane for Trusted Enterprise Intelligence**|Roopam W. Sure et.al.|[2607.03516](https://arxiv.org/abs/2607.03516)|null|null|
+|**2026-07-03**|**Reading Between the Dots: Decoding Hidden Computation across Filler Tokens**|Kaley Brauer et.al.|[2607.03502](https://arxiv.org/abs/2607.03502)|null|null|
+|**2026-07-03**|**Graphene Electric Double-Layer Transistors for Enhanced-Sensitivity Label-Free Detection of Human Serum Albumin**|Arslan Liaquat et.al.|[2607.03491](https://arxiv.org/abs/2607.03491)|null|null|
+|**2026-07-03**|**Ramanujan-type identities for alternating Hurwitz zeta functions**|Meng Yuan et.al.|[2607.03490](https://arxiv.org/abs/2607.03490)|null|null|
+|**2026-07-03**|**Lacuna Inc. at SemEval-2026 Task 4: Structurally Gated State-Space Models for Disentangling Narrative Similarity**|Aleksey Kudelya et.al.|[2607.03482](https://arxiv.org/abs/2607.03482)|null|null|
+|**2026-07-03**|**A Sheaf-Theoretic Framework for Distributed Multi-Site Channel Charting**|Enrico Grimaldi et.al.|[2607.03480](https://arxiv.org/abs/2607.03480)|null|null|
+|**2026-07-03**|**Demonstrating Generalization Failures via Mixtures of Conditional Policies**|Jou Barzdukas et.al.|[2607.03478](https://arxiv.org/abs/2607.03478)|null|null|
+|**2026-07-03**|**PhysMirror: Physics-Aware Mirror Object Generation**|Xuan-Bach Mai et.al.|[2607.03470](https://arxiv.org/abs/2607.03470)|null|null|
+|**2026-07-03**|**WorldBagel: Uncovering the Power of Unified Multimodal Models for Vision-Language-Action-World Modeling**|Zelin Zhao et.al.|[2607.03461](https://arxiv.org/abs/2607.03461)|null|null|
+|**2026-07-03**|**Best-of-Better-$N$: Generating Pre-Aligned Responses with In-Context Learning**|Eric Lei et.al.|[2607.03453](https://arxiv.org/abs/2607.03453)|null|null|
+|**2026-07-03**|**TRIAGE: Trustworthy Retrieval Instrumentation And Graph Evaluation**|Axel TahmasebiMoradi et.al.|[2607.03447](https://arxiv.org/abs/2607.03447)|null|null|
+|**2026-07-03**|**No Time Like the Present: Agentic Test-Time Training for LLM Agents**|Yanbo Wang et.al.|[2607.03441](https://arxiv.org/abs/2607.03441)|null|null|
+|**2026-07-03**|**Improving Access to Historical Archives with Real-time RAG-based Systems**|Stergios Konstantinidis et.al.|[2607.03440](https://arxiv.org/abs/2607.03440)|null|null|
+|**2026-07-03**|**What Does a Routing Oracle Measure Under Stochastic Decoding? Coupling, Scorer Choice, and Single-Commit Ceilings**|Teng-Ruei Chen et.al.|[2607.03436](https://arxiv.org/abs/2607.03436)|**[link](https://github.com/luka-krixvon/routing-oracle-experiment)**|null|
+|**2026-07-03**|**Amortising Bayesian Experimental Design for Sequential Information Gathering in LLMs**|Jakob Hartmann et.al.|[2607.03426](https://arxiv.org/abs/2607.03426)|null|null|
+|**2026-07-03**|**Personalized Causal Recourse: A Human-In-The-Loop Approach**|Denise Tampieri et.al.|[2607.03425](https://arxiv.org/abs/2607.03425)|null|null|
+|**2026-07-03**|**Securing Multi-Tool AI Agent Chains With Dynamic, Real-Time Compositional Policies**|Chris Schneider et.al.|[2607.03423](https://arxiv.org/abs/2607.03423)|null|null|
+|**2026-07-03**|**Analyzing the Difficulty of Programming Assignments with Interpretable Knowledge Component Metrics**|Tsvetomila Mihaylova et.al.|[2607.03419](https://arxiv.org/abs/2607.03419)|null|null|
+|**2026-07-03**|**The Classics at SemEval-2026 Task 3: Combining Transformer Models and LLM-Generated Annotations for Dimensional Aspect-Based Sentiment Analysis**|Rafif Alshawi et.al.|[2607.03414](https://arxiv.org/abs/2607.03414)|null|null|
+|**2026-07-03**|**Experimental and numerical study of the dynamics of sedimenting pairs of semi-flexible fibers close to attractive `aligned' relative configuration**|Harish N. Mirajkar et.al.|[2607.03410](https://arxiv.org/abs/2607.03410)|null|null|
+|**2026-07-03**|**Efficient bias mitigation in T2I diffusion models using Concept Graphs**|Mansi et.al.|[2607.03397](https://arxiv.org/abs/2607.03397)|null|null|
+|**2026-07-03**|**Execution Divergence Graphs:Effective Discovery of Control-Flows from Execution Traces as Fuzzing Feedback**|Yu-De Lin et.al.|[2607.03396](https://arxiv.org/abs/2607.03396)|null|null|
+|**2026-07-03**|**When Aggregate Alignment Misleads: Auditing Policy Repair Without Per-State Expert Actions**|Peiying Zhu et.al.|[2607.03386](https://arxiv.org/abs/2607.03386)|null|null|
+|**2026-07-03**|**Large-scale dataset of automatically classified rhetorical sections in scientific papers**|Daniel Verdi et.al.|[2607.03381](https://arxiv.org/abs/2607.03381)|null|null|
+|**2026-07-03**|**Spectral Signatures of Large Language Models**|Zhuoying Zhang et.al.|[2607.03377](https://arxiv.org/abs/2607.03377)|null|null|
+|**2026-07-03**|**Brand-as-Memory: Vision-Language Models Encode Causal, Mechanistically Localizable Credibility Priors for News Sources**|Chih-Ting Liao et.al.|[2607.03365](https://arxiv.org/abs/2607.03365)|null|null|
+|**2026-07-03**|**CaSPECT: Causal Graph-Informed Subgroup Discovery via Directed Spectral Clustering**|Arghya Pratihar et.al.|[2607.03364](https://arxiv.org/abs/2607.03364)|null|null|
+|**2026-07-03**|**HGenPush: A Heterogeneous Generative Recommendation Architecture for Industrial Push Notification Systems**|Xiao Liang et.al.|[2607.03362](https://arxiv.org/abs/2607.03362)|null|null|
+|**2026-07-03**|**Pathways of Visual Information Flow in Vision-Language Models**|Israfel Salazar et.al.|[2607.03358](https://arxiv.org/abs/2607.03358)|null|null|
+|**2026-07-03**|**LLM-Enhanced Hierarchical Heterogeneous Graph Representation Learning for Malicious Python Package Detection**|Hang Gao et.al.|[2607.03350](https://arxiv.org/abs/2607.03350)|null|null|
+|**2026-07-03**|**PedestrianDiffusion: Spectral Noise-Conditioned Dense Pedestrian Inertial Motion Estimation**|I-Hao Lu et.al.|[2607.03349](https://arxiv.org/abs/2607.03349)|null|null|
+|**2026-07-03**|**Efficient Decentralized Multi-task Dataset Valuation via Model Merging**|Mohammadsajad Alipour et.al.|[2607.03346](https://arxiv.org/abs/2607.03346)|null|null|
+|**2026-07-03**|**SPORK: Self-Speculative Forking to Accelerate Agentic LLM Inference**|Huajun Bai et.al.|[2607.03333](https://arxiv.org/abs/2607.03333)|**[link](https://github.com/baihuajun24/spork)**|null|
+|**2026-07-03**|**GrowFields: Compositional 4D Neural Fields for Topology-Changing Plant Growth**|Joaquin Gajardo et.al.|[2607.03330](https://arxiv.org/abs/2607.03330)|null|null|
+|**2026-07-03**|**From Judgments to Issues: Structured Extraction of Legal Reasoning with Citation-Hallucination Control**|Giovanni Piccioli et.al.|[2607.03325](https://arxiv.org/abs/2607.03325)|null|null|
+|**2026-07-03**|**From Gentlemen to Frontiermen: Masculine Formations in English-Language Fiction (1771--1930)**|Rong Wang et.al.|[2607.03323](https://arxiv.org/abs/2607.03323)|null|null|
+|**2026-07-03**|**Is Agentic Code Review Helpful? Mining Developers' Feedback to CodeRabbit Reviews in the Wild**|Hong Yi Lin et.al.|[2607.03316](https://arxiv.org/abs/2607.03316)|null|null|
+|**2026-07-03**|**Euclid: Measuring the intrinsic alignment of galaxies around cosmic voids in the \Euclid Flagship simulation\**|P. Vielzeuf et.al.|[2607.03312](https://arxiv.org/abs/2607.03312)|null|null|
+|**2026-07-03**|**On the regularity of irreducible subgroups of finite classical groups**|Timothy C. Burness et.al.|[2607.03307](https://arxiv.org/abs/2607.03307)|null|null|
+|**2026-07-03**|**Reflective Dialogue or Prompt Refinement? Effects of Tutor Scaffolding on Students' Independent LLM Use for Programming**|Jerome Brender et.al.|[2607.03303](https://arxiv.org/abs/2607.03303)|null|null|
+|**2026-07-03**|**A harmonised dataset for Earth system foundation models**|Carlos Rodriguez-Pardo et.al.|[2607.03298](https://arxiv.org/abs/2607.03298)|null|null|
+|**2026-07-03**|**Regulating AI: Where U.S. State Policy and HCI (Mis)align**|Nino Migineishvili et.al.|[2607.03292](https://arxiv.org/abs/2607.03292)|null|null|
+|**2026-07-03**|**Embodied Operators and Benchmarking: Toward Reusable and Deployable Embodied Intelligence Systems**|Junwu Xiong et.al.|[2607.03283](https://arxiv.org/abs/2607.03283)|null|null|
+|**2026-07-03**|**From Global to Local: Efficient Regional Weather Downscaling with Global Weather Foundation Model**|Wiktor Kamzela et.al.|[2607.03279](https://arxiv.org/abs/2607.03279)|null|null|
+|**2026-07-03**|**OmniLayout: A Schematic-Coupled Multimodal Benchmark for Constraint-Aware Geometric Reasoning in PCB Layout**|Taiting Lu et.al.|[2607.03261](https://arxiv.org/abs/2607.03261)|null|null|
+|**2026-07-03**|**GDPR-Aware Trajectory Sharing for ISAC-Assisted Robot Navigation: A Case Study on FID-Constrained Collision Prediction**|Zexin Fang et.al.|[2607.03254](https://arxiv.org/abs/2607.03254)|null|null|
+|**2026-07-03**|**Unbiased Alignment for Large Language Models with Noisy Preferences**|Jialiang Wang et.al.|[2607.03248](https://arxiv.org/abs/2607.03248)|**[link](https://github.com/cswjl/unbiased-alignment)**|null|
+|**2026-07-03**|**Bridging the Semantic Gap in 6G: Tiny Language Models Under the Latency-Accuracy-Size Trilemma**|Arnav Mathur et.al.|[2607.03246](https://arxiv.org/abs/2607.03246)|null|null|
+|**2026-07-03**|**PhenoNEST: A Neuro-Symbolic Framework for Ontology-Aware Multimodal Plant Phenotyping and Trait Discovery**|Jayant Ghadge et.al.|[2607.03245](https://arxiv.org/abs/2607.03245)|null|null|
+|**2026-07-03**|**An Empirical Study of Downstream Adaptation for Agent Skills**|Xinjian Wu et.al.|[2607.03238](https://arxiv.org/abs/2607.03238)|null|null|
+|**2026-07-03**|**TACG: Trajectory-Aware Commit Gating for Diffusion Language Model Decoding**|Chengcheng Wang et.al.|[2607.03236](https://arxiv.org/abs/2607.03236)|**[link](https://github.com/Clarence-CV/TACG-DLLM)**|null|
+|**2026-07-03**|**Agentic and Generative AI for Open-Source Intelligence and Cyber Investigations: Taxonomy, Evaluation, Challenges, and Future Directions**|Eduardo Almeida Palmieri et.al.|[2607.03233](https://arxiv.org/abs/2607.03233)|null|null|
+|**2026-07-03**|**HyperParallel-Mpipe: A Composable Algebra System for Optimizing MLLM Training over Supernode Clusters**|Chong Li et.al.|[2607.03229](https://arxiv.org/abs/2607.03229)|null|null|
+|**2026-07-03**|**Organizational Memory for Agentic Business Process Execution**|Lukas Kirchdorfer et.al.|[2607.03228](https://arxiv.org/abs/2607.03228)|null|null|
+|**2026-07-03**|**Round-Trip Mutation Testing: Translating Code to Natural Language Intent and back**|Asma Hamidi et.al.|[2607.03223](https://arxiv.org/abs/2607.03223)|null|null|
+|**2026-07-03**|**CONTRA: Red-Teaming Configurations of Personalizable Agents**|Jonathan Nöther et.al.|[2607.03220](https://arxiv.org/abs/2607.03220)|null|null|
+|**2026-07-03**|**OpenGlass: A Sensing-Computing Split Architecture for Local MLLM-Driven Real-Time Visual Assistance**|Mengzhang Li et.al.|[2607.03213](https://arxiv.org/abs/2607.03213)|null|null|
+|**2026-07-03**|**Fast 3D Foundation Model Initialized Gaussian Splatting**|Anurag Dalal et.al.|[2607.03209](https://arxiv.org/abs/2607.03209)|null|null|
+|**2026-07-03**|**Addressing Predicate Redundancy in Research Knowledge Graphs: Duplicate Detection, Resolution, and Prevention**|Lena John et.al.|[2607.03197](https://arxiv.org/abs/2607.03197)|null|null|
+|**2026-07-03**|**TATG: Tracking-Aware Testing Objective for LLM-based Test Generation**|Guancheng Wang et.al.|[2607.03194](https://arxiv.org/abs/2607.03194)|null|null|
+|**2026-07-03**|**A Bayesian Framework for Evaluating Scenario Compatibility in Generative Population Synthesis**|Zhenlin Qin et.al.|[2607.03190](https://arxiv.org/abs/2607.03190)|null|null|
+|**2026-07-03**|**BVS: Bayesian Visual Search with Multimodal Large Language Model for Fine-grained Perception**|Geng Li et.al.|[2607.03184](https://arxiv.org/abs/2607.03184)|**[link](https://github.com/PKU-ICST-MIPL/BVS_ICML2026)**|null|
+|**2026-07-03**|**AnchorVLA: Bridging Discrete Decisions and Continuous Trajectories for Vision-Language-Action Planning**|Qi Liu et.al.|[2607.03182](https://arxiv.org/abs/2607.03182)|null|null|
+|**2026-07-03**|**Teaming Up with AI: Coordination and Cooperation**|Nicole Immorlica et.al.|[2607.03181](https://arxiv.org/abs/2607.03181)|null|null|
+|**2026-07-03**|**FairFlow: Demystifying and Mitigating Stereotype Bias in Text-to-Image Diffusion Transformers**|Chen Chen et.al.|[2607.03180](https://arxiv.org/abs/2607.03180)|null|null|
+|**2026-07-03**|**Effectiveness of LLM-based Software Diversity for Reliability Improvement -- an Empirical Study**|Gabriel Almeida et.al.|[2607.03174](https://arxiv.org/abs/2607.03174)|null|null|
+|**2026-07-03**|**KARMA: Knowledge graph-based Automated Reasoning Materialization and Alignment**|Jinkyeong Choi et.al.|[2607.03166](https://arxiv.org/abs/2607.03166)|null|null|
+|**2026-07-03**|**Rethinking Brain Decoding with CLIP: The Role of Adversarial Robustness**|Byeongseo Bok et.al.|[2607.03165](https://arxiv.org/abs/2607.03165)|null|null|
+|**2026-07-03**|**Beyond Point-Attached Semantics: Stable Object-Centric Semantic Fields for Robust Manipulation**|Zheng Sun et.al.|[2607.03163](https://arxiv.org/abs/2607.03163)|null|null|
+|**2026-07-03**|**APeB: Benchmarking Personalization Ability of Large Language Model Agents**|Garry Yang et.al.|[2607.03162](https://arxiv.org/abs/2607.03162)|null|null|
+|**2026-07-03**|**Denoised Conformal Alignment for Reliable Selection of Conditional Average Treatment Effect Predictions**|Xinyun Lu et.al.|[2607.03161](https://arxiv.org/abs/2607.03161)|null|null|
+|**2026-07-03**|**The Role of Prompt Language and Translation-Theory-Driven Prompts in Large Language Models: A Case Study on Spanish-Chinese Journalistic Translation**|Haohong Lai et.al.|[2607.03160](https://arxiv.org/abs/2607.03160)|null|null|
+|**2026-07-03**|**Which Algorithm Specification Formats Help Language Models Implement Machine Learning Algorithms?**|Masahiro Kato et.al.|[2607.03158](https://arxiv.org/abs/2607.03158)|null|null|
+|**2026-07-03**|**Text as Partial Constraint: Core-Residual Alignment for Robust Vision-Language Learning**|Chengzhen Yu et.al.|[2607.03143](https://arxiv.org/abs/2607.03143)|null|null|
+|**2026-07-03**|**Detecting Architectural Drift in Safety-Critical Firmware through Runtime Trace Analysis**|Domenico Francesco De Angelis et.al.|[2607.03135](https://arxiv.org/abs/2607.03135)|null|null|
+|**2026-07-03**|**Vidu S1: A Real-Time Interactive Video Generation Model**|Jintao Zhang et.al.|[2607.03118](https://arxiv.org/abs/2607.03118)|null|null|
+|**2026-07-03**|**Edge-Assisted Multimodal UAV Localization with Resource-Efficient Compression and Robust Fusion**|Zhong Ye et.al.|[2607.03111](https://arxiv.org/abs/2607.03111)|null|null|
+|**2026-07-03**|**ExpoMotion: A Large-Scale Benchmark and A Householder Projection Network for Multi-Exposure Fusion**|Yao Liu et.al.|[2607.03110](https://arxiv.org/abs/2607.03110)|**[link](https://github.com/Leo-LiuYao/ExpoMotion)**|null|
+|**2026-07-03**|**AirTF: Over-the-Air Token Fusion for Task-Oriented Multi-Modal Token Communications**|Bole Liu et.al.|[2607.03099](https://arxiv.org/abs/2607.03099)|null|null|
+|**2026-07-03**|**Stacked LoRA for Subject-Adaptive EEG Foundation Models in Motor Imagery Decoding**|Aymen Sarhane et.al.|[2607.03094](https://arxiv.org/abs/2607.03094)|null|null|
+|**2026-07-03**|**Don't Wait to Reply: Towards Responsive yet Thoughtful Dialogue through Proactive Thinking**|Ante Wang et.al.|[2607.03093](https://arxiv.org/abs/2607.03093)|null|null|
+|**2026-07-03**|**Silicon Sampling via Cross-Survey Transfer**|Chan-Tung Ku et.al.|[2607.03091](https://arxiv.org/abs/2607.03091)|null|null|
+|**2026-07-03**|**STELLA: Efficient Sensor-to-LLM Translation for On-Device Human Activity Recognition**|Nirhoshan Sivaroopan et.al.|[2607.03089](https://arxiv.org/abs/2607.03089)|null|null|
+|**2026-07-03**|**A Model-Based Framework for Developing DTs in Industry 4.0**|Lina Bilal et.al.|[2607.03080](https://arxiv.org/abs/2607.03080)|null|null|
+|**2026-07-03**|**Robustness Meets Uncertainty: Evidential Adversarial Training for Robust Selective Classification**|Nicolas Sournac et.al.|[2607.03075](https://arxiv.org/abs/2607.03075)|**[link](https://github.com/NicolasSournac/Robustness_Meets_Uncertainty.EV-AT)**|null|
+|**2026-07-03**|**SafeGuard: A Multi-Agent Perception-Reasoning Framework for Social-Risk AI-Generated Video Detection**|Wenlin Wu et.al.|[2607.03069](https://arxiv.org/abs/2607.03069)|**[link](https://github.com/williamw99/SafeGuard)**|null|
+|**2026-07-03**|**PixCon: Clean-Positive Contrastive Learning for Foundation-Model Semi-Supervised Segmentation**|Ebenezer Tarubinga et.al.|[2607.03068](https://arxiv.org/abs/2607.03068)|null|null|
+|**2026-07-03**|**Robust optical design and closed-form tolerancing through autodiff-based Hessian spectral analysis**|Bastien Laville et.al.|[2607.03067](https://arxiv.org/abs/2607.03067)|null|null|
+|**2026-07-03**|**Spectral Rewiring for Exploration, Purification, and Model Merging**|Zhilong Zhang et.al.|[2607.03065](https://arxiv.org/abs/2607.03065)|null|null|
+|**2026-07-03**|**Chiropiezoelectric Energy Harvesting from Lattice-Handedness-Controlled Selenium Nanowires**|Oleksii Ohiienko et.al.|[2607.03063](https://arxiv.org/abs/2607.03063)|null|null|
+|**2026-07-03**|**LACE-SVD: Loss-Aware SVD with Cumulative Error Correction for LLM Compression**|Zhuowen Liu et.al.|[2607.03057](https://arxiv.org/abs/2607.03057)|null|null|
+|**2026-07-03**|**OmniFocus: Query-Guided Modality-Balanced Token Compression for Omni-Modal Large Language Models**|Shijie Cao et.al.|[2607.03050](https://arxiv.org/abs/2607.03050)|null|null|
+|**2026-07-03**|**Alignment-Guided Largest Table Overlap Size Estimation**|Ge Lee et.al.|[2607.03049](https://arxiv.org/abs/2607.03049)|null|null|
+|**2026-07-03**|**Shortening agent skills leaves LLM agent cost unchanged**|Xiaonan Xu et.al.|[2607.03048](https://arxiv.org/abs/2607.03048)|null|null|
+|**2026-07-03**|**Natural Language Camera Movement Understanding**|Yuwen Tan et.al.|[2607.03043](https://arxiv.org/abs/2607.03043)|null|null|
+|**2026-07-03**|**Programmable Hybrid Exceptional Points in Passive Scattering Networks**|Kaiyuan Wang et.al.|[2607.03040](https://arxiv.org/abs/2607.03040)|null|null|
+|**2026-07-03**|**Human-Centric Reflective Architecture for Human-AI Collaborative Decision-Making**|Andreas Kouridakis et.al.|[2607.03025](https://arxiv.org/abs/2607.03025)|null|null|
+|**2026-07-03**|**A Comparative Study of Static, Scrollytelling, and Chatbot Visualization Onboarding Techniques for UX Designers**|Ester Chen et.al.|[2607.03023](https://arxiv.org/abs/2607.03023)|null|null|
+|**2026-07-03**|**$C^3$ASD: Multi-Level Consistency-Driven Representation Learning for Robust Active Speaker Detection**|Jin Hong et.al.|[2607.03018](https://arxiv.org/abs/2607.03018)|null|null|
+|**2026-07-03**|**Detection of LLM-assisted Code Plagiarism Using k-gram Software Birthmarks**|Nikolay Fedorov et.al.|[2607.03014](https://arxiv.org/abs/2607.03014)|null|null|
+|**2026-07-03**|**HyperVAttention: Efficient Sparse Attention with Spatio-Temporal Clustering for Video Diffusion**|Dongyeun Lee et.al.|[2607.03012](https://arxiv.org/abs/2607.03012)|null|null|
+|**2026-07-03**|**Can Model Merging Improve Aggregation in DiLoCo?**|Stefan Horoi et.al.|[2607.03011](https://arxiv.org/abs/2607.03011)|null|null|
+|**2026-07-03**|**Do ECG Foundation Models Transfer to Rare Cardiac Diseases? Evidence from Brugada Syndrome Detection**|Beatrice Zanchi et.al.|[2607.03009](https://arxiv.org/abs/2607.03009)|null|null|
+|**2026-07-03**|**Back to Basics: Improving Molecular Understanding in LLMs via SMILES-Graph Translation**|Wenda Wang et.al.|[2607.03007](https://arxiv.org/abs/2607.03007)|null|null|
+|**2026-07-03**|**PosterHarness: Turning Scientific Poster Generation into an Auditable Instruction-Following Benchmark**|Tianyi Yang et.al.|[2607.03006](https://arxiv.org/abs/2607.03006)|null|null|
+|**2026-07-03**|**psytechlab at CLPsych 2026: Utilising Natural Language Processing methods and Large Language Models for Social Media Text Analysis**|Igor Buyanov et.al.|[2607.03003](https://arxiv.org/abs/2607.03003)|**[link](https://github.com/psytechlab/CLPsych2026)**|null|
+|**2026-07-03**|**CAFÉ, an automated feedback tool to approach Formal Methods**|Géraldine Brieven et.al.|[2607.03001](https://arxiv.org/abs/2607.03001)|null|null|
+|**2026-07-03**|**VISTA: Auditing Semantic Divergence in Vision-Language Models**|Junchi Liao et.al.|[2607.02995](https://arxiv.org/abs/2607.02995)|null|null|
+|**2026-07-03**|**GuideMe: Multi-Domain Task Guidance and Intervention in Streaming Video**|Fang Liu et.al.|[2607.02991](https://arxiv.org/abs/2607.02991)|null|null|
+|**2026-07-03**|**MABLE: Masked Autoencoding with Bi-Lipschitz Decoding for Embeddings and Graph Metric Learning**|Yaniv Shulman et.al.|[2607.02990](https://arxiv.org/abs/2607.02990)|null|null|
+|**2026-07-03**|**Reinforcement Learning for Evidence-Seeking Diagnostic Reasoning with Large Language Models**|Shengyi Hua et.al.|[2607.02983](https://arxiv.org/abs/2607.02983)|null|null|
+|**2026-07-03**|**Hierarchical Sparse Attention Done Right: Toward Infinite Context Modeling**|Xiang Hu et.al.|[2607.02980](https://arxiv.org/abs/2607.02980)|null|null|
+|**2026-07-03**|**Acting Through Others: What Centralized Agent Evaluations Miss**|Dan C. Hsu et.al.|[2607.02975](https://arxiv.org/abs/2607.02975)|null|null|
+|**2026-07-03**|**A Scalable Approach to Evaluating Moral Sensitivity in LLMs**|Daniel Kilov et.al.|[2607.02972](https://arxiv.org/abs/2607.02972)|null|null|
+|**2026-07-03**|**Awakening Diffusion Transformers: Eliciting Stronger Generation and Understanding via Massive Activation Modulation**|Chaofan Gan et.al.|[2607.02968](https://arxiv.org/abs/2607.02968)|null|null|
+|**2026-07-03**|**Rank-Order N-of-M Codes for Sparse Distributed Memory: Disentangling Representation and Learning Effects in Noise Robustness Against Contemporary Neuromorphic Architectures**|Joy Bose et.al.|[2607.02967](https://arxiv.org/abs/2607.02967)|null|null|
+|**2026-07-03**|**Anchor Where the Student Goes: Teacher-Regularized RL for English-Evidence Cross-Lingual RAG**|Haotian Zhou et.al.|[2607.02966](https://arxiv.org/abs/2607.02966)|null|null|
+|**2026-07-03**|**Individual Parameters in Weight-Sparse Transformers Appear Interpretable**|Arnau Marin-Llobet et.al.|[2607.02964](https://arxiv.org/abs/2607.02964)|null|null|
+|**2026-07-03**|**Parallelized Autoregressive Decoding for Omni-Modal Dense Video Captioning**|Wenzheng Zeng et.al.|[2607.02963](https://arxiv.org/abs/2607.02963)|**[link](https://github.com/showlab/PadCaptioner)**|null|
+|**2026-07-03**|**Overloading Large Vision-Language Models for Jailbreaking**|Haoyu Zhang et.al.|[2607.02961](https://arxiv.org/abs/2607.02961)|null|null|
+|**2026-07-03**|**Incentivizing Vision Language Models to Search for Long Video Question Answering**|Harsh Goel et.al.|[2607.02959](https://arxiv.org/abs/2607.02959)|null|null|
+|**2026-07-03**|**MORE: A Multilingual Document Parsing Benchmark and Evaluation**|Long Xu et.al.|[2607.02956](https://arxiv.org/abs/2607.02956)|**[link](https://github.com/zimoqingfeng/MORE)**|null|
+|**2026-07-03**|**BeSpec: Behavior-Level Specification Alignment for Code Generation**|Qinghua Xu et.al.|[2607.02949](https://arxiv.org/abs/2607.02949)|null|null|
+|**2026-07-03**|**A Precedent-Guided Co-Scientist for Side-Effect-Aware Drug Redesign**|Yujin Kim et.al.|[2607.02944](https://arxiv.org/abs/2607.02944)|null|null|
+|**2026-07-03**|**Serving Agentic Workflows with a Physical-Plan Compiler and Adaptive Runtime**|Jiayi Qian et.al.|[2607.02942](https://arxiv.org/abs/2607.02942)|null|null|
+|**2026-07-03**|**Missingness as Signal: Channel-Independent Spectrogram Learning for Clinical Time Series Prediction**|Soyeon Park et.al.|[2607.02938](https://arxiv.org/abs/2607.02938)|null|null|
+|**2026-07-03**|**MatPhaseBench: A Semantics-Guided Benchmark for Materials Phase Diagrams Understanding**|Hanwen Wang et.al.|[2607.02934](https://arxiv.org/abs/2607.02934)|null|null|
+|**2026-07-03**|**PromptPET: Prompt Obfuscation Against Profiling by AI Agents**|Ke Yang et.al.|[2607.02932](https://arxiv.org/abs/2607.02932)|null|null|
+|**2026-07-03**|**CL-Anomaly: Layer-Adaptive Mixture-of-Experts with Multimodal Large Language Model for Continual Learning in Anomaly Detection**|Wen Dong et.al.|[2607.02930](https://arxiv.org/abs/2607.02930)|**[link](https://github.com/WenDongyp/CL-Anomaly)**|null|
+|**2026-07-03**|**VideoSearcher: Empowering Video Deep Research with Multi-Tool Agentic Reasoning via Reinforcement Learning**|Zhenkun Gao et.al.|[2607.02927](https://arxiv.org/abs/2607.02927)|**[link](https://github.com/Stephen-gzk/VideoSearcher)**|null|
+|**2026-07-03**|**Agentic Orchestration of HPC Applications in Cloud**|Vanessa Sochat et.al.|[2607.02925](https://arxiv.org/abs/2607.02925)|null|null|
+|**2026-07-03**|**Revisiting the Radial Velocities of Nearby Open Clusters using Gaia DR3**|Tong Tang et.al.|[2607.02923](https://arxiv.org/abs/2607.02923)|null|null|
+|**2026-07-03**|**R3D: Quantitative 3D Spatial Reasoning for Egocentric Wearables**|Maxwell Horton et.al.|[2607.02921](https://arxiv.org/abs/2607.02921)|null|null|
+|**2026-07-03**|**Layer-wise Cross-Lingual Depression Detection from Speech: Analysis with Contrastive Alignment**|Anisha Pattanayak et.al.|[2607.02920](https://arxiv.org/abs/2607.02920)|null|null|
+|**2026-07-03**|**BFMT: Enhancing Search Capabilities of Tree Sampler via Bootstrap Flow-Map Tree**|Binglin Ji et.al.|[2607.02915](https://arxiv.org/abs/2607.02915)|null|null|
+|**2026-07-03**|**Oyster-II: Reinforcement Learning for Constructive Safety Alignment in Large Language Models**|Jiyang Guan et.al.|[2607.02914](https://arxiv.org/abs/2607.02914)|null|null|
+|**2026-07-03**|**CoACT: Action-Preserving Observation Compression for Coding Agents**|Haorui Chen et.al.|[2607.02911](https://arxiv.org/abs/2607.02911)|null|null|
+|**2026-07-03**|**Learning Taxonomic Trees with Hierarchical Representation Regularization for Large Multimodal Models**|Hulingxiao He et.al.|[2607.02909](https://arxiv.org/abs/2607.02909)|**[link](https://github.com/PKU-ICST-MIPL/HiR2_ICML2026)**|null|
+|**2026-07-03**|**Holo-Captioning: Toward the Text Equivalent of 3D Scenes**|Kun-Yu Lin et.al.|[2607.02908](https://arxiv.org/abs/2607.02908)|null|null|
+|**2026-07-03**|**ProLaViT: Learning Progressive Latent Visual Thoughts in Structured Latent Space**|Peiming Li et.al.|[2607.02907](https://arxiv.org/abs/2607.02907)|null|null|
+|**2026-07-03**|**TIER: Trajectory-Invariant Explanation Regularization for Membership Privacy**|Varun Sharma et.al.|[2607.02903](https://arxiv.org/abs/2607.02903)|null|null|
+|**2026-07-03**|**PPE-Bench: A Benchmark for Evaluating MLLM Unlearning under Private-Public Entanglement**|Xianren Zhang et.al.|[2607.02897](https://arxiv.org/abs/2607.02897)|null|null|
+|**2026-07-03**|**Variable Bit-width Quantization: Learning Per-Group Precision for "Bigger-but-Smaller" Language Models**|Hamish Ogilvy et.al.|[2607.02893](https://arxiv.org/abs/2607.02893)|null|null|
+|**2026-07-03**|**SPLIT: Training-Free AI-Generated and Partially Edited Video Detection via Spatial Patch-Level Incoherence and Temporal Roughness**|Jongyeop Hyun et.al.|[2607.02886](https://arxiv.org/abs/2607.02886)|**[link](https://github.com/mldljyh/SPLIT)**|null|
+|**2026-07-03**|**Where do LLMs Fall Short in CBT-Guided Affective Reasoning?**|Vaishnavi Sinha et.al.|[2607.02885](https://arxiv.org/abs/2607.02885)|null|null|
+|**2026-07-03**|**Diagnosis-Driven Automatic Repair for Agentic Workflow via Symbolic Inference**|Xuyan Ma et.al.|[2607.02882](https://arxiv.org/abs/2607.02882)|null|null|
+|**2026-07-03**|**PraMem: Practice-derived Experiential Memory for Long-horizon Behavior Prediction**|Zhuoqun Li et.al.|[2607.02881](https://arxiv.org/abs/2607.02881)|**[link](https://github.com/icip-cas/PraMem)**|null|
+|**2026-07-03**|**MedCalc-Pro: Solving Complex Medical Calculations with LLM Agents**|Siran Zhao et.al.|[2607.02879](https://arxiv.org/abs/2607.02879)|null|null|
+|**2026-07-03**|**Determinants and Limits of LLM Security-Tool Orchestration: A Study with HexStrike-AI**|Romain Gerard et.al.|[2607.02873](https://arxiv.org/abs/2607.02873)|null|null|
+|**2026-07-03**|**Second-harmonic generation from an optically levitated KTP nanocrystal in vacuum**|Yuanbin Jin et.al.|[2607.02871](https://arxiv.org/abs/2607.02871)|null|null|
+|**2026-07-03**|**Reward Granularity in RLVR: Comparing Process and Outcome Reward Structures for Mathematical Reasoning in Small Language Models**|Anagha Radhakrishna Palandye et.al.|[2607.02869](https://arxiv.org/abs/2607.02869)|null|null|
+|**2026-07-03**|**DREAMSTEER: Latent World Models Can Steer VLA Policies During Deployment Without Any Finetuning**|Hanchen Cui et.al.|[2607.02865](https://arxiv.org/abs/2607.02865)|null|null|
+|**2026-07-03**|**MOSAIC: Knowledge-Guided CLI Command Composition Attack in LLM Coding Agents**|Jiangrong Wu et.al.|[2607.02857](https://arxiv.org/abs/2607.02857)|null|null|
+|**2026-07-03**|**EvoOtter: Evolutionary Reproduction Test Generator**|Toufique Ahmed et.al.|[2607.02854](https://arxiv.org/abs/2607.02854)|null|null|
+|**2026-07-03**|**Prior Bias in Vision Language Models on UML Diagram Interpretation**|Zaiyu Cheng et.al.|[2607.02853](https://arxiv.org/abs/2607.02853)|null|null|
+|**2026-07-03**|**Object-Centric Environment Modeling for Agentic Tasks**|Yiyang Li et.al.|[2607.02846](https://arxiv.org/abs/2607.02846)|null|null|
+|**2026-07-03**|**CLEAR: Closed-Loop Reinforcement Learning at Scale for End-to-End Autonomous Driving**|Yunxiao Shi et.al.|[2607.02841](https://arxiv.org/abs/2607.02841)|null|null|
+|**2026-07-03**|**Revisiting the dynamics of the Prometheus-Pandora system**|Demétrio Tadeu Ceccatto et.al.|[2607.02839](https://arxiv.org/abs/2607.02839)|null|null|
+|**2026-07-03**|**Geometry-Consistent Discretization of Local Correlation Equations for the Radon Transform in Clinical CT**|Xuanqing Mou et.al.|[2607.02837](https://arxiv.org/abs/2607.02837)|null|null|
 |**2026-07-02**|**JavaVulBench: A Java Vulnerability Benchmark with Realistic Splits, a Unified Multi-Backend Harness, and a Leakage-Aware Evaluation Mode**|Norbert Sandor Szolnoki et.al.|[2607.02825](https://arxiv.org/abs/2607.02825)|null|null|
 |**2026-07-02**|**Vision Token Manipulation Attacks on Cloud-Edge Inference of Large Vision-Language Models**|Zikai Zhang et.al.|[2607.02819](https://arxiv.org/abs/2607.02819)|null|null|
 |**2026-07-02**|**SovereignNegotiation-Bench: Evaluating User-Owned Personal Agents In Delegated Bargaining Under Privacy, Consent, Evidence, And Institutional Pressure**|Dylan Zongmin Liu et.al.|[2607.02814](https://arxiv.org/abs/2607.02814)|null|null|
@@ -111214,6 +111822,7 @@ layout: default
 |**2026-06-01**|**Measurement-Budget Allocation in Quantum Learning with Finite-Shot Generalization Guarantees**|Ferhat Ozgur Catak et.al.|[2608.24891](https://arxiv.org/abs/2608.24891)|null|null|
 |**2026-05-16**|**Reliable LLM-Powered Decision Engines for Large-Scale Supply Chain Operations: Architecture, Safety, and Performance Guarantees**|Nirmal Kumar Jingar et.al.|[2608.24889](https://arxiv.org/abs/2608.24889)|null|null|
 |**2026-06-12**|**ESQ-Bench: A Multi-Tier Enterprise Oracle Benchmark for Evaluating NL2SQL Dialect Generalization and Silent Semantic Divergence**|Sanjay Mishra et.al.|[2608.23569](https://arxiv.org/abs/2608.23569)|null|null|
+|**2026-07-03**|**SchemaRouter: Field-Aware Tool Routing for Efficient Heterogeneous Agentic RAG**|Yong-eun Cho et.al.|[2608.21375](https://arxiv.org/abs/2608.21375)|**[link](https://github.com/JDeun/SchemaRouter_research)**|null|
 |**2026-06-30**|**Self-Reported AI Usage for Learning in Computer Science Education: Relationships with Goal Orientation and Academic Help-Seeking**|Piret Luik et.al.|[2608.21373](https://arxiv.org/abs/2608.21373)|null|null|
 |**2026-06-24**|**Scalable Enumeration of Pareto-optimal Polymers for Computing Equilibrium Concentrations**|Archit Patil et.al.|[2608.21370](https://arxiv.org/abs/2608.21370)|null|null|
 |**2026-06-21**|**Wazobia Eval: A Benchmark for Nigerian Pidgin Emotion Understanding, Sarcasm Detection, and Cultural Reasoning**|Stephanie Okoye et.al.|[2608.21369](https://arxiv.org/abs/2608.21369)|**[link](https://github.com/steffokoye/wazobia-eval)**|null|
@@ -111513,6 +112122,29 @@ layout: default
 |**2026-07-01**|**CHARLIE: An On-Premise Multi-Agent Retrieval-Augmented Generation System for Evidential Reasoning in Forensic Science**|Leandro D. Carneiro et.al.|[2607.05428](https://arxiv.org/abs/2607.05428)|null|null|
 |**2026-06-08**|**CCBENCH: Assessing LLM Cultural Competence via Implicitly Signaled Norms using Health Queries**|Vasudha Varadarajan et.al.|[2607.05405](https://arxiv.org/abs/2607.05405)|null|null|
 |**2026-06-08**|**AI tools in Arab University English classrooms: Looking back and forward**|Mohammed Q. Shormani et.al.|[2607.05403](https://arxiv.org/abs/2607.05403)|null|null|
+|**2026-07-03**|**CoACT: Action-Preserving Observation Compression for Coding Agents**|Haorui Chen et.al.|[2607.02911](https://arxiv.org/abs/2607.02911)|null|null|
+|**2026-07-03**|**ProLaViT: Learning Progressive Latent Visual Thoughts in Structured Latent Space**|Peiming Li et.al.|[2607.02907](https://arxiv.org/abs/2607.02907)|null|null|
+|**2026-07-03**|**Speaker-Aware Temporal Aggregation Strategies on Segment Representations for Depression Detection in Dyadic Interaction: A Benchmark Study**|Anisha Pattanayak et.al.|[2607.02904](https://arxiv.org/abs/2607.02904)|null|null|
+|**2026-07-03**|**TIER: Trajectory-Invariant Explanation Regularization for Membership Privacy**|Varun Sharma et.al.|[2607.02903](https://arxiv.org/abs/2607.02903)|null|null|
+|**2026-07-03**|**Demonstration and Design of Uni-Directional and Ultra-Low Threshold Hybrid Quantum Dot III-V/Si Micro-Ring Laser**|Xucheng Yang et.al.|[2607.02902](https://arxiv.org/abs/2607.02902)|null|null|
+|**2026-07-03**|**PPE-Bench: A Benchmark for Evaluating MLLM Unlearning under Private-Public Entanglement**|Xianren Zhang et.al.|[2607.02897](https://arxiv.org/abs/2607.02897)|null|null|
+|**2026-07-03**|**Digital Quantum Simulation of Nonequilibrium Dynamics in the Schwinger Model under a Strong External Electric Field**|Haobin Chen et.al.|[2607.02894](https://arxiv.org/abs/2607.02894)|null|null|
+|**2026-07-03**|**Variable Bit-width Quantization: Learning Per-Group Precision for "Bigger-but-Smaller" Language Models**|Hamish Ogilvy et.al.|[2607.02893](https://arxiv.org/abs/2607.02893)|null|null|
+|**2026-07-03**|**Direct Evidence for Outflow Driven by Wolf-Rayet Stars in the Nearby Galaxy PGC44685**|Qian Huang et.al.|[2607.02890](https://arxiv.org/abs/2607.02890)|null|null|
+|**2026-07-03**|**SPLIT: Training-Free AI-Generated and Partially Edited Video Detection via Spatial Patch-Level Incoherence and Temporal Roughness**|Jongyeop Hyun et.al.|[2607.02886](https://arxiv.org/abs/2607.02886)|**[link](https://github.com/mldljyh/SPLIT)**|null|
+|**2026-07-03**|**Where do LLMs Fall Short in CBT-Guided Affective Reasoning?**|Vaishnavi Sinha et.al.|[2607.02885](https://arxiv.org/abs/2607.02885)|null|null|
+|**2026-07-03**|**Continuous-Time Gaussian Belief Trees for Motion Planning**|Rayan Mazouz et.al.|[2607.02884](https://arxiv.org/abs/2607.02884)|null|null|
+|**2026-07-03**|**Diagnosis-Driven Automatic Repair for Agentic Workflow via Symbolic Inference**|Xuyan Ma et.al.|[2607.02882](https://arxiv.org/abs/2607.02882)|null|null|
+|**2026-07-03**|**A Geometric Local Parameterization Method for Generalized Hele-Shaw Free Boundary Problems with Source Terms**|Zengyan Zhang et.al.|[2607.02880](https://arxiv.org/abs/2607.02880)|null|null|
+|**2026-07-03**|**Cramér-Rao Bound Optimization for Massive MIMO DFRC Systems with 1-Bit DACs and ADCs**|Chenfei Huang et.al.|[2607.02878](https://arxiv.org/abs/2607.02878)|null|null|
+|**2026-07-03**|**Determinants and Limits of LLM Security-Tool Orchestration: A Study with HexStrike-AI**|Romain Gerard et.al.|[2607.02873](https://arxiv.org/abs/2607.02873)|null|null|
+|**2026-07-03**|**Reward Granularity in RLVR: Comparing Process and Outcome Reward Structures for Mathematical Reasoning in Small Language Models**|Anagha Radhakrishna Palandye et.al.|[2607.02869](https://arxiv.org/abs/2607.02869)|null|null|
+|**2026-07-03**|**Cancelable Biometric Template Protection Based on Multi-Instance Fusion: A Contralateral Iris Approach**|Jittarin Chaivong et.al.|[2607.02860](https://arxiv.org/abs/2607.02860)|null|null|
+|**2026-07-03**|**EvoOtter: Evolutionary Reproduction Test Generator**|Toufique Ahmed et.al.|[2607.02854](https://arxiv.org/abs/2607.02854)|null|null|
+|**2026-07-03**|**ShannonProver: Towards Automating Formal Cryptographic Proofs**|Yiping Ma et.al.|[2607.02847](https://arxiv.org/abs/2607.02847)|null|null|
+|**2026-07-03**|**Object-Centric Environment Modeling for Agentic Tasks**|Yiyang Li et.al.|[2607.02846](https://arxiv.org/abs/2607.02846)|null|null|
+|**2026-07-03**|**CLEAR: Closed-Loop Reinforcement Learning at Scale for End-to-End Autonomous Driving**|Yunxiao Shi et.al.|[2607.02841](https://arxiv.org/abs/2607.02841)|null|null|
+|**2026-07-03**|**A Tractable Continuous-Time Model for Designing Interventions for Time-Inconsistent Agents**|Yasunori Akagi et.al.|[2607.02835](https://arxiv.org/abs/2607.02835)|null|null|
 |**2026-07-02**|**A finite Guinand-Weil dictionary and archimedean tail order for the truncated Weil quadratic form**|Akiva Groskin et.al.|[2607.02828](https://arxiv.org/abs/2607.02828)|**[link](https://github.com/akivag613/connes-cvs-)**|null|
 |**2026-07-02**|**Metallic Ultrasound Waveguides as a Distributed Tactile Sensing Platform**|Alexandros Rosakis et.al.|[2607.02827](https://arxiv.org/abs/2607.02827)|null|null|
 |**2026-07-02**|**Enhancing a high resolution data-driven weather prediction model with surface descriptors**|Åsmund Bakketun et.al.|[2607.02824](https://arxiv.org/abs/2607.02824)|null|null|
@@ -126960,6 +127592,7 @@ layout: default
 |**2026-06-11**|**Revisiting the Rules-versus-Discretion Debate: Forecasting Evidence from the Bank of England, 1870-1913**|Xi Chen et.al.|[2609.10544](https://arxiv.org/abs/2609.10544)|null|null|
 |**2026-06-22**|**Companion AI and Ethical Design: Learning from System Failures and User Desires**|Alicia Vidler et.al.|[2609.05432](https://arxiv.org/abs/2609.05432)|null|null|
 |**2026-06-19**|**Self-replicating seedbox servers using programmable money**|Matei Dogariu et.al.|[2609.05431](https://arxiv.org/abs/2609.05431)|null|null|
+|**2026-07-02**|**Large Language Models for Fuzz Testing in Microservices: A Systematic Literature Review**|Ying Song et.al.|[2609.04219](https://arxiv.org/abs/2609.04219)|null|null|
 |**2026-06-25**|**At Equal Inference Cost, Multi-Agent Structure Does Not Beat a Single Frozen Agent**|David Dylan et.al.|[2609.04217](https://arxiv.org/abs/2609.04217)|null|null|
 |**2026-05-18**|**Auditing Bias and Safety in Voice AI Customer Care**|Vignesh Ethiraj et.al.|[2609.04206](https://arxiv.org/abs/2609.04206)|null|null|
 |**2026-07-01**|**Counterexamples as Feedback for Agent Self-Correction**|Sidhesh Badrinarayan et.al.|[2609.02892](https://arxiv.org/abs/2609.02892)|null|null|
@@ -126993,6 +127626,7 @@ layout: default
 |**2026-06-02**|**Position: Certified Correctness in Neural Constraint Reasoning Requires Symbolic Integration**|Shufeng Kong et.al.|[2608.14569](https://arxiv.org/abs/2608.14569)|null|null|
 |**2026-05-25**|**Agentic Kernel Optimization: Generating State-of-the-Art GPU Kernels Without Hand-Written CUDA**|Mao Luo et.al.|[2608.14560](https://arxiv.org/abs/2608.14560)|null|null|
 |**2026-05-21**|**When to Communicate: Belief Distributions and KL Divergence for Principled Gating in Multi-Agent RL**|Teoman Kaman et.al.|[2608.14559](https://arxiv.org/abs/2608.14559)|null|null|
+|**2026-07-02**|**Not All Tokens Are Equal: Inflation-Aware Routing for Agentic LLM Systems**|Heming Fu et.al.|[2608.13571](https://arxiv.org/abs/2608.13571)|null|null|
 |**2026-06-29**|**Does a Language Server Save Tokens for Coding Agents? A Measurement Methodology and Preliminary Study**|Pengcheng Xu et.al.|[2608.13568](https://arxiv.org/abs/2608.13568)|**[link](https://github.com/Poytr1/lsp-vs-grep-token-study)**|null|
 |**2026-06-26**|**Don't Claim Benchmark-Oriented Optimization Improves General Coding Capability -- Diverse Evaluation Is Required**|Egor Shibaev et.al.|[2608.13566](https://arxiv.org/abs/2608.13566)|null|null|
 |**2026-06-08**|**How to Dogfood Your AI Chat Agent: A Three-Layer Evaluation Framework with Goal-Directed NPC Simulation**|Alexandre Cristovão Maiorano et.al.|[2608.09939](https://arxiv.org/abs/2608.09939)|null|null|
@@ -127032,6 +127666,7 @@ layout: default
 |**2026-05-29**|**SF-AMS: Strategic Forgetting for Structured Memory in LLM Agent**|Ning Yang et.al.|[2607.22562](https://arxiv.org/abs/2607.22562)|null|null|
 |**2026-05-19**|**DeepLens Diagnosis Agent: Agentic Workflow Design Lets a Small Reasoning Model Compete with Frontier LLMs**|Mahmood Bayeshi et.al.|[2607.22555](https://arxiv.org/abs/2607.22555)|null|null|
 |**2026-05-23**|**Procedural Knowledge Is Not Low-Rank: Why LoRA Fails to Internalize Multi-Step Procedures**|Simon Dennis et.al.|[2607.21612](https://arxiv.org/abs/2607.21612)|null|null|
+|**2026-07-02**|**HERMES: Heterogeneous Edge-Relational Multi-Head Embedded SSM Attention for Traffic Conflict Prediction at Signalized Intersections**|Md Monzurul Islam et.al.|[2607.20505](https://arxiv.org/abs/2607.20505)|null|null|
 |**2026-06-20**|**MKEvolve: A Modular Multi-Agent Framework for Kernel Code Generation**|Jason Yoo et.al.|[2607.20501](https://arxiv.org/abs/2607.20501)|null|null|
 |**2026-06-18**|**ExecuGraph: A Multi-Agent, Execution-Grounded Framework for Reliable Backend Code Synthesis with Large Language Models**|Sai Deekshith Lekkala et.al.|[2607.20499](https://arxiv.org/abs/2607.20499)|null|null|
 |**2026-06-16**|**AISE-Bench: A Full-Cycle Curated Benchmark for Information Seeking on Academic Knowledge Graphs**|Fanjin Zhang et.al.|[2607.20498](https://arxiv.org/abs/2607.20498)|null|null|
@@ -127046,16 +127681,61 @@ layout: default
 |**2026-06-26**|**CIGPO: Contextual Information-Gain Policy Optimization for Multi-Turn Evidence-Reading LLM Agents**|Hao Dou et.al.|[2607.16244](https://arxiv.org/abs/2607.16244)|null|null|
 |**2026-05-15**|**Accurate and Efficient Long-Term Memory for LLM Agents**|Zicheng Zhao et.al.|[2607.16211](https://arxiv.org/abs/2607.16211)|null|null|
 |**2026-06-11**|**AgentSociety 2: An Integrated Research Environment for Executable Social Science**|Jinghua Piao et.al.|[2607.11895](https://arxiv.org/abs/2607.11895)|null|null|
+|**2026-07-02**|**A Dynamic Scene Interaction Reasoning Framework for Scene-level Lane-Change Intention and Trajectory Prediction of Multiple Interacting Vehicles**|Joshua Kofi Asamoah et.al.|[2607.09740](https://arxiv.org/abs/2607.09740)|null|null|
 |**2026-06-24**|**Feedback-Coupled Memory Systems in Continuous Time**|Stefano Grassi et.al.|[2607.09714](https://arxiv.org/abs/2607.09714)|null|null|
 |**2026-06-24**|**Closed-Loop Control with Rule-Aligned Small Language Models and Multi-Agent Self-Correction**|Yuchen Wang et.al.|[2607.09713](https://arxiv.org/abs/2607.09713)|null|null|
 |**2026-06-19**|**What Context Does a Coding Agent Actually Need to Act?**|Brian Sam-Bodden et.al.|[2607.09691](https://arxiv.org/abs/2607.09691)|null|null|
 |**2026-06-15**|**Transfer Learning Across Policy Regimes in Adaptive Multi-Agent Systems**|Roberto Garrone et.al.|[2607.09685](https://arxiv.org/abs/2607.09685)|null|null|
 |**2026-06-12**|**Faithful, Not Corrective: Model Capability Governs Message-Format Effects in Multi-Hop Agent Relays**|Sicheng Zeng et.al.|[2607.09678](https://arxiv.org/abs/2607.09678)|null|null|
 |**2026-07-01**|**CHARLIE: An On-Premise Multi-Agent Retrieval-Augmented Generation System for Evidential Reasoning in Forensic Science**|Leandro D. Carneiro et.al.|[2607.05428](https://arxiv.org/abs/2607.05428)|null|null|
+|**2026-07-02**|**Session-Level Optimization for Large-Scale Retrieval using REINFORCE with Multi-Step Off-Policy Correction**|Artem Matveev et.al.|[2607.02818](https://arxiv.org/abs/2607.02818)|null|null|
+|**2026-07-02**|**SovereignNegotiation-Bench: Evaluating User-Owned Personal Agents In Delegated Bargaining Under Privacy, Consent, Evidence, And Institutional Pressure**|Dylan Zongmin Liu et.al.|[2607.02814](https://arxiv.org/abs/2607.02814)|null|null|
+|**2026-07-02**|**SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery**|Yuvraj Virk et.al.|[2607.02807](https://arxiv.org/abs/2607.02807)|null|null|
+|**2026-07-02**|**Assessing Rule Adherence of LLM Adjudicators in Call of Cthulhu TRPG**|Weiying Chen et.al.|[2607.02802](https://arxiv.org/abs/2607.02802)|**[link](https://github.com/answerrtx/CoC-Seduce)**|null|
+|**2026-07-02**|**Two-way coupling in active suspensions suppresses mobility-selective accumulation and induces non-monotonic flow stabilization**|Ziyue Yu et.al.|[2607.02745](https://arxiv.org/abs/2607.02745)|null|null|
+|**2026-07-02**|**Evaluating Large Language Models for Decision-Making in Agent-Based Urban Mobility Simulations**|Bruno Cascaes Alves et.al.|[2607.02716](https://arxiv.org/abs/2607.02716)|null|null|
+|**2026-07-02**|**LLMoxie: Exploring Agentic AI for Scientific Software Development**|Landung Setiawan et.al.|[2607.02703](https://arxiv.org/abs/2607.02703)|null|null|
+|**2026-07-02**|**Seed-applied biocontrol: towards a new generation of protective strategies**|Tracy Francois et.al.|[2607.02621](https://arxiv.org/abs/2607.02621)|null|null|
 |**2026-07-01**|**ChainSWE: Benchmarking Coding Agents on Multi-Bug Software Maintenance**|Qirui Jin et.al.|[2607.02606](https://arxiv.org/abs/2607.02606)|null|null|
 |**2026-07-01**|**A Survey of LLM-Driven Penetration Testing: Taxonomy, Co-Evolution, and Open Challenges**|Zheyuan He et.al.|[2607.02605](https://arxiv.org/abs/2607.02605)|null|null|
 |**2026-07-01**|**Homer: Understanding Long-form Videos with Hierarchical Memory and Agentic Reasoning**|Yixin Ji et.al.|[2607.02588](https://arxiv.org/abs/2607.02588)|null|null|
 |**2026-06-16**|**Centralized PPO-Based DRL for Multi-UAV-BS Positioning and Trajectory Optimization in Disaster Response Networks**|Azim Akhtarshenas et.al.|[2607.02533](https://arxiv.org/abs/2607.02533)|**[link](https://github.com/aakhtarshenas/centralized-ppo-multi-uav-bs)**|null|
+|**2026-07-02**|**What LLM Agents Say When No One Is Watching: Social Structure and Latent Objective Emergence in Multi-Agent Debates**|Arman Ghaffarizadeh et.al.|[2607.02507](https://arxiv.org/abs/2607.02507)|null|null|
+|**2026-07-02**|**Adoption and Ecosystem Health: A Longitudinal Analysis of Open-Source Multi-Agent Frameworks**|Xi Zhang et.al.|[2607.02453](https://arxiv.org/abs/2607.02453)|null|null|
+|**2026-07-02**|**AgentsCAD: Automated Design for Manufacturing of FDM Parts via Multi-Agent LLM Reasoning and Geometric Feature Recognition**|Emmanuel George et.al.|[2607.02448](https://arxiv.org/abs/2607.02448)|null|null|
+|**2026-07-02**|**QFedAgent: Quantum-Enhanced Personalized Federated Learning for Multi-Agent Activity Recognition**|Quoc Bao Phan et.al.|[2607.02426](https://arxiv.org/abs/2607.02426)|null|null|
+|**2026-07-02**|**Consensus-Breaking Global Hopf Bifurcation in Memory-Based Multi-Agent Systems**|Casey Maikalani Crane et.al.|[2607.02388](https://arxiv.org/abs/2607.02388)|null|null|
+|**2026-07-02**|**HULAT2 at MER-TRANS 2026: Governed Multi-Agent Simplification for Spanish Easy-to-Read Generation**|Lourdes Moreno et.al.|[2607.02381](https://arxiv.org/abs/2607.02381)|null|null|
+|**2026-07-02**|**Hardware-Enforced Semantic Coordination for Safety-Critical Real-Time Autonomous Systems**|Uwe M. Borghoff et.al.|[2607.02376](https://arxiv.org/abs/2607.02376)|null|null|
+|**2026-07-02**|**World Wide Models: Literary Tools for Cultural AI**|Nina Begus et.al.|[2607.02369](https://arxiv.org/abs/2607.02369)|null|null|
+|**2026-07-02**|**Analyses on Christoph Clavius' Reports of Total Solar Eclipses in 1560 and 1567: Key References for the Centennial Variations of the Earth's Rotation Speed and the Solar Radius**|Hisashi Hayakawa et.al.|[2607.02347](https://arxiv.org/abs/2607.02347)|null|null|
+|**2026-07-02**|**Securing People and their Machines Against Major Faults**|Ohad Eitan et.al.|[2607.02304](https://arxiv.org/abs/2607.02304)|null|null|
+|**2026-07-02**|**Copewell: A Multi-Agent Swarm Architecture for Equitable Mental Wellness Support**|Seren Yenikent et.al.|[2607.02245](https://arxiv.org/abs/2607.02245)|null|null|
+|**2026-07-02**|**Criticality-Based Guard Rail Validation for AI Agent Decisions in Autonomous Telecom Networks**|Ravi Kant Sharma et.al.|[2607.02210](https://arxiv.org/abs/2607.02210)|null|null|
+|**2026-07-02**|**Reference-Governed Distributed Safe Gradient Flow for Safe Optimal Output Agreement of Multi-Agent Systems**|Zhanglin Shangguan et.al.|[2607.02192](https://arxiv.org/abs/2607.02192)|null|null|
+|**2026-07-02**|**UA-ChatDev: Uncertainty-Aware Multi-Agent Collaboration for Reliable Software Development**|Temitayo Olamilekan Ogunsusi et.al.|[2607.02186](https://arxiv.org/abs/2607.02186)|null|null|
+|**2026-07-02**|**Choreographing the Way of Water: A Computational Framework for Aquatic Robotic Art**|Aswin Ramachandran et.al.|[2607.02174](https://arxiv.org/abs/2607.02174)|null|null|
+|**2026-07-02**|**Theory of collective learning in populations of adaptive agents**|Gerhard Jung et.al.|[2607.02171](https://arxiv.org/abs/2607.02171)|null|null|
+|**2026-07-02**|**Taxing Artificial Intelligence**|Juliette Faivre et.al.|[2607.02144](https://arxiv.org/abs/2607.02144)|null|null|
+|**2026-07-02**|**Traceable Fault Diagnosis for Battery Energy Storage Systems via Retrieval-Augmented Multi-Agent O&M Assistant**|Jiangdi Ru et.al.|[2607.01992](https://arxiv.org/abs/2607.01992)|null|null|
+|**2026-07-02**|**Atomic Task Graph: A Unified Framework for Agentic Planning and Execution**|Yue Zhang et.al.|[2607.01942](https://arxiv.org/abs/2607.01942)|null|null|
+|**2026-07-02**|**CausalSteward: An Agentic Divide-Conquer-Combine Copilot for Causal Discovery**|Nicholas Tagliapietra et.al.|[2607.01936](https://arxiv.org/abs/2607.01936)|null|null|
+|**2026-07-02**|**Quantifying angular momentum of coherently driven circular phonons**|Roman Mankowsky et.al.|[2607.01841](https://arxiv.org/abs/2607.01841)|null|null|
+|**2026-07-02**|**C2E: Boosting Ego-Only 3D Object Detection via Multi-Teacher Contrastive Knowledge Distillation**|Jinlong Wang et.al.|[2607.01827](https://arxiv.org/abs/2607.01827)|null|null|
+|**2026-07-02**|**Congestion-Based Slot Pricing in a Railway Auction Game**|Bill Roungas et.al.|[2607.01822](https://arxiv.org/abs/2607.01822)|null|null|
+|**2026-07-02**|**MMBench-Live: A Continuously Evolving Benchmark for Multimodal Models**|Yuanzhi Liu et.al.|[2607.01813](https://arxiv.org/abs/2607.01813)|**[link](https://github.com/PRIS-CV/MMBench-Live)**|null|
+|**2026-07-02**|**Safety Testing LLM Agents at Scale: From Risk Discovery to Evidence-Grounded Verification**|Yunhao Feng et.al.|[2607.01793](https://arxiv.org/abs/2607.01793)|**[link](https://github.com/Yunhao-Feng/Vera)**|null|
+|**2026-07-02**|**KRCA: An Efficient Root Cause Analysis System in Hyper-scale Microservice Systems via Agentic AI**|Jiamin Jiang et.al.|[2607.01788](https://arxiv.org/abs/2607.01788)|null|null|
+|**2026-07-02**|**SimWorlds: A Multi-Agent System for Dynamic 3D Scene Creation**|Chunjiang Liu et.al.|[2607.01766](https://arxiv.org/abs/2607.01766)|null|null|
+|**2026-07-02**|**A Dynamic Phasor Framework for Analysis of Subsynchronous Oscillations in Multi-Machine Systems with IBRs and Large Loads**|Fiaz Hossain et.al.|[2607.01688](https://arxiv.org/abs/2607.01688)|null|null|
+|**2026-07-02**|**VeriChat: An Agentic Conversational AI Assistant for Hardware Security Verification**|Dipayan Saha et.al.|[2607.01668](https://arxiv.org/abs/2607.01668)|null|null|
+|**2026-07-02**|**Diverse Evidence, Better Forecasts: Multi-Agent Deliberation Under Information Asymmetry**|Yuante Li et.al.|[2607.01661](https://arxiv.org/abs/2607.01661)|null|null|
+|**2026-07-02**|**When Agents Do Not Stop: Uncovering Infinite Agentic Loops in LLM Agents**|Xinyi Hou et.al.|[2607.01641](https://arxiv.org/abs/2607.01641)|null|null|
+|**2026-07-02**|**AgentFlow: Building Agent Dependency Graphs for Static Analysis of Agent Programs**|Shenao Wang et.al.|[2607.01640](https://arxiv.org/abs/2607.01640)|null|null|
+|**2026-07-02**|**BOUNDARY_SYNC: Measuring Communication-Induced Representational Coupling in Multi-Agent LLM Systems**|Zewen Liu et.al.|[2607.01600](https://arxiv.org/abs/2607.01600)|null|null|
+|**2026-07-02**|**A Single Patch Is Not Enough: Deterministic Fusion of Repair Candidates**|Boyang Yang et.al.|[2607.01597](https://arxiv.org/abs/2607.01597)|null|null|
+|**2026-07-02**|**OrchestrXR: A Multi-Agent System for Idea-to-Prototype XR Study Authoring**|Shuqi Liao et.al.|[2607.01588](https://arxiv.org/abs/2607.01588)|null|null|
+|**2026-07-02**|**MMAO: Mechanism and Stability Analysis of Metabolic Closed-Loop Metaheuristics**|Jinliang Xu et.al.|[2607.01551](https://arxiv.org/abs/2607.01551)|null|null|
 |**2026-07-01**|**MMAO-Cls: Metabolic Multi-Agent Optimization for Joint Feature Selection and Classifier Tuning**|Jinliang Xu et.al.|[2607.01539](https://arxiv.org/abs/2607.01539)|null|null|
 |**2026-07-01**|**Mean Field Reinforcement Learning: Theory and Algorithms for Mean Field Control**|René Carmona et.al.|[2607.01525](https://arxiv.org/abs/2607.01525)|null|null|
 |**2026-07-01**|**Multi-Head Recurrent Memory Agents**|Jiatong Li et.al.|[2607.01523](https://arxiv.org/abs/2607.01523)|null|null|
@@ -142379,6 +143059,7 @@ layout: default
 |**2026-06-05**|**Position: The Alignment Community is Unintentionally Building a Censor's Toolkit**|Sarah Ball et.al.|[2608.12346](https://arxiv.org/abs/2608.12346)|null|null|
 |**2026-06-02**|**Vision-Language Models are Fragile Multilingual Associators**|Ritabrata Chakraborty et.al.|[2608.12333](https://arxiv.org/abs/2608.12333)|null|null|
 |**2026-07-01**|**Navigation Alone Is Not Enough: Evaluating Explanatory Assistive UI Agents**|Santosh Patapati et.al.|[2608.09944](https://arxiv.org/abs/2608.09944)|null|null|
+|**2026-07-02**|**The Judge Knows When It Knows: Calibrated Abstention for LLM-Based A/B-Test Prediction**|Tyler Dooskin et.al.|[2608.07517](https://arxiv.org/abs/2608.07517)|null|null|
 |**2026-06-30**|**EMMR: Emotion-Mediated Multimodal Reasoning for Personality Assessment in Asynchronous Video Interviews**|Dongsheng Hu et.al.|[2608.07512](https://arxiv.org/abs/2608.07512)|null|null|
 |**2026-06-29**|**World Simulator: Queer Erotica and the Absurdity of AI Video Models That Promise the World**|Adam Cole et.al.|[2608.07510](https://arxiv.org/abs/2608.07510)|null|null|
 |**2026-06-24**|**What We Risk Losing When Creating Gets Easy: Friction, Judgment, and Critical Reflective Practice with Generative AI in Creative Work**|Shehryar Saharan et.al.|[2608.07506](https://arxiv.org/abs/2608.07506)|null|null|
@@ -142424,6 +143105,7 @@ layout: default
 |**2026-06-01**|**Adversarial Style Optimization: Enhancing VLM Jailbreaks by GRPO-based Stylistic Triggers Optimization**|Bingjun Luo et.al.|[2607.21619](https://arxiv.org/abs/2607.21619)|**[link](https://github.com/bingjunluo/ASO)**|null|
 |**2026-05-29**|**Do VLMs Read or Rewrite? On Transcription Faithfulness in Vision-Language Models**|Gwang Gook Lee et.al.|[2607.21617](https://arxiv.org/abs/2607.21617)|null|null|
 |**2026-05-22**|**A Systematic Survey on Image Description Techniques for STEM Domains**|Marco Cardia et.al.|[2607.21611](https://arxiv.org/abs/2607.21611)|null|null|
+|**2026-07-02**|**HERMES: Heterogeneous Edge-Relational Multi-Head Embedded SSM Attention for Traffic Conflict Prediction at Signalized Intersections**|Md Monzurul Islam et.al.|[2607.20505](https://arxiv.org/abs/2607.20505)|null|null|
 |**2026-06-12**|**Attention-based Experience Replay Framework for Continual Learning of Agnostic Time Series Forecasting Models**|Quentin Besnard et.al.|[2607.20493](https://arxiv.org/abs/2607.20493)|null|null|
 |**2026-05-30**|**PersonaTrail: Benchmarking Personalized Web Agents through Browsing Trails**|Seungbin Yang et.al.|[2607.20482](https://arxiv.org/abs/2607.20482)|null|null|
 |**2026-05-16**|**Marking the Wrong Symptoms: Evaluating LLM Watermarks in Medical Texts**|Melanie Rieff et.al.|[2607.20462](https://arxiv.org/abs/2607.20462)|null|null|
@@ -142440,6 +143122,8 @@ layout: default
 |**2026-06-19**|**CARPRT: Class-Aware Zero-Shot Prompt Reweighting for Black-Box Vision-Language Models**|Ruijiang Dong et.al.|[2607.14125](https://arxiv.org/abs/2607.14125)|**[link](https://github.com/tmlr-group/CARPRT)**|null|
 |**2026-06-29**|**SPINE: Bridging the Cyber-Physical Gap with Agentic AI**|Minkyu Ham et.al.|[2607.13049](https://arxiv.org/abs/2607.13049)|null|null|
 |**2026-06-11**|**A Safety-First Gateway Architecture for Trusted Public Health Resource Navigation**|Ben Torkian et.al.|[2607.13038](https://arxiv.org/abs/2607.13038)|null|null|
+|**2026-07-02**|**Saturation-Aware Robust Trajectory Optimization for Reusable Launch Vehicles via Differentiable Physics**|Liwei Chen et.al.|[2607.09736](https://arxiv.org/abs/2607.09736)|null|null|
+|**2026-07-02**|**The Individual-Targeting Assumption: A Systematic Review of Proactive Robots in Human Group Settings**|Tauhid Tanjim et.al.|[2607.09734](https://arxiv.org/abs/2607.09734)|null|null|
 |**2026-07-01**|**Multimodal EEG-IMU Fusion for Motor Assessment: Leveraging Task-Dependent Complementarity for Robustness**|Zhenan Yin et.al.|[2607.09730](https://arxiv.org/abs/2607.09730)|null|null|
 |**2026-06-29**|**Learning High-Level Decision Making with an Interaction-Aware Attention-Based Network in Autonomous Driving**|Marcelo Contreras et.al.|[2607.09725](https://arxiv.org/abs/2607.09725)|null|null|
 |**2026-06-25**|**RoboNav-Arm: Agentic AI-Driven Navigation and Obstacle Avoidance for Robotic Manipulator in Cluttered Environments**|Aachal Sharma et.al.|[2607.09716](https://arxiv.org/abs/2607.09716)|null|null|
@@ -142455,6 +143139,26 @@ layout: default
 |**2026-06-27**|**Procedural Volumetric Modeling of Plant Branching Structures for Finite Element Analysis**|Ajith Moola et.al.|[2607.05421](https://arxiv.org/abs/2607.05421)|null|null|
 |**2026-06-22**|**How Stable Is a PNT Resilience Score? Decision-Instability of Single-Number Resilience Ratings under Framework-Aligned Weighting**|Chakshu Baweja et.al.|[2607.05415](https://arxiv.org/abs/2607.05415)|null|null|
 |**2026-06-09**|**Life Cycle Assessment of Pre-training the Lucie 7B Open-Source Large Language Model on the Jean Zay Supercomputer**|Marc Léobet et.al.|[2607.05408](https://arxiv.org/abs/2607.05408)|null|null|
+|**2026-07-02**|**Metallic Ultrasound Waveguides as a Distributed Tactile Sensing Platform**|Alexandros Rosakis et.al.|[2607.02827](https://arxiv.org/abs/2607.02827)|null|null|
+|**2026-07-02**|**Vision Token Manipulation Attacks on Cloud-Edge Inference of Large Vision-Language Models**|Zikai Zhang et.al.|[2607.02819](https://arxiv.org/abs/2607.02819)|null|null|
+|**2026-07-02**|**Coupling loss and transmission in a multimode fiber-fed virtually imaged phased array (VIPA)**|Matthew C. H. Leung et.al.|[2607.02806](https://arxiv.org/abs/2607.02806)|null|null|
+|**2026-07-02**|**Assessing Rule Adherence of LLM Adjudicators in Call of Cthulhu TRPG**|Weiying Chen et.al.|[2607.02802](https://arxiv.org/abs/2607.02802)|**[link](https://github.com/answerrtx/CoC-Seduce)**|null|
+|**2026-07-02**|**RCOA Extension and Applications**|Ricardo Tapia et.al.|[2607.02797](https://arxiv.org/abs/2607.02797)|null|null|
+|**2026-07-02**|**Biomechanics-aware Multi-view Markerless Motion Capture of Dexterous Hand Movements**|Pouyan Firouzabadi et.al.|[2607.02796](https://arxiv.org/abs/2607.02796)|null|null|
+|**2026-07-02**|**Gemma 4 Technical Report**|Gemma Team et.al.|[2607.02770](https://arxiv.org/abs/2607.02770)|null|null|
+|**2026-07-02**|**MorphQuad: Morphable Quadrotor for Superhuman Maneuverability, Manipulation, and Resiliency**|Jose Diaz Peon Gonzalez Pacheco et.al.|[2607.02764](https://arxiv.org/abs/2607.02764)|null|null|
+|**2026-07-02**|**A Spiking Sequence Generator for Polar Trajectories on Neuromorphic Hardware**|William R. P. Nourse et.al.|[2607.02753](https://arxiv.org/abs/2607.02753)|null|null|
+|**2026-07-02**|**Online Modeling and Sequential Convex Programming for Lunar Landing Trajectory Optimization**|Zhenbo Wang et.al.|[2607.02750](https://arxiv.org/abs/2607.02750)|null|null|
+|**2026-07-02**|**Echoes of Unrest: A Multimodal NLP Framework for Early Warning of Fake News and Violence-Driven Mob Activity**|Md. Maruf Bangabashi et.al.|[2607.02734](https://arxiv.org/abs/2607.02734)|null|null|
+|**2026-07-02**|**Diagnosing Aerial-View Object Detectors with Foundational Image Generative Models**|Stanislav Panev et.al.|[2607.02718](https://arxiv.org/abs/2607.02718)|null|null|
+|**2026-07-02**|**VLRC: Vision-Language Reprojection Consistency as a scalable signal for better feed-forward 3D pretraining**|Marwane Hariat et.al.|[2607.02707](https://arxiv.org/abs/2607.02707)|null|null|
+|**2026-07-02**|**An Automated Multimodal Glaucoma Detection Framework Using ViT and a Stacking-Based Ensemble**|Ishrat Jahan et.al.|[2607.02692](https://arxiv.org/abs/2607.02692)|null|null|
+|**2026-07-02**|**K9-Bench: Evaluating Multimodal LLMs on Canine-Centric Videos**|Khush Attarde et.al.|[2607.02680](https://arxiv.org/abs/2607.02680)|null|null|
+|**2026-07-02**|**EmoteGPT: 3D Human Facial Expressions from Natural Language Descriptions**|Haoran Wang et.al.|[2607.02674](https://arxiv.org/abs/2607.02674)|null|null|
+|**2026-07-02**|**EVA-Client: A Unified Data Collection, Inference, and Deployment Framework for Embodied Policies on Real Robots**|Heqing Yang et.al.|[2607.02646](https://arxiv.org/abs/2607.02646)|null|null|
+|**2026-07-02**|**GigaWorld-1: A Roadmap to Build World Models for Robot Policy Evaluation**|GigaWorld Team et.al.|[2607.02642](https://arxiv.org/abs/2607.02642)|null|null|
+|**2026-07-02**|**CLABTOOLKIT: An Open-Source Toolkit for Routine Processing, Manipulation, and Visualization of Neuroimaging Data**|Yasser Alemán-Gómez et.al.|[2607.02638](https://arxiv.org/abs/2607.02638)|**[link](https://github.com/connectomicslab/clabtoolkit)**|null|
+|**2026-07-02**|**Metasurface embodied intelligence through electromagnetic world model**|Che Liu et.al.|[2607.02634](https://arxiv.org/abs/2607.02634)|null|null|
 |**2026-07-01**|**Latent Visual Cache for Video Reasoning**|Yongheng Zhang et.al.|[2607.02607](https://arxiv.org/abs/2607.02607)|null|null|
 |**2026-07-01**|**DynaWM: A Base-VLA-Guided World Foundation Model for Moving-Object Manipulation**|Chongkei Chang et.al.|[2607.02604](https://arxiv.org/abs/2607.02604)|null|null|
 |**2026-07-01**|**Token-level Response-visual Attention Guidance for Multimodal LLMs Knowledge Distillation**|Jaehyun Jang et.al.|[2607.02593](https://arxiv.org/abs/2607.02593)|null|null|
@@ -142475,7 +143179,125 @@ layout: default
 |**2026-06-24**|**iFLYTEK-Embodied-Omni Technical Report**|Yuan Zhang et.al.|[2607.02542](https://arxiv.org/abs/2607.02542)|null|null|
 |**2026-06-21**|**Physics-Informed Domain-Invariant Feature Learning with Autoencoder-Driven Gaussian Clustering for Robust Non-line-of-Sight Scenarios**|Nisha L. Raichur et.al.|[2607.02537](https://arxiv.org/abs/2607.02537)|null|null|
 |**2026-06-16**|**Centralized PPO-Based DRL for Multi-UAV-BS Positioning and Trajectory Optimization in Disaster Response Networks**|Azim Akhtarshenas et.al.|[2607.02533](https://arxiv.org/abs/2607.02533)|**[link](https://github.com/aakhtarshenas/centralized-ppo-multi-uav-bs)**|null|
+|**2026-07-02**|**Alignment Is All You Need For X-to-4D Generation**|Qiaowei Miao et.al.|[2607.02516](https://arxiv.org/abs/2607.02516)|null|null|
+|**2026-07-02**|**Reasoning LLM Improves Speaker Recognition in Long-form TV Dramas**|Yuxuan Li et.al.|[2607.02504](https://arxiv.org/abs/2607.02504)|null|null|
+|**2026-07-02**|**VT-WAM: Visual-Tactile World Action Model for Contact-Rich Manipulation**|Shuai Tian et.al.|[2607.02503](https://arxiv.org/abs/2607.02503)|null|null|
+|**2026-07-02**|**Embodied.cpp: A Portable Inference Runtime of Embodied AI Models on Heterogeneous Robots**|Ling Xu et.al.|[2607.02501](https://arxiv.org/abs/2607.02501)|**[link](https://github.com/SEU-PAISys/Embodied.cpp)**|null|
+|**2026-07-02**|**Seek to Segment: Active Perception for Panoramic Referring Segmentation**|Song Tang et.al.|[2607.02497](https://arxiv.org/abs/2607.02497)|null|null|
+|**2026-07-02**|**Controllable Sim Agents with Behavior Latents**|Juanwu Lu et.al.|[2607.02496](https://arxiv.org/abs/2607.02496)|null|null|
+|**2026-07-02**|**Towards Robustness against Typographic Attack with Training-free Concept Localization**|Bohan Liu et.al.|[2607.02494](https://arxiv.org/abs/2607.02494)|**[link](https://github.com/Liu-524/SamplingTAR)**|null|
+|**2026-07-02**|**Visually Grounded Self-Reflection for Vision-Language Models via Reinforcement Learning**|Liyan Tang et.al.|[2607.02490](https://arxiv.org/abs/2607.02490)|null|null|
+|**2026-07-02**|**Combating Textual Noise and Redundancy: Entropy-Aware Dense Visual Token Pruning**|Xuehui Wang et.al.|[2607.02484](https://arxiv.org/abs/2607.02484)|null|null|
+|**2026-07-02**|**QuadRocket: An Aerial Robotic Testbed for Adaptive Thrust-Vector Control of Rocket-Like Vehicles**|Pedro Santos et.al.|[2607.02474](https://arxiv.org/abs/2607.02474)|null|null|
+|**2026-07-02**|**Learning Agile Intruder Interception using Differentiable Quadrotor Dynamics**|Michael Anoruo et.al.|[2607.02472](https://arxiv.org/abs/2607.02472)|null|null|
+|**2026-07-02**|**Learning to Move Before Learning to Do: Task-Agnostic pretraining for VLAs**|Junhao Shi et.al.|[2607.02466](https://arxiv.org/abs/2607.02466)|null|null|
+|**2026-07-02**|**AgentsCAD: Automated Design for Manufacturing of FDM Parts via Multi-Agent LLM Reasoning and Geometric Feature Recognition**|Emmanuel George et.al.|[2607.02448](https://arxiv.org/abs/2607.02448)|null|null|
+|**2026-07-02**|**Automated grading of Linux/bash examinations using large language models: a four-level cognitive taxonomy approach**|Manuel Alonso-Carracedo et.al.|[2607.02432](https://arxiv.org/abs/2607.02432)|null|null|
+|**2026-07-02**|**WorldSample: Closed-loop Real-robot RL with World Modelling**|Yuquan Xue et.al.|[2607.02431](https://arxiv.org/abs/2607.02431)|null|null|
+|**2026-07-02**|**QFedAgent: Quantum-Enhanced Personalized Federated Learning for Multi-Agent Activity Recognition**|Quoc Bao Phan et.al.|[2607.02426](https://arxiv.org/abs/2607.02426)|null|null|
+|**2026-07-02**|**Learning to Evolve Scenes: Reasoning about Human Activities with Scene Graphs**|Francesca Pistilli et.al.|[2607.02425](https://arxiv.org/abs/2607.02425)|null|null|
+|**2026-07-02**|**LIME: Learning Intent-aware Camera Motion from Egocentric Video**|Boyang Sun et.al.|[2607.02417](https://arxiv.org/abs/2607.02417)|null|null|
+|**2026-07-02**|**ACID: Action Consistency via Inverse Dynamics for Planning with World Models**|Gawon Seo et.al.|[2607.02403](https://arxiv.org/abs/2607.02403)|null|null|
+|**2026-07-02**|**Show Me Examples: Inferring Visual Concepts from Image Sets**|Nick Stracke et.al.|[2607.02402](https://arxiv.org/abs/2607.02402)|**[link](https://github.com/CompVis/set-learner)**|null|
+|**2026-07-02**|**Transformer Geometry Observatory TGO-II: Representational Similarity Observatory**|Kaustubh Kapil et.al.|[2607.02386](https://arxiv.org/abs/2607.02386)|null|null|
+|**2026-07-02**|**Learning Spectral and Polarimetric Clues for One-to-Multimodal Novel View Synthesis**|Federico Lincetto et.al.|[2607.02372](https://arxiv.org/abs/2607.02372)|null|null|
+|**2026-07-02**|**VisionAId: An Offline-First Multimodal Android Assistant for People with Visual Impairment, Featuring Personalized Object Retrieval**|Cristian-Gabriel Florea et.al.|[2607.02371](https://arxiv.org/abs/2607.02371)|null|null|
+|**2026-07-02**|**Topology optimized plasmonic metasurfaces for optical trapping of nanoparticles**|Emadeldeen Hassan et.al.|[2607.02352](https://arxiv.org/abs/2607.02352)|null|null|
+|**2026-07-02**|**SelectTSL: Prompt-Guided Selective Target Sound Localization in Complex Scenarios**|Ziyang Jiang et.al.|[2607.02343](https://arxiv.org/abs/2607.02343)|null|null|
+|**2026-07-02**|**Graph-Based Nearest-Neighbor Search with Recall Guarantees Using Graph Spanners**|Minghao Li et.al.|[2607.02338](https://arxiv.org/abs/2607.02338)|null|null|
+|**2026-07-02**|**HEFT: Heavy-Payload Full-size Humanoid Teleoperation with Privileged Motion Guidance and Windowed Payload Curriculum**|Chenxin Liu et.al.|[2607.02332](https://arxiv.org/abs/2607.02332)|null|null|
+|**2026-07-02**|**The Moving Eye: Enhancing VLA Spatial Generalization via Hybrid Dynamic Data Collection**|Jincheng Tang et.al.|[2607.02322](https://arxiv.org/abs/2607.02322)|null|null|
+|**2026-07-02**|**Search-based Testing of Vision Language Models for In-Car Scene Understanding**|Lev Sorokin et.al.|[2607.02300](https://arxiv.org/abs/2607.02300)|null|null|
+|**2026-07-02**|**Real-Time Visual Intelligence on Low-Cost UAVs: A Modular Approach for Tracking, Scanning, and Navigation**|Andrei-Marian Ungureanu et.al.|[2607.02298](https://arxiv.org/abs/2607.02298)|null|null|
+|**2026-07-02**|**Spatial Speech Perception Systems: A Survey of Sound Source Localization, Directional Enhancement, and Speech Recognition**|Pengyuan Shao et.al.|[2607.02296](https://arxiv.org/abs/2607.02296)|null|null|
+|**2026-07-02**|**FlowCIR: Semantic Transport via Flow Matching for Zero-Shot Composed Image Retrieval**|Zhenqi He et.al.|[2607.02284](https://arxiv.org/abs/2607.02284)|null|null|
+|**2026-07-02**|**NEUROSYMLAND: Neuro-Symbolic Landing-Site Assessment for Robust and Edge-Deployable UAV Autonomy**|Weixian Qian et.al.|[2607.02277](https://arxiv.org/abs/2607.02277)|null|null|
+|**2026-07-02**|**AnyGroundBench: A Multi-Domain Adaptation Benchmark for Video Grounding in VLMs**|Rintaro Otsubo et.al.|[2607.02269](https://arxiv.org/abs/2607.02269)|null|null|
+|**2026-07-02**|**HERMES: A Multi-Granularity Labeling Substrate for Pre-training Data Mixtures**|Ziyun Qiao et.al.|[2607.02266](https://arxiv.org/abs/2607.02266)|null|null|
+|**2026-07-02**|**Patagium and tail morphology shape aerodynamic performance and control authority in gliding-mammal-inspired wings**|Liming Zheng et.al.|[2607.02246](https://arxiv.org/abs/2607.02246)|null|null|
+|**2026-07-02**|**Ultrafast Demagnetization Governed by Spin Fluctuations in CaRuO$_{3}$/SrTiO$_{3}$ Superlattice**|Yu-Han Gao et.al.|[2607.02224](https://arxiv.org/abs/2607.02224)|null|null|
+|**2026-07-02**|**CoFL-S: Spatially Queryable Sector Flow Fields for Local Language-Conditioned Navigation**|Haokun Liu et.al.|[2607.02222](https://arxiv.org/abs/2607.02222)|**[link](https://github.com/ut-dragon-lab/CoFL)**|null|
+|**2026-07-02**|**DetailAnywhere: Fashion Detail Generation via Cross-Modal Feature Alignment Distillation**|Zijun Li et.al.|[2607.02220](https://arxiv.org/abs/2607.02220)|null|null|
+|**2026-07-02**|**Actuator Reality Shaping for Zero-Shot Sim-to-Real Robot Learning**|Satoshi Yamamori et.al.|[2607.02205](https://arxiv.org/abs/2607.02205)|null|null|
+|**2026-07-02**|**Bridge-WA: Learning Action-Relevant World Dynamics for Robotic Manipulation**|Yongjie Bai et.al.|[2607.02195](https://arxiv.org/abs/2607.02195)|null|null|
+|**2026-07-02**|**Complexity-Scalable Direct Geolocation and Cancellation of Terrestrial GNSS Jammers: Single-Satellite and Multi-Antenna Experiments in Low Earth Orbit**|Giacomo Pojani et.al.|[2607.02190](https://arxiv.org/abs/2607.02190)|null|null|
+|**2026-07-02**|**Privacy-Preserving and Verifiable Approximate Distributed Coded Computing**|Xavier Martínez-Luaña et.al.|[2607.02187](https://arxiv.org/abs/2607.02187)|null|null|
+|**2026-07-02**|**Choreographing the Way of Water: A Computational Framework for Aquatic Robotic Art**|Aswin Ramachandran et.al.|[2607.02174](https://arxiv.org/abs/2607.02174)|null|null|
+|**2026-07-02**|**Theory of collective learning in populations of adaptive agents**|Gerhard Jung et.al.|[2607.02171](https://arxiv.org/abs/2607.02171)|null|null|
+|**2026-07-02**|**Influence of Radial Basis Activation Functions on Intelligent Controller for Robotic Manipulators**|Kimmo Paldanius et.al.|[2607.02167](https://arxiv.org/abs/2607.02167)|null|null|
+|**2026-07-02**|**Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs**|Altay Toktassyn et.al.|[2607.02158](https://arxiv.org/abs/2607.02158)|null|null|
+|**2026-07-02**|**An Efficient vLLM-Based Inference Pipeline for Unified Audio Understanding and Generation**|Haoran Wang et.al.|[2607.02119](https://arxiv.org/abs/2607.02119)|null|null|
+|**2026-07-02**|**LongEgoRefer: A Benchmark for Long-Form Egocentric Video Referring Expression Comprehension**|Shunya Kato et.al.|[2607.02096](https://arxiv.org/abs/2607.02096)|**[link](https://github.com/shunya-kato/LongEgoRefer)**|null|
+|**2026-07-02**|**Guided Action Flow: Value-Guided Sampling for Frozen Vision-Language-Action Policies**|Liuhaichen Yang et.al.|[2607.02092](https://arxiv.org/abs/2607.02092)|null|null|
+|**2026-07-02**|**Multimodal Fusion for Fine-Grained Classification of Breast Fibroadenoma and Phyllodes Tumors**|Chuxi Nan et.al.|[2607.02091](https://arxiv.org/abs/2607.02091)|null|null|
 |**2026-07-01**|**ESC: Emotional Self-Correction for Reliable Vision-Language Models**|Tien-Huy Nguyen et.al.|[2607.02089](https://arxiv.org/abs/2607.02089)|null|null|
+|**2026-07-02**|**DeepGaze3.5-VL: Modeling Scanpaths via Autoregressive Token Prediction**|Susmit Agrawal et.al.|[2607.02083](https://arxiv.org/abs/2607.02083)|null|null|
+|**2026-07-02**|**Anisotropic tunneling through magnetic barriers in 8-Pmmn borophene**|Rachid El Aitouni et.al.|[2607.02077](https://arxiv.org/abs/2607.02077)|null|null|
+|**2026-07-02**|**Evidence-State Rewards for Long-Context Reasoning**|Ya Gao et.al.|[2607.02073](https://arxiv.org/abs/2607.02073)|null|null|
+|**2026-07-02**|**Operant Conditioning in Indian Free-Ranging Dogs: Effects of Positive and Threatening Cues on Sociability**|Srijaya Nandi et.al.|[2607.02056](https://arxiv.org/abs/2607.02056)|null|null|
+|**2026-07-02**|**Cross-Platform Control for Autonomous Surface Vehicles via Adaptive Reinforcement Learning**|Ruiheng Jiang et.al.|[2607.02037](https://arxiv.org/abs/2607.02037)|null|null|
+|**2026-07-02**|**Antenna System for Simultaneous Wireless Power and Information Transfer to Brain Implants**|Ali Khaleghi et.al.|[2607.02036](https://arxiv.org/abs/2607.02036)|null|null|
+|**2026-07-02**|**ComplexMimic: Human-Scene Interaction Imitation in Complex 3D Environments**|Lu Pan et.al.|[2607.02034](https://arxiv.org/abs/2607.02034)|null|null|
+|**2026-07-02**|**Evaluating Vision-Language Models as a Zero-Shot Learning Alternative to You Only Look Once and Optical Character Recognition for Nigerian License Plate Recognition**|Ismail Ismail Tijjani et.al.|[2607.02025](https://arxiv.org/abs/2607.02025)|null|null|
+|**2026-07-02**|**Spatio-Temporal and Clinical Conditioning for Fine-Grained Radiology Report Retrieval**|P. Sloan et.al.|[2607.02024](https://arxiv.org/abs/2607.02024)|null|null|
+|**2026-07-02**|**Hidden Forgetting in Continual Multimodal Learning: When Accuracy Survives but Grounding Fails**|Qianyu Chen et.al.|[2607.02020](https://arxiv.org/abs/2607.02020)|null|null|
+|**2026-07-02**|**InduceKV: Fixed-Footprint Continual Adaptation of Multimodal LLMs via Inducing KV Memories**|Qianyu Chen et.al.|[2607.02010](https://arxiv.org/abs/2607.02010)|null|null|
+|**2026-07-02**|**EduArt: An educational-level benchmark for evaluating art history knowledge in large language models**|Gianmarco Spinaci et.al.|[2607.02007](https://arxiv.org/abs/2607.02007)|null|null|
+|**2026-07-02**|**A Stereo Visual SLAM System Using Object-Level Motion Estimation and Geometric Filtering Based on Cross Disparity**|Sujan Kumar Dhali et.al.|[2607.02005](https://arxiv.org/abs/2607.02005)|null|null|
+|**2026-07-02**|**Episodic-to-Semantic Consolidation Without Identity Drift**|Xue Qin et.al.|[2607.01988](https://arxiv.org/abs/2607.01988)|null|null|
+|**2026-07-02**|**MolSight: A Graph-Aware Vision-Language Model for Unified Chemical Image Understanding**|Wenda Wang et.al.|[2607.01982](https://arxiv.org/abs/2607.01982)|null|null|
+|**2026-07-02**|**Multimodal Knowledge Edit-Scoped Generalization for Online Recursive MLLM Editing**|Siyuan Li et.al.|[2607.01978](https://arxiv.org/abs/2607.01978)|**[link](https://github.com/lab-klc/ScopeEdit)**|null|
+|**2026-07-02**|**Assessing VLM Reliability for Medical Image Quality Evaluation Under Corruption and Bias**|Sofiane Ouaari et.al.|[2607.01973](https://arxiv.org/abs/2607.01973)|null|null|
+|**2026-07-02**|**NeoMap: Training-free Novel-View Synthesis from Single Images and Videos**|Jinxi Li et.al.|[2607.01962](https://arxiv.org/abs/2607.01962)|**[link](https://github.com/vLAR-group/NeoMap)**|null|
+|**2026-07-02**|**PhysMani: Physics-principled 3D World Model for Dynamic Object Manipulation**|Peng Yun et.al.|[2607.01938](https://arxiv.org/abs/2607.01938)|**[link](https://github.com/vLAR-group/PhysMani)**|null|
+|**2026-07-02**|**Beyond Textual Repository Exploration: Dual-Modal Structural Reasoning for Agentic Issue Resolution**|Jiayi Zhang et.al.|[2607.01929](https://arxiv.org/abs/2607.01929)|null|null|
+|**2026-07-02**|**SPLC: Social Preference Learning for Crowd Robot Navigation**|Zixuan Chen et.al.|[2607.01925](https://arxiv.org/abs/2607.01925)|**[link](https://github.com/sklus949/SPLC)**|null|
+|**2026-07-02**|**Robust Image Processing Techniques for Construction Environment Monitoring Using Underwater Robots**|Seunghee Yun et.al.|[2607.01915](https://arxiv.org/abs/2607.01915)|null|null|
+|**2026-07-02**|**Growth of Schrödinger cats in particle-number measurement schemes**|S. B. Korolev et.al.|[2607.01911](https://arxiv.org/abs/2607.01911)|null|null|
+|**2026-07-02**|**Towards Real-World Ultrasound Understanding: Large Vision-Language Models from Multi-Image Examinations with Long-Form Reports**|Bingcong Yan et.al.|[2607.01908](https://arxiv.org/abs/2607.01908)|null|null|
+|**2026-07-02**|**Rank-Then-Act: Reward-Free Control from Frame-Order Progress**|Yuriy Maksyuta et.al.|[2607.01897](https://arxiv.org/abs/2607.01897)|null|null|
+|**2026-07-02**|**PairCoder++: Pair Programming as a Universal Paradigm for Verified Code-Driven Multimodal and Structured-Artifact Generation**|Junhao Chen et.al.|[2607.01883](https://arxiv.org/abs/2607.01883)|null|null|
+|**2026-07-02**|**SAB-LVLM: Significance-Aware Binarization for Large Vision-Language Models**|Qi Lyu et.al.|[2607.01876](https://arxiv.org/abs/2607.01876)|**[link](https://github.com/LyuQi127/SAB_LVLM)**|null|
+|**2026-07-02**|**Descriptor: LYNRED Mobility Dataset Multimodal Detection Subset (LYNRED-MDS)**|Loïc Arbez et.al.|[2607.01871](https://arxiv.org/abs/2607.01871)|null|null|
+|**2026-07-02**|**QWERTY: Training-Free Motion Control via Query-Warped Video Diffusion Transformers**|Kyobin Choo et.al.|[2607.01869](https://arxiv.org/abs/2607.01869)|null|null|
+|**2026-07-02**|**DL-SLAM: Enabling High-Fidelity Gaussian Splatting SLAM in Dynamic Environments based on Dual-Level Probability**|Ziheng Xu et.al.|[2607.01860](https://arxiv.org/abs/2607.01860)|null|null|
+|**2026-07-02**|**Quantifying angular momentum of coherently driven circular phonons**|Roman Mankowsky et.al.|[2607.01841](https://arxiv.org/abs/2607.01841)|null|null|
+|**2026-07-02**|**Gaming Consensus: Coordinated Manipulation in Crowdsourced Fact-Checking**|Nikil Roashan Selvam et.al.|[2607.01824](https://arxiv.org/abs/2607.01824)|null|null|
+|**2026-07-02**|**Pattern-Calibrated Multimodal Prediction under Blockwise Missingness**|Junhan Yu et.al.|[2607.01821](https://arxiv.org/abs/2607.01821)|null|null|
+|**2026-07-02**|**MMIR-TCM: Memory-Integrated Multimodal Inference and Retrieval for TCM Clinical Decision Support**|Lihui Luo et.al.|[2607.01814](https://arxiv.org/abs/2607.01814)|null|null|
+|**2026-07-02**|**MMBench-Live: A Continuously Evolving Benchmark for Multimodal Models**|Yuanzhi Liu et.al.|[2607.01813](https://arxiv.org/abs/2607.01813)|**[link](https://github.com/PRIS-CV/MMBench-Live)**|null|
+|**2026-07-02**|**VLA-Corrector: Lightweight Detect-and-Correct Inference for Adaptive Action Horizon**|Yi Pan et.al.|[2607.01804](https://arxiv.org/abs/2607.01804)|null|null|
+|**2026-07-02**|**PixGS: Pixel-Space Diffusion for Direct 3D Gaussian Splat Generation**|Cao Duy et.al.|[2607.01803](https://arxiv.org/abs/2607.01803)|null|null|
+|**2026-07-02**|**Lightweight Safe Reinforcement Learning for End-to-End UAV Navigation**|Shenghui Zhang et.al.|[2607.01794](https://arxiv.org/abs/2607.01794)|null|null|
+|**2026-07-02**|**SpaceEra++: A Unified Framework Towards 3D Spatial Reasoning in Video**|Weili Guan et.al.|[2607.01784](https://arxiv.org/abs/2607.01784)|null|null|
+|**2026-07-02**|**LLM-Empowered Multimodal Fusion Framework for Autonomous Driving: Semantic Enhancement and Channel-Adaptive Design**|Wen Wang et.al.|[2607.01772](https://arxiv.org/abs/2607.01772)|null|null|
+|**2026-07-02**|**JointHOI: Jointly Generating Contact Maps Enhances Hand Object Interaction Generation**|Mingyeong Song et.al.|[2607.01768](https://arxiv.org/abs/2607.01768)|null|null|
+|**2026-07-02**|**SimWorlds: A Multi-Agent System for Dynamic 3D Scene Creation**|Chunjiang Liu et.al.|[2607.01766](https://arxiv.org/abs/2607.01766)|null|null|
+|**2026-07-02**|**ProCal: Inference-Time Proposal Calibration for Open-Vocabulary Object Detection**|Jae-Ryung Hong et.al.|[2607.01759](https://arxiv.org/abs/2607.01759)|null|null|
+|**2026-07-02**|**DL-VINS-Factory: A Modular Framework for Learned Visual Front-Ends in Visual-Inertial SLAM**|Shoon Kit Lim et.al.|[2607.01757](https://arxiv.org/abs/2607.01757)|**[link](https://github.com/limshoonkit/DL-VINS-Factory-ROS2)**|null|
+|**2026-07-02**|**Path-level Hindsight Instructions for Semantic Exploration in Vision-Language Navigation**|Sung June Kim et.al.|[2607.01754](https://arxiv.org/abs/2607.01754)|null|null|
+|**2026-07-02**|**MedStreamBench: A Time-Aware Benchmark for Streaming and Proactive Medical Video Understanding**|Yuan Wang et.al.|[2607.01751](https://arxiv.org/abs/2607.01751)|null|**[link](https://huggingface.co/datasets/Venn2024)**|
+|**2026-07-02**|**RTE-FM-Dehazer: Radiative Transfer Equation Inspired Flow Matching for Real-World Image Dehazing**|Chenfeng Wei et.al.|[2607.01748](https://arxiv.org/abs/2607.01748)|null|null|
+|**2026-07-02**|**ReQuest: Rethinking-based Question-Aware Frame Selection for Long-Form Video QA**|Minkuk Kim et.al.|[2607.01737](https://arxiv.org/abs/2607.01737)|null|null|
+|**2026-07-02**|**CoRe: Combined Rewards with Vision-Language Model Feedback for Preference-Aligned Reinforcement Learning**|Hexian Ni et.al.|[2607.01721](https://arxiv.org/abs/2607.01721)|null|null|
+|**2026-07-02**|**COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows**|Zongxia Li et.al.|[2607.01709](https://arxiv.org/abs/2607.01709)|null|null|
+|**2026-07-02**|**LASER: A Corrective Lens for LVLMs via Visual Attention Preservation and Sink Suppression**|Bowen Yuan et.al.|[2607.01707](https://arxiv.org/abs/2607.01707)|null|null|
+|**2026-07-02**|**Imagining the Sense of Touch: Touch-Informed Manipulation via Imagined Tactile Representations**|Zhiyuan Zhang et.al.|[2607.01684](https://arxiv.org/abs/2607.01684)|null|null|
+|**2026-07-02**|**VeriChat: An Agentic Conversational AI Assistant for Hardware Security Verification**|Dipayan Saha et.al.|[2607.01668](https://arxiv.org/abs/2607.01668)|null|null|
+|**2026-07-02**|**Temporal and Cross-Modal Alignment for Enhanced Audiovisual Video Captioning**|Chen Zhao et.al.|[2607.01667](https://arxiv.org/abs/2607.01667)|null|null|
+|**2026-07-02**|**Teaching Vision-Language-Action Models What to See and Where to Look**|Yuguang Yang et.al.|[2607.01658](https://arxiv.org/abs/2607.01658)|**[link](https://github.com/ShivaTeam/DriveTeach-VLA)**|null|
+|**2026-07-02**|**Domain Generalization via Text-Anchored Information Bottleneck**|Eunyi Lyou et.al.|[2607.01657](https://arxiv.org/abs/2607.01657)|null|null|
+|**2026-07-02**|**One Demonstration Is Enough for Real-World Robotic Reinforcement Learning**|Yuwan Liu et.al.|[2607.01651](https://arxiv.org/abs/2607.01651)|null|null|
+|**2026-07-02**|**Path planning for unmanned naval surface vehicles**|Daniel G. Schwartz et.al.|[2607.01631](https://arxiv.org/abs/2607.01631)|null|null|
+|**2026-07-02**|**Online Segment 3D Gaussians via Launching Virtual Drones**|Liwei Liao et.al.|[2607.01628](https://arxiv.org/abs/2607.01628)|null|null|
+|**2026-07-02**|**MKGR: Multimodal Knowledge-Graph Representation Learning for Cold-Start Protein-Protein Interaction Prediction**|Wenbo Zhang et.al.|[2607.01627](https://arxiv.org/abs/2607.01627)|null|null|
+|**2026-07-02**|**Scaling with Confidence: Calibrating Confidence of LLMs for Adaptive Test Time Scaling**|Xuqing Yang et.al.|[2607.01612](https://arxiv.org/abs/2607.01612)|null|null|
+|**2026-07-02**|**SINA: A Fully Automated Circuit Schematic Image to Netlist Generator Using Artificial Intelligence**|Saoud Aldowaish et.al.|[2607.01609](https://arxiv.org/abs/2607.01609)|null|null|
+|**2026-07-02**|**Tuning nonlinear waves in nonreciprocal active filaments**|Sami C. Al-Izzi et.al.|[2607.01603](https://arxiv.org/abs/2607.01603)|null|null|
+|**2026-07-02**|**Hawk: Harnessing Hardware-Aware Knowledge for High-Performance NPU Kernel Generation**|Junyi Wen et.al.|[2607.01590](https://arxiv.org/abs/2607.01590)|null|null|
+|**2026-07-02**|**VLAFlow: A Unified Training Framework for Vision-Language-Action Models via Co-training and Future Latent Alignment**|Guoyang Xia et.al.|[2607.01586](https://arxiv.org/abs/2607.01586)|null|null|
+|**2026-07-02**|**Multi-Rate Nonlinear Model Predictive Control for Wall-Supported Bipedal Locomotion of Quadrupedal Robots**|Taizoon Chunawala et.al.|[2607.01574](https://arxiv.org/abs/2607.01574)|null|null|
+|**2026-07-02**|**A Reconfigurable Rocker-Bogie Robot for High Step Climbing and Turning**|Kento Koizumi et.al.|[2607.01554](https://arxiv.org/abs/2607.01554)|null|null|
 |**2026-07-01**|**Overthink-Triggered Slowdown Attacks on LVLM-Based Robotic Systems**|Qiang Han et.al.|[2607.01518](https://arxiv.org/abs/2607.01518)|null|null|
 |**2026-07-01**|**Context-Triggered Robust MPC for Temporal Logic Specifications**|Arash Bahari Kordabad et.al.|[2607.01515](https://arxiv.org/abs/2607.01515)|null|null|
 |**2026-07-01**|**Disentangling Pictorial Cue Understanding from Language Bias in VLMs via Depth Ordering Task**|Yiqian Liu et.al.|[2607.01503](https://arxiv.org/abs/2607.01503)|**[link](https://github.com/lyiqian/o3-d)**|null|
@@ -159663,6 +160485,7 @@ layout: default
 |**2026-06-03**|**Diff-SQL: SQL Efficiency Optimization via Patch Generation and Constraint Alignment**|Shipei Lin et.al.|[2610.06857](https://arxiv.org/abs/2610.06857)|null|null|
 |**2026-06-16**|**datascribe_api: Enabling Data-Driven Materials Discovery with DataScribe**|Doğuhan Sarıtürk et.al.|[2610.02211](https://arxiv.org/abs/2610.02211)|null|null|
 |**2026-07-01**|**BudgetBench: A Budget-Tiered Protocol and Pilot Harness for Memory Strategy Evaluation in Local Large Language Model Agents**|Aditya Karnam Gururaj Rao et.al.|[2609.13149](https://arxiv.org/abs/2609.13149)|**[link](https://github.com/aviskaar/budgetbench)**|null|
+|**2026-07-02**|**One Simple Trick for Improving the Performance of Energy-Limited Local Inference and Training**|Erik Schultheis et.al.|[2609.11936](https://arxiv.org/abs/2609.11936)|null|null|
 |**2026-05-23**|**Throughput per Megabyte: A Pilot Benchmark of Language-Stack Efficiency for Self-Hosted HTTP Services on a Raspberry Pi 5**|William Oliveira et.al.|[2609.11932](https://arxiv.org/abs/2609.11932)|**[link](https://github.com/woliveiras/2026-lang-self-hosted-pi)**|null|
 |**2026-07-01**|**Optimizing AI Inference Across the Deployment Stack**|Tejinder Singh et.al.|[2609.10550](https://arxiv.org/abs/2609.10550)|null|null|
 |**2026-06-04**|**SMCC-Empowered Digital Twins for Sensorless Monitoring in Large-Scale AI-Driven IoT Systems**|Vincenzo Sammartino et.al.|[2609.09161](https://arxiv.org/abs/2609.09161)|null|null|
@@ -159670,6 +160493,7 @@ layout: default
 |**2026-06-30**|**AhaBench: Do Agents Turn Experience into Reusable Insights? A Long-Horizon Benchmark for Continual Learning**|Zerui Cheng et.al.|[2609.05435](https://arxiv.org/abs/2609.05435)|null|null|
 |**2026-06-13**|**Accelerating Sparse Linear Solvers in OpenFOAM using RISC-V Vector Extensions**|Gabriele Ceccolini et.al.|[2609.05429](https://arxiv.org/abs/2609.05429)|null|null|
 |**2026-06-11**|**Grid Checkpointing: an Innovative Rollback Support for Speculative Simulation**|Andrea Mazzucchi et.al.|[2609.05428](https://arxiv.org/abs/2609.05428)|null|null|
+|**2026-07-02**|**Large Language Models for Fuzz Testing in Microservices: A Systematic Literature Review**|Ying Song et.al.|[2609.04219](https://arxiv.org/abs/2609.04219)|null|null|
 |**2026-07-01**|**R$^{2}$Adapter: A Routing and Rewriting Adapter for Efficient Hybrid RAG**|Yucan Guo et.al.|[2609.02894](https://arxiv.org/abs/2609.02894)|null|null|
 |**2026-06-25**|**Bounded Personas Match Retrieval on Classification but Not Regression for a Frozen Agent**|JaeHa Yoon et.al.|[2609.02890](https://arxiv.org/abs/2609.02890)|null|null|
 |**2026-06-30**|**MGDiff: Multi-Interest Sequence Recommendation with Masking GNN-Guided Diffusion**|Wenjing Xiao et.al.|[2609.01619](https://arxiv.org/abs/2609.01619)|null|null|
@@ -159718,6 +160542,7 @@ layout: default
 |**2026-06-09**|**FinSkillBench: Evaluating AI Agents and Domain Skills for Investment Management**|Jermyn Zhen Yong Bek et.al.|[2608.18099](https://arxiv.org/abs/2608.18099)|null|null|
 |**2026-06-09**|**Fractional Decay KV-Cache: Ownership-Aware Memory Management for Improved Inference Relevancy in Dialog Systems**|Sukanta Ganguly et.al.|[2608.18098](https://arxiv.org/abs/2608.18098)|null|null|
 |**2026-06-04**|**LongNovel: A Multi-Scale Benchmark for Hallucination Detection in Long-Context Novel Summarization**|Ruizhi Zhang et.al.|[2608.18082](https://arxiv.org/abs/2608.18082)|**[link](https://github.com/BDML-lab/LongNovel)**|null|
+|**2026-07-02**|**Recommended Selves: Authenticity and Algorithmic Filtering**|Etienne Brown et.al.|[2608.14602](https://arxiv.org/abs/2608.14602)|null|null|
 |**2026-06-22**|**Comparing UPF Dataplane I/O Modes in a Cloud-Native 5G Core: AF_PACKET, AF_XDP, CNDP, and DPDK on SD-Core BESS-UPF**|Shiva Valia et.al.|[2608.14589](https://arxiv.org/abs/2608.14589)|null|null|
 |**2026-06-22**|**The Hallucination Snowball: Modeling Error Propagation as State Transitions in Multi-Agent LLM Pipelines**|Prabhjot Singh et.al.|[2608.14588](https://arxiv.org/abs/2608.14588)|null|null|
 |**2026-06-19**|**An Agentic Framework Using Rules and LLMs for Embedding and Annotating Descriptive Document Layouts: A Plant Science Use Case**|Nicolas Turenne et.al.|[2608.14587](https://arxiv.org/abs/2608.14587)|null|null|
@@ -159801,6 +160626,7 @@ layout: default
 |**2026-06-01**|**From Profiles to Steering Vectors: Global Sparse Priors and Local Semantic Calibration for Personalized Text Generation**|Liuji Chen et.al.|[2607.21620](https://arxiv.org/abs/2607.21620)|null|null|
 |**2026-05-26**|**FrED: External Data Influence Estimation via Domain Knowledge Graph Grounding**|Theodoros Aivalis et.al.|[2607.21615](https://arxiv.org/abs/2607.21615)|null|null|
 |**2026-05-15**|**AgentKVShift: Efficient KV Cache Reuse for Agentic Memory Systems**|Nilesh Prasad Pandey et.al.|[2607.21604](https://arxiv.org/abs/2607.21604)|null|null|
+|**2026-07-02**|**Optimizing Hypergraph-Based RAG: Toward Better Fact Extraction and Chunk Retrieval**|Houda Khrouf et.al.|[2607.20506](https://arxiv.org/abs/2607.20506)|null|null|
 |**2026-06-30**|**Reaction-Coordinate-Dependent Non-Markovian Friction Governs Protein-Folding Dynamics**|Lucas Tepper et.al.|[2607.20504](https://arxiv.org/abs/2607.20504)|null|null|
 |**2026-06-18**|**ExecuGraph: A Multi-Agent, Execution-Grounded Framework for Reliable Backend Code Synthesis with Large Language Models**|Sai Deekshith Lekkala et.al.|[2607.20499](https://arxiv.org/abs/2607.20499)|null|null|
 |**2026-06-14**|**Workload-Aware Caching for Multi-Agent Systems**|Anas Mohamed et.al.|[2607.20495](https://arxiv.org/abs/2607.20495)|null|null|
@@ -159814,6 +160640,7 @@ layout: default
 |**2026-05-19**|**JAXBench: Benchmarking Autonomous TPU Kernel Optimization**|Arya Tschand et.al.|[2607.20466](https://arxiv.org/abs/2607.20466)|null|null|
 |**2026-05-15**|**THOR: A Theta-Gamma Hierarchical Oscillatory Reasoning Framework for Multi-hop QA**|Ziyang Ling et.al.|[2607.20459](https://arxiv.org/abs/2607.20459)|null|null|
 |**2026-05-15**|**CAMeR: Keyword-Gated Hybrid Activation for Adaptive Memory Retention in LLM Agents**|Haowen Lai et.al.|[2607.20458](https://arxiv.org/abs/2607.20458)|null|null|
+|**2026-07-02**|**The Orthogonalized Read Is a Removable Training Scaffold for Recurrent Memory**|Keston Aquino-Michaels et.al.|[2607.19390](https://arxiv.org/abs/2607.19390)|**[link](https://github.com/no-way-labs/recurrent-memory-scaffold)**|null|
 |**2026-07-01**|**SUM: Unified Geometric Surgery on Spatio-Temporal Adaptation Vectors for Federated Class Incremental Learning**|Jaeik Kim et.al.|[2607.19384](https://arxiv.org/abs/2607.19384)|null|null|
 |**2026-07-01**|**Native Multi-Dimensional Subquadratic Operators via Input Dependent Long Convolutions**|David R. Wessels et.al.|[2607.19378](https://arxiv.org/abs/2607.19378)|null|null|
 |**2026-06-12**|**Spectral-LSH: Sub-Quadratic Prompt Compression via Krylov-Projected Locality-Sensitive Hashing**|Ali Mahdavi et.al.|[2607.19368](https://arxiv.org/abs/2607.19368)|null|null|
@@ -159859,6 +160686,16 @@ layout: default
 |**2026-07-01**|**CHARLIE: An On-Premise Multi-Agent Retrieval-Augmented Generation System for Evidential Reasoning in Forensic Science**|Leandro D. Carneiro et.al.|[2607.05428](https://arxiv.org/abs/2607.05428)|null|null|
 |**2026-06-30**|**Linking Hadith Narrator Identities Across Heterogeneous Arabic Biographical Databases: A Multi-Signal Entity Resolution Pipeline**|Taufiq Wirahman et.al.|[2607.05424](https://arxiv.org/abs/2607.05424)|null|null|
 |**2026-06-09**|**Automated Recommendation of Programming Learning Content Using Pattern-based Knowledge Components**|Muntasir Hoq et.al.|[2607.05409](https://arxiv.org/abs/2607.05409)|null|null|
+|**2026-07-02**|**Less Tokens, Better Forecasts: Sparse Residual Routing for Efficient Weather Prediction**|Janet Wang et.al.|[2607.02829](https://arxiv.org/abs/2607.02829)|null|null|
+|**2026-07-02**|**Session-Level Optimization for Large-Scale Retrieval using REINFORCE with Multi-Step Off-Policy Correction**|Artem Matveev et.al.|[2607.02818](https://arxiv.org/abs/2607.02818)|null|null|
+|**2026-07-02**|**Training Hybrid Block Diffusion Language Models with Partial Bidirectionality**|Pranshu Chaturvedi et.al.|[2607.02805](https://arxiv.org/abs/2607.02805)|null|null|
+|**2026-07-02**|**Fault-tolerant quantum computation with static atomic buses**|Matteo Bergonzoni et.al.|[2607.02804](https://arxiv.org/abs/2607.02804)|null|null|
+|**2026-07-02**|**Gemma 4 Technical Report**|Gemma Team et.al.|[2607.02770](https://arxiv.org/abs/2607.02770)|null|null|
+|**2026-07-02**|**Optimality-Informed Neural Networks for Lunar Landing Trajectory Optimization**|Zhenbo Wang et.al.|[2607.02741](https://arxiv.org/abs/2607.02741)|null|null|
+|**2026-07-02**|**Doom Researching: A Conceptual Framework for Repetitive AI-Assisted Information Seeking, Cognitive Offloading, and the Illusion of Knowing**|Santosh Premi Adhikari et.al.|[2607.02723](https://arxiv.org/abs/2607.02723)|null|null|
+|**2026-07-02**|**Evaluating Large Language Models for Decision-Making in Agent-Based Urban Mobility Simulations**|Bruno Cascaes Alves et.al.|[2607.02716](https://arxiv.org/abs/2607.02716)|null|null|
+|**2026-07-02**|**S-EMBER: A Large-Scale Benchmark for Streaming Egocentric Memory Retrieval**|Xiaodong Wang et.al.|[2607.02689](https://arxiv.org/abs/2607.02689)|null|null|
+|**2026-07-02**|**GigaWorld-1: A Roadmap to Build World Models for Robot Policy Evaluation**|GigaWorld Team et.al.|[2607.02642](https://arxiv.org/abs/2607.02642)|null|null|
 |**2026-07-01**|**Knowledge-Centric Information Systems**|Mariano Garralda-Barrio et.al.|[2607.02609](https://arxiv.org/abs/2607.02609)|null|null|
 |**2026-07-01**|**Latent Visual Cache for Video Reasoning**|Yongheng Zhang et.al.|[2607.02607](https://arxiv.org/abs/2607.02607)|null|null|
 |**2026-07-01**|**Scaling Weisfeiler-Leman Expressiveness Analysis to Massive Graphs with GPUs**|Filippo Biondi et.al.|[2607.02603](https://arxiv.org/abs/2607.02603)|null|null|
@@ -159869,6 +160706,100 @@ layout: default
 |**2026-06-30**|**From Tensor Buffer to Distributed Memory Hierarchy: A Survey of KV Cache Management for LLM Serving**|Jie Li et.al.|[2607.02574](https://arxiv.org/abs/2607.02574)|null|null|
 |**2026-06-24**|**ETALE: Evolving Topology with Accelerated Lock-free Execution for Dynamic Graph ANN Search on GPUs**|Dongfang Zhao et.al.|[2607.02543](https://arxiv.org/abs/2607.02543)|null|null|
 |**2026-05-22**|**Operational Memory Architecture for Kubernetes: Evidence Horizon Taxonomy and Extended Causal Pattern Preservation**|Shamsher Khan et.al.|[2607.02528](https://arxiv.org/abs/2607.02528)|**[link](https://github.com/opscart/k8s-causal-memory)**|null|
+|**2026-07-02**|**WorldDirector: Building Controllable World Simulators with Persistent Dynamic Memory**|Hanlin Wang et.al.|[2607.02517](https://arxiv.org/abs/2607.02517)|null|null|
+|**2026-07-02**|**Program-as-Weights: A Programming Paradigm for Fuzzy Functions**|Wentao Zhang et.al.|[2607.02512](https://arxiv.org/abs/2607.02512)|null|null|
+|**2026-07-02**|**ReContext: Recursive Evidence Replay as LLM Harness for Long-Context Reasoning**|Yanjun Zhao et.al.|[2607.02509](https://arxiv.org/abs/2607.02509)|**[link](https://github.com/Yanjun-Zhao/ReContext)**|null|
+|**2026-07-02**|**Seek to Segment: Active Perception for Panoramic Referring Segmentation**|Song Tang et.al.|[2607.02497](https://arxiv.org/abs/2607.02497)|null|null|
+|**2026-07-02**|**Probabilistic Memory for Trustworthy Edge Intelligence**|Likai Pei et.al.|[2607.02465](https://arxiv.org/abs/2607.02465)|null|null|
+|**2026-07-02**|**Optimal Stabilizer Testing and Learning with Limited Quantum Memory**|Srinivasan Arunachalam et.al.|[2607.02444](https://arxiv.org/abs/2607.02444)|null|null|
+|**2026-07-02**|**Automated grading of Linux/bash examinations using large language models: a four-level cognitive taxonomy approach**|Manuel Alonso-Carracedo et.al.|[2607.02432](https://arxiv.org/abs/2607.02432)|null|null|
+|**2026-07-02**|**Learning to Evolve Scenes: Reasoning about Human Activities with Scene Graphs**|Francesca Pistilli et.al.|[2607.02425](https://arxiv.org/abs/2607.02425)|null|null|
+|**2026-07-02**|**Complex dynamics in the Sherrington-Kirkpatrick game**|Desmond Chan et.al.|[2607.02422](https://arxiv.org/abs/2607.02422)|null|null|
+|**2026-07-02**|**Copying Quantum States**|Hans Maassen et.al.|[2607.02408](https://arxiv.org/abs/2607.02408)|null|null|
+|**2026-07-02**|**FlintKV: A Fast Durable Storage Engine for Modern Databases**|Sergey Egorov et.al.|[2607.02401](https://arxiv.org/abs/2607.02401)|null|null|
+|**2026-07-02**|**Consensus-Breaking Global Hopf Bifurcation in Memory-Based Multi-Agent Systems**|Casey Maikalani Crane et.al.|[2607.02388](https://arxiv.org/abs/2607.02388)|null|null|
+|**2026-07-02**|**Bringing Agentic Search to Earth Observation Data Discovery**|Minghan Yu et.al.|[2607.02387](https://arxiv.org/abs/2607.02387)|null|null|
+|**2026-07-02**|**MEDIAREF: A Public Knowledge Store for Media Background Checks**|Benjamin Nichols et.al.|[2607.02383](https://arxiv.org/abs/2607.02383)|**[link](https://github.com/nedjmaou/mediaref)**|null|
+|**2026-07-02**|**DRIFTLENS: Measuring Memory-Induced Reasoning Drift in Personalized Language Models**|Xi Fang et.al.|[2607.02374](https://arxiv.org/abs/2607.02374)|null|null|
+|**2026-07-02**|**VisionAId: An Offline-First Multimodal Android Assistant for People with Visual Impairment, Featuring Personalized Object Retrieval**|Cristian-Gabriel Florea et.al.|[2607.02371](https://arxiv.org/abs/2607.02371)|null|null|
+|**2026-07-02**|**Understanding Agent-Based Patching of Compiler Missed Optimizations**|Batu Guan et.al.|[2607.02370](https://arxiv.org/abs/2607.02370)|null|null|
+|**2026-07-02**|**Stable Self-Modulating Quantum Fast-Weight Programmers with Bounded Memory Gates**|Kuo-Chung Peng et.al.|[2607.02363](https://arxiv.org/abs/2607.02363)|null|null|
+|**2026-07-02**|**Data Comics for Education: Evaluating Effectiveness, Benefits, and the Ethics of AI-Assisted Creation**|Zirui Shan et.al.|[2607.02361](https://arxiv.org/abs/2607.02361)|null|null|
+|**2026-07-02**|**Self-Gating Attention for Efficient Time Series Forecasting**|Dezheng Wang et.al.|[2607.02344](https://arxiv.org/abs/2607.02344)|null|null|
+|**2026-07-02**|**Graph-Based Nearest-Neighbor Search with Recall Guarantees Using Graph Spanners**|Minghao Li et.al.|[2607.02338](https://arxiv.org/abs/2607.02338)|null|null|
+|**2026-07-02**|**Coalesced Matrix-Free Finite Elements in Cell-Wise Storage**|Michał Wichrowski et.al.|[2607.02335](https://arxiv.org/abs/2607.02335)|null|null|
+|**2026-07-02**|**Molecular interpretability of the bulk electrochemical impedance of concentrated electrolytes**|Connie J. Fairchild et.al.|[2607.02316](https://arxiv.org/abs/2607.02316)|null|null|
+|**2026-07-02**|**Securing People and their Machines Against Major Faults**|Ohad Eitan et.al.|[2607.02304](https://arxiv.org/abs/2607.02304)|null|null|
+|**2026-07-02**|**A Hippocampus for Linear Attention: An Exact Memory for What the Recurrent State Forgets**|Wanyun Cui et.al.|[2607.02303](https://arxiv.org/abs/2607.02303)|null|null|
+|**2026-07-02**|**FlowCIR: Semantic Transport via Flow Matching for Zero-Shot Composed Image Retrieval**|Zhenqi He et.al.|[2607.02284](https://arxiv.org/abs/2607.02284)|null|null|
+|**2026-07-02**|**NEUROSYMLAND: Neuro-Symbolic Landing-Site Assessment for Robust and Edge-Deployable UAV Autonomy**|Weixian Qian et.al.|[2607.02277](https://arxiv.org/abs/2607.02277)|null|null|
+|**2026-07-02**|**How wrong is too wrong: A numerical study on the relevance of positional memory in the generalized Langevin equation**|Abhir Mehrotra et.al.|[2607.02268](https://arxiv.org/abs/2607.02268)|null|null|
+|**2026-07-02**|**CheckRLM: Effective Knowledge-Thought Coherence Checking in Retrieval-Augmented Reasoning**|Dingling Xu et.al.|[2607.02262](https://arxiv.org/abs/2607.02262)|**[link](https://github.com/AI9Stars/CheckRLM)**|null|
+|**2026-07-02**|**Quasistatic evolution of cohesive-type fracture**|Vito Crismale et.al.|[2607.02261](https://arxiv.org/abs/2607.02261)|null|null|
+|**2026-07-02**|**A transition-metal qubit in diamond with all-optical control and millisecond quantum memory**|I. M. Morris et.al.|[2607.02258](https://arxiv.org/abs/2607.02258)|null|null|
+|**2026-07-02**|**AgenticSTS: A Bounded-Memory Testbed for Long-Horizon LLM Agents**|Xiangchen Cheng et.al.|[2607.02255](https://arxiv.org/abs/2607.02255)|null|null|
+|**2026-07-02**|**Efficient Large-Scale STEM-EELS Simulations With Torched-TACAW**|Martin Osmera et.al.|[2607.02236](https://arxiv.org/abs/2607.02236)|null|null|
+|**2026-07-02**|**CoFL-S: Spatially Queryable Sector Flow Fields for Local Language-Conditioned Navigation**|Haokun Liu et.al.|[2607.02222](https://arxiv.org/abs/2607.02222)|**[link](https://github.com/ut-dragon-lab/CoFL)**|null|
+|**2026-07-02**|**Affinage: genome-scale mechanistic gene annotation from the published literature**|Matteo Di Bernardo et.al.|[2607.02217](https://arxiv.org/abs/2607.02217)|null|null|
+|**2026-07-02**|**UA-ChatDev: Uncertainty-Aware Multi-Agent Collaboration for Reliable Software Development**|Temitayo Olamilekan Ogunsusi et.al.|[2607.02186](https://arxiv.org/abs/2607.02186)|null|null|
+|**2026-07-02**|**RadiomicNet: A Hybrid Radiomics-Guided Lightweight Architecture for Interpretable Medical Image Segmentation**|Mohammad Amanour Rahman et.al.|[2607.02185](https://arxiv.org/abs/2607.02185)|null|null|
+|**2026-07-02**|**Coherent two-dimensional electronic spectroscopy integrated with confocal back focal plane microscopy**|Trideep Kawde et.al.|[2607.02178](https://arxiv.org/abs/2607.02178)|null|null|
+|**2026-07-02**|**Theory of collective learning in populations of adaptive agents**|Gerhard Jung et.al.|[2607.02171](https://arxiv.org/abs/2607.02171)|null|null|
+|**2026-07-02**|**Efficient PEFT Methods with Adaptive Checkpointing for Vision Models and VLMs on Resource Constrained Consumer-GPUs**|Altay Toktassyn et.al.|[2607.02158](https://arxiv.org/abs/2607.02158)|null|null|
+|**2026-07-02**|**Path-Measure Dynamics of Attention-Driven World Models: A Nonlocal Onsager--Machlup Approach**|Gunn Kim et.al.|[2607.02154](https://arxiv.org/abs/2607.02154)|null|null|
+|**2026-07-02**|**Predicting Early Stages Of Alzheimer's Disease And Identifying Key Biomarkers Using Deep Artificial Neural Network And Ensemble Of Machine Learning Methodologies**|Debopriya Ghosh et.al.|[2607.02142](https://arxiv.org/abs/2607.02142)|null|null|
+|**2026-07-02**|**Electronic Bursting Neuron: design, equations and hardware implementation**|Lev V. Takaishvili et.al.|[2607.02122](https://arxiv.org/abs/2607.02122)|null|null|
+|**2026-07-02**|**ContextNest: Verifiable Context Governance for Autonomous AI Agent**|Misha Sulpovar et.al.|[2607.02116](https://arxiv.org/abs/2607.02116)|null|null|
+|**2026-07-02**|**Planning over Matrix-Factorization MDPs for Candidate Generation**|Mikhail Trapeznikov et.al.|[2607.02115](https://arxiv.org/abs/2607.02115)|null|null|
+|**2026-07-02**|**WBMM: Windowed Batch Matrix Multiplication for Efficient Large Receptive Field Convolution**|Wan Song et.al.|[2607.02097](https://arxiv.org/abs/2607.02097)|**[link](https://github.com/wansong-s/WBMM)**|null|
+|**2026-07-02**|**Evidence-State Rewards for Long-Context Reasoning**|Ya Gao et.al.|[2607.02073](https://arxiv.org/abs/2607.02073)|null|null|
+|**2026-07-02**|**A Memory Efficient Unified Algorithm for Online Learning of Linear Dynamical Systems**|Yuval Ran-Milo et.al.|[2607.02050](https://arxiv.org/abs/2607.02050)|null|null|
+|**2026-07-02**|**Spatio-Temporal and Clinical Conditioning for Fine-Grained Radiology Report Retrieval**|P. Sloan et.al.|[2607.02024](https://arxiv.org/abs/2607.02024)|null|null|
+|**2026-07-02**|**Hidden Forgetting in Continual Multimodal Learning: When Accuracy Survives but Grounding Fails**|Qianyu Chen et.al.|[2607.02020](https://arxiv.org/abs/2607.02020)|null|null|
+|**2026-07-02**|**Mirror Illusion Art**|Xiaopei Zhu et.al.|[2607.02015](https://arxiv.org/abs/2607.02015)|**[link](https://github.com/zxp555/AutoMIA)**|null|
+|**2026-07-02**|**InduceKV: Fixed-Footprint Continual Adaptation of Multimodal LLMs via Inducing KV Memories**|Qianyu Chen et.al.|[2607.02010](https://arxiv.org/abs/2607.02010)|null|null|
+|**2026-07-02**|**Partially-Blind Single-Qubit Classification over a Prototype Hybrid Quantum Network**|Matteo Pasini et.al.|[2607.01998](https://arxiv.org/abs/2607.01998)|null|null|
+|**2026-07-02**|**HVAF Spraying of NiTi Coatings: Microstructure, Phase Transformation and Shape Memory Behavior**|Sneha Samal et.al.|[2607.01997](https://arxiv.org/abs/2607.01997)|null|null|
+|**2026-07-02**|**Scalable and Distributed Silhouette Approximation**|Ilie Sarpe et.al.|[2607.01993](https://arxiv.org/abs/2607.01993)|null|null|
+|**2026-07-02**|**Traceable Fault Diagnosis for Battery Energy Storage Systems via Retrieval-Augmented Multi-Agent O&M Assistant**|Jiangdi Ru et.al.|[2607.01992](https://arxiv.org/abs/2607.01992)|null|null|
+|**2026-07-02**|**Episodic-to-Semantic Consolidation Without Identity Drift**|Xue Qin et.al.|[2607.01988](https://arxiv.org/abs/2607.01988)|null|null|
+|**2026-07-02**|**Do Newer Lightweight CNNs Perform Better Under Resource Constraints? A Controlled Multigenerational Study of Architecture, Initialization, Training Budget, and Efficiency**|Tasnim Shahriar et.al.|[2607.01984](https://arxiv.org/abs/2607.01984)|null|null|
+|**2026-07-02**|**OntoLearner: A Modular Python Library for Ontology Learning with Large Language Models**|Hamed Babaei Giglou et.al.|[2607.01977](https://arxiv.org/abs/2607.01977)|**[link](https://github.com/sciknoworg/OntoLearner)**|null|
+|**2026-07-02**|**LiZAD: A Lightweight Zero-Shot Anomaly Detection Framework for Industrial Manufacturing**|Uzair Khan et.al.|[2607.01949](https://arxiv.org/abs/2607.01949)|**[link](https://github.com/intelligolabs/LiZAD)**|null|
+|**2026-07-02**|**CausalSteward: An Agentic Divide-Conquer-Combine Copilot for Causal Discovery**|Nicholas Tagliapietra et.al.|[2607.01936](https://arxiv.org/abs/2607.01936)|null|null|
+|**2026-07-02**|**A-TMA: Decoupling State-Aware Memory Failures in Long-Term Agent Memory**|Zitong Shi et.al.|[2607.01935](https://arxiv.org/abs/2607.01935)|null|null|
+|**2026-07-02**|**Physics-based self-supervised learning of a deep network for single-shot in-line hologram reconstruction**|Dylan Brault et.al.|[2607.01922](https://arxiv.org/abs/2607.01922)|null|null|
+|**2026-07-02**|**ElephantAgent: Contextual State Continuity in Agentic Systems**|Jiankai Jin et.al.|[2607.01919](https://arxiv.org/abs/2607.01919)|null|null|
+|**2026-07-02**|**ContextSniper: AntTrail's Token-Efficient Code Memory for Repository-Level Program Repair**|Chiwang Luk et.al.|[2607.01916](https://arxiv.org/abs/2607.01916)|null|null|
+|**2026-07-02**|**Rethinking Complexity Metrics for LLM-Integrated Applications: Beyond Source Code**|Zihao Xu et.al.|[2607.01903](https://arxiv.org/abs/2607.01903)|null|null|
+|**2026-07-02**|**Diversity-aware View Partitioning for Scalable VGGT**|Jinsoo Park et.al.|[2607.01885](https://arxiv.org/abs/2607.01885)|null|null|
+|**2026-07-02**|**SAB-LVLM: Significance-Aware Binarization for Large Vision-Language Models**|Qi Lyu et.al.|[2607.01876](https://arxiv.org/abs/2607.01876)|**[link](https://github.com/LyuQi127/SAB_LVLM)**|null|
+|**2026-07-02**|**Evaluating Chunking Strategies for Retrieval-Augmented Generation on Academic Texts**|Valentin J. J. Kreileder et.al.|[2607.01852](https://arxiv.org/abs/2607.01852)|null|null|
+|**2026-07-02**|**CLAP: Closed-Loop Training, Evaluation, and Release Control for Domain Agent Post-training**|Fangfei Li et.al.|[2607.01846](https://arxiv.org/abs/2607.01846)|null|null|
+|**2026-07-02**|**Mixture-of-Parallelisms: Towards Memory-Efficient Training Stack for Mixture-of-Experts Models**|Xuan-Phi Nguyen et.al.|[2607.01844](https://arxiv.org/abs/2607.01844)|null|null|
+|**2026-07-02**|**Lynx: Progressive Speculative Quantization for accelerating KV Transfer in Long-Context Inference**|Wenchen Han et.al.|[2607.01831](https://arxiv.org/abs/2607.01831)|null|null|
+|**2026-07-02**|**Memory Device for Photons by exploiting Brillouin Interactions in Nanowires**|Hashem Zoubi et.al.|[2607.01816](https://arxiv.org/abs/2607.01816)|null|null|
+|**2026-07-02**|**MMIR-TCM: Memory-Integrated Multimodal Inference and Retrieval for TCM Clinical Decision Support**|Lihui Luo et.al.|[2607.01814](https://arxiv.org/abs/2607.01814)|null|null|
+|**2026-07-02**|**Extracting Work from Discrete Quantum Polytropic Processes**|Vishal Anand et.al.|[2607.01811](https://arxiv.org/abs/2607.01811)|null|null|
+|**2026-07-02**|**PARTREP: Learning What to Repeat for Decoder-only LLMs**|Andikawati P Widjaja et.al.|[2607.01792](https://arxiv.org/abs/2607.01792)|null|null|
+|**2026-07-02**|**KRCA: An Efficient Root Cause Analysis System in Hyper-scale Microservice Systems via Agentic AI**|Jiamin Jiang et.al.|[2607.01788](https://arxiv.org/abs/2607.01788)|null|null|
+|**2026-07-02**|**EHHN: An Event-driven Heterogeneous Hypergraph Network for Object-Centric Next Activity Prediction**|Jiaxing Wang et.al.|[2607.01785](https://arxiv.org/abs/2607.01785)|**[link](https://github.com/chenkaitao1112/EHHN)**|null|
+|**2026-07-02**|**Verifiable Knowledge Expansion through Retrieval-Grounded Formal Concept Analysis**|Yujin Yang et.al.|[2607.01773](https://arxiv.org/abs/2607.01773)|null|null|
+|**2026-07-02**|**COMFYCLAW: Self-Evolving Skill Harnesses for Image Generation Workflows**|Zongxia Li et.al.|[2607.01709](https://arxiv.org/abs/2607.01709)|null|null|
+|**2026-07-02**|**From Answer Generators to Reasoning Facilitators: Designing AI Tutors for Mathematical Reasoning in High-Stakes Environments**|Yuming Feng et.al.|[2607.01692](https://arxiv.org/abs/2607.01692)|null|null|
+|**2026-07-02**|**ICDepth: Taming Video Diffusion Models for Video Depth Estimation via In-Context Conditioning**|Xuanhua He et.al.|[2607.01677](https://arxiv.org/abs/2607.01677)|null|null|
+|**2026-07-02**|**Separating Expert Retention from Autonomous Source Inference in Raw-ECG-Replay-Free Continual ECG Deployment**|Yufan Lu et.al.|[2607.01674](https://arxiv.org/abs/2607.01674)|**[link](https://github.com/yufanlu221/IRFE-ECG)**|null|
+|**2026-07-02**|**VeriChat: An Agentic Conversational AI Assistant for Hardware Security Verification**|Dipayan Saha et.al.|[2607.01668](https://arxiv.org/abs/2607.01668)|null|null|
+|**2026-07-02**|**Message Passing Based Two-Timescale Bayesian Learning for Joint Channel and Memory Hardware Impairments Tracking**|Wei Xu et.al.|[2607.01660](https://arxiv.org/abs/2607.01660)|null|null|
+|**2026-07-02**|**Development of a Retrieval-Augmented Generation Virtual Assistant for Enhanced Information Discovery at Rubin Observatory**|Leanne P. Guy et.al.|[2607.01659](https://arxiv.org/abs/2607.01659)|null|null|
+|**2026-07-02**|**PHOENIX: Resilient LLM Training with Hot-Swapping via Zero-Overhead Checkpoint**|Haotian Xie et.al.|[2607.01646](https://arxiv.org/abs/2607.01646)|null|null|
+|**2026-07-02**|**AgentFlow: Building Agent Dependency Graphs for Static Analysis of Agent Programs**|Shenao Wang et.al.|[2607.01640](https://arxiv.org/abs/2607.01640)|null|null|
+|**2026-07-02**|**Autonomous discovery of traffic laws with AI traffic scientists**|Xingyuan Dai et.al.|[2607.01639](https://arxiv.org/abs/2607.01639)|null|null|
+|**2026-07-02**|**3DLS: A 3D Logic-Stacked Architecture for Disaggregated LLM Serving**|Jaehun Lee et.al.|[2607.01617](https://arxiv.org/abs/2607.01617)|null|null|
+|**2026-07-02**|**pykci: A Compact Urban Knowledge Graph for Semantic and Spatial Queries using LLMs**|Huynh Duc An Son Nguyen et.al.|[2607.01605](https://arxiv.org/abs/2607.01605)|null|null|
+|**2026-07-02**|**Verification and Performance Assessment of NuDEAL, a GPU-Accelerated Deterministic Transport Framework on Unstructured Meshes**|Kyung Min Kim et.al.|[2607.01591](https://arxiv.org/abs/2607.01591)|null|null|
+|**2026-07-02**|**Hawk: Harnessing Hardware-Aware Knowledge for High-Performance NPU Kernel Generation**|Junyi Wen et.al.|[2607.01590](https://arxiv.org/abs/2607.01590)|null|null|
+|**2026-07-02**|**DiPS: Dialogue Policy Selection for High-Stakes Persuasion Agents**|Tianyi Zhang et.al.|[2607.01557](https://arxiv.org/abs/2607.01557)|null|null|
 |**2026-07-01**|**Can Language Models Actually Retrieve In-Context? Drowning in Documents at Million Token Scale**|Siddharth Gollapudi et.al.|[2607.01538](https://arxiv.org/abs/2607.01538)|null|null|
 |**2026-07-01**|**IntentTune: Using user demand and personalization to resolve "unknown" query intents for e-commerce search**|Rachith Aiyappa et.al.|[2607.01530](https://arxiv.org/abs/2607.01530)|null|null|
 |**2026-07-01**|**Multi-Head Recurrent Memory Agents**|Jiatong Li et.al.|[2607.01523](https://arxiv.org/abs/2607.01523)|null|null|
@@ -172667,6 +173598,7 @@ layout: default
 |**2026-06-07**|**WARA: Toward Automated Wireless Optimization Research with Closed-Loop LLM Agents**|Yuan Guo et.al.|[2608.14573](https://arxiv.org/abs/2608.14573)|**[link](https://github.com/guoyuan-dotcom/WARA_CUHKSZ)**|null|
 |**2026-07-01**|**A Two-Validator Web Interface for Structured Geometry Figure Annotation**|Sabin-Codrut Badea et.al.|[2608.13569](https://arxiv.org/abs/2608.13569)|null|null|
 |**2026-06-29**|**Does a Language Server Save Tokens for Coding Agents? A Measurement Methodology and Preliminary Study**|Pengcheng Xu et.al.|[2608.13568](https://arxiv.org/abs/2608.13568)|**[link](https://github.com/Poytr1/lsp-vs-grep-token-study)**|null|
+|**2026-07-02**|**Assessment Design in the GenAI Era: The X1-X2-X3 Assessment Pattern for Testing Students' AI Literacy, Learning Outcomes, and Reflection**|Riasat Islam et.al.|[2608.12351](https://arxiv.org/abs/2608.12351)|null|null|
 |**2026-06-13**|**DCBA: Detection of Collaborative Black-Hole Attacks in Connected Dominated Set using Baiting Process**|Lata B T et.al.|[2608.12347](https://arxiv.org/abs/2608.12347)|null|null|
 |**2026-06-05**|**Position: The Alignment Community is Unintentionally Building a Censor's Toolkit**|Sarah Ball et.al.|[2608.12346](https://arxiv.org/abs/2608.12346)|null|null|
 |**2026-05-29**|**When AI Is Your Pastor: A Benchmark for Theological Triage and Pastoral Guidance in Large Language Models**|Alex Chao et.al.|[2608.12324](https://arxiv.org/abs/2608.12324)|**[link](https://github.com/FideAI/fmg-bench)**|**[link](https://huggingface.co/datasets/FideAI)**|
@@ -172756,6 +173688,12 @@ layout: default
 |**2026-07-02**|**Spectral Graph Uncertainty Principles via the Graph Fractional Fourier Transform**|Yu Zhang et.al.|[2607.06574](https://arxiv.org/abs/2607.06574)|null|null|
 |**2026-06-08**|**AI tools in Arab University English classrooms: Looking back and forward**|Mohammed Q. Shormani et.al.|[2607.05403](https://arxiv.org/abs/2607.05403)|null|null|
 |**2026-06-07**|**Ethics and EU AI Act in Cases of Work Disability Risk and Alzheimer's Disease Risk Prediction**|Sami Andberg et.al.|[2607.05402](https://arxiv.org/abs/2607.05402)|null|null|
+|**2026-07-02**|**Git Hash Chain Malleability**|Jacob Ginesin et.al.|[2607.02820](https://arxiv.org/abs/2607.02820)|null|null|
+|**2026-07-02**|**A Systematic Methodology for Evaluating Failure Independence in LLM-Generated Code**|Rodrigo Pato Nogueira et.al.|[2607.02808](https://arxiv.org/abs/2607.02808)|null|null|
+|**2026-07-02**|**Conversational Human Audio-visual Talking Dialogue Generation**|Junhao Song et.al.|[2607.02799](https://arxiv.org/abs/2607.02799)|null|null|
+|**2026-07-02**|**When Does Trial-Real-World Data Fusion Improve Precision? Model Auditing and Selection-Aware Inference for Adaptive-TMLE**|M. Ehsan Karim et.al.|[2607.02787](https://arxiv.org/abs/2607.02787)|**[link](https://github.com/ehsanx/atmle-efficiency)**|null|
+|**2026-07-02**|**First measurement of flux of the neutron background induced by accelerated neutrinos at the J-PARC facility**|Hiroshi Ito et.al.|[2607.02783](https://arxiv.org/abs/2607.02783)|null|null|
+|**2026-07-02**|**Automated Data Readiness for Scientific AI**|Sean R. Wilkinson et.al.|[2607.02771](https://arxiv.org/abs/2607.02771)|null|null|
 |**2026-07-02**|**Gemma 4 Technical Report**|Gemma Team et.al.|[2607.02770](https://arxiv.org/abs/2607.02770)|null|null|
 |**2026-07-02**|**MorphQuad: Morphable Quadrotor for Superhuman Maneuverability, Manipulation, and Resiliency**|Jose Diaz Peon Gonzalez Pacheco et.al.|[2607.02764](https://arxiv.org/abs/2607.02764)|null|null|
 |**2026-07-02**|**Gendered Pixels: Exploring Gender Differences in Computer-Mediated Self-Presentation among Douyu Live Streamers**|Mengxiao Zhu et.al.|[2607.02760](https://arxiv.org/abs/2607.02760)|null|null|
@@ -184013,22 +184951,84 @@ layout: default
 |**2026-05-23**|**Benchmarking the Personalization Capabilities of Large Language Models**|Ashutosh Srivastava et.al.|[2607.20471](https://arxiv.org/abs/2607.20471)|null|null|
 |**2026-05-20**|**InferenceBench: A Benchmark for Open-Ended LLM Inference Optimization by AI Agents**|Jehyeok Yeon et.al.|[2607.20468](https://arxiv.org/abs/2607.20468)|null|null|
 |**2026-05-19**|**JAXBench: Benchmarking Autonomous TPU Kernel Optimization**|Arya Tschand et.al.|[2607.20466](https://arxiv.org/abs/2607.20466)|null|null|
+|**2026-07-02**|**LAARA: Layer-Aware Adaptive Rank Allocation for Parameter-Efficient Fine-Tuning**|Ashutosh Tripathi et.al.|[2607.19391](https://arxiv.org/abs/2607.19391)|null|null|
 |**2026-05-22**|**Information Discernment in Large Language Models**|Joshua Ashkinaze et.al.|[2607.19355](https://arxiv.org/abs/2607.19355)|null|null|
+|**2026-07-02**|**Deep Reinforcement Learning to Master the Asymmetric Strategy of Baghchal**|Ranjit Raut et.al.|[2607.18296](https://arxiv.org/abs/2607.18296)|null|null|
 |**2026-06-30**|**BearingNAS: Obtaining In-Sensor Intelligent Fault Diagnosis Systems for Bearings Using a Laptop**|Andrea Mattia Garavagno et.al.|[2607.18287](https://arxiv.org/abs/2607.18287)|null|null|
 |**2026-06-30**|**Compressing What Matters: Neuron Importance Meets Data-Aware Low Rank Approximation for Language Model Compression**|Athanasios Ntovas et.al.|[2607.18284](https://arxiv.org/abs/2607.18284)|null|null|
 |**2026-05-19**|**MUX: Continuous Reasoning via Multiplexed Tokens**|Ayhan Suleymanzade et.al.|[2607.18264](https://arxiv.org/abs/2607.18264)|null|null|
 |**2026-05-15**|**Accurate and Efficient Long-Term Memory for LLM Agents**|Zicheng Zhao et.al.|[2607.16211](https://arxiv.org/abs/2607.16211)|null|null|
+|**2026-07-02**|**Why Do Light Nuclei Survive at the Large Hadron Collider?**|Sushanta Tripathy et.al.|[2607.09733](https://arxiv.org/abs/2607.09733)|null|null|
 |**2026-06-27**|**The Ramanujan Challenge For AI**|Michael Shalyt et.al.|[2607.09721](https://arxiv.org/abs/2607.09721)|null|null|
 |**2026-06-23**|**The Verifier is the Curriculum: Precision Sets the Return on Search in Code Self-Distillation**|Chenyu Zhou et.al.|[2607.09709](https://arxiv.org/abs/2607.09709)|null|null|
 |**2026-06-17**|**Prioritizing Search Space Regions in the Low Autocorrelation Binary Sequences Problem**|Blaž Pšeničnik et.al.|[2607.09688](https://arxiv.org/abs/2607.09688)|null|null|
 |**2026-06-15**|**Transfer Learning Across Policy Regimes in Adaptive Multi-Agent Systems**|Roberto Garrone et.al.|[2607.09685](https://arxiv.org/abs/2607.09685)|null|null|
+|**2026-07-02**|**Realized Rank Certificates for Matchstick Frameworks and Insertion Edges**|Mike Winkler et.al.|[2607.06576](https://arxiv.org/abs/2607.06576)|null|null|
 |**2026-06-26**|**Value of Information under Imprecise Probabilities: Decision-Rule-Specific Values and Fixed-Measure Envelopes on a Credal Set**|Rowan Iskandar et.al.|[2607.06570](https://arxiv.org/abs/2607.06570)|null|null|
+|**2026-07-02**|**Grover-Based PLS: AUD and Beamforming with Artificial Noise in CD-NOMA**|Deemah H. Tashman et.al.|[2607.05429](https://arxiv.org/abs/2607.05429)|null|null|
 |**2026-06-08**|**AI tools in Arab University English classrooms: Looking back and forward**|Mohammed Q. Shormani et.al.|[2607.05403](https://arxiv.org/abs/2607.05403)|null|null|
+|**2026-07-02**|**SwarmResearch: Orchestrating Coding Agents for Open-Ended Discovery**|Yuvraj Virk et.al.|[2607.02807](https://arxiv.org/abs/2607.02807)|null|null|
+|**2026-07-02**|**The Habitable Worlds Observatory Technology Development Plan**|Matthew Bolcar et.al.|[2607.02773](https://arxiv.org/abs/2607.02773)|null|null|
+|**2026-07-02**|**Doom Researching: A Conceptual Framework for Repetitive AI-Assisted Information Seeking, Cognitive Offloading, and the Illusion of Knowing**|Santosh Premi Adhikari et.al.|[2607.02723](https://arxiv.org/abs/2607.02723)|null|null|
+|**2026-07-02**|**Multistage Rocket Optimization, Geophysics, and the Spacefaring Envelope of Habitable Super-Earths**|Sanjoy M. Som et.al.|[2607.02691](https://arxiv.org/abs/2607.02691)|null|null|
+|**2026-07-02**|**S-EMBER: A Large-Scale Benchmark for Streaming Egocentric Memory Retrieval**|Xiaodong Wang et.al.|[2607.02689](https://arxiv.org/abs/2607.02689)|null|null|
+|**2026-07-02**|**The Longest-period Young Transiting Exoplanets. A Duo of Puffy Giants inside a Debris Disk**|Carlos del Burgo et.al.|[2607.02685](https://arxiv.org/abs/2607.02685)|null|null|
+|**2026-07-02**|**The MIRI Early Obscured-AGN Wide Survey (MEOW): A Population of Hidden AGN at $z \gtrsim 5$ Revealed by JWST/MIRI Imaging**|Gene C. K. Leung et.al.|[2607.02666](https://arxiv.org/abs/2607.02666)|null|null|
+|**2026-07-02**|**Dark Matter in the General 2HDM with Extra Top Yukawa Couplings**|Leon M. G. de la Vega et.al.|[2607.02659](https://arxiv.org/abs/2607.02659)|null|null|
+|**2026-07-02**|**The largest sample of AGN outflows in dwarf galaxies using DESI DR1**|V. Rodríguez Morales et.al.|[2607.02655](https://arxiv.org/abs/2607.02655)|null|null|
+|**2026-07-02**|**First Search for Kaluza-Klein Gravitons and Radion Using Planck Data**|Alexander P. Cassem et.al.|[2607.02651](https://arxiv.org/abs/2607.02651)|null|null|
+|**2026-07-02**|**Interpreting Parton Distributions with Shapley Values**|Raphaël Bonnet-Guerrini et.al.|[2607.02647](https://arxiv.org/abs/2607.02647)|null|null|
 |**2026-07-01**|**MLIR for Quantum Beyond Gate Cancellation: Quantum Circuit Mapping Reimagined**|Matthias Reumann et.al.|[2607.02616](https://arxiv.org/abs/2607.02616)|**[link](https://github.com/munich-quantum-toolkit/core)**|null|
 |**2026-07-01**|**Better Together, in the Right Order: Classical-then-LLM Optimization for SE**|Srinath Srinivasan et.al.|[2607.02583](https://arxiv.org/abs/2607.02583)|null|null|
 |**2026-06-25**|**CUORE Data Release for ML Applications: Pulse Shape Analysis Dataset**|CUORE Collaboration et.al.|[2607.02548](https://arxiv.org/abs/2607.02548)|null|null|
 |**2026-06-24**|**ETALE: Evolving Topology with Accelerated Lock-free Execution for Dynamic Graph ANN Search on GPUs**|Dongfang Zhao et.al.|[2607.02543](https://arxiv.org/abs/2607.02543)|null|null|
 |**2026-06-14**|**Precessing magnetic particles as ac magnetic field sensors**|A T M Anishur Rahman et.al.|[2607.02532](https://arxiv.org/abs/2607.02532)|null|null|
+|**2026-07-02**|**Alignment Is All You Need For X-to-4D Generation**|Qiaowei Miao et.al.|[2607.02516](https://arxiv.org/abs/2607.02516)|null|null|
+|**2026-07-02**|**Program-as-Weights: A Programming Paradigm for Fuzzy Functions**|Wentao Zhang et.al.|[2607.02512](https://arxiv.org/abs/2607.02512)|null|null|
+|**2026-07-02**|**Seek to Segment: Active Perception for Panoramic Referring Segmentation**|Song Tang et.al.|[2607.02497](https://arxiv.org/abs/2607.02497)|null|null|
+|**2026-07-02**|**G-RRM: Guiding Symbolic Solvers with Recurrent Reasoning Models**|Timo Bertram et.al.|[2607.02491](https://arxiv.org/abs/2607.02491)|null|null|
+|**2026-07-02**|**Identifying $Σ(1380)$ and $Σ(1430)$ in the $J/ψ\to Λπ\barΣ$ reaction**|Wen-Tao Lyu et.al.|[2607.02485](https://arxiv.org/abs/2607.02485)|null|null|
+|**2026-07-02**|**Automated logical Clifford gadgets for heterogeneous architectures via chain maps**|Asmae Benhemou et.al.|[2607.02482](https://arxiv.org/abs/2607.02482)|null|null|
+|**2026-07-02**|**SPIRAL-360: Stratified Panoramic Instruction Replay and Angular Learning for Visual Grounding**|Jingtao Xu et.al.|[2607.02479](https://arxiv.org/abs/2607.02479)|null|null|
+|**2026-07-02**|**A First Indication of Low-Energy Solar Neutrino-Electron Scattering with PandaX-4T Run 2 Data**|PandaX Collaboration et.al.|[2607.02405](https://arxiv.org/abs/2607.02405)|null|null|
+|**2026-07-02**|**DecompRL: Solving Harder Problems by Learning Modular Code Generation**|Juliette Decugis et.al.|[2607.02390](https://arxiv.org/abs/2607.02390)|null|null|
+|**2026-07-02**|**Bringing Agentic Search to Earth Observation Data Discovery**|Minghan Yu et.al.|[2607.02387](https://arxiv.org/abs/2607.02387)|null|null|
+|**2026-07-02**|**MEDIAREF: A Public Knowledge Store for Media Background Checks**|Benjamin Nichols et.al.|[2607.02383](https://arxiv.org/abs/2607.02383)|**[link](https://github.com/nedjmaou/mediaref)**|null|
+|**2026-07-02**|**Symmetry Analysis of Compact Tetraquark States and Implications for the Fully Charm Candidates $X(6600)$, $X(6900)$, and $X(7100)$**|Shuai Yin et.al.|[2607.02382](https://arxiv.org/abs/2607.02382)|null|null|
+|**2026-07-02**|**The Weight Distribution of the Third-Order Reed-Muller Code of Length 2048**|Kirill Khoruzhii et.al.|[2607.02365](https://arxiv.org/abs/2607.02365)|null|null|
+|**2026-07-02**|**Assessing Ultra-Cool Dwarf Contamination in Photometrically Selected High-Redshift Galaxy Samples**|Onnalin Innala et.al.|[2607.02354](https://arxiv.org/abs/2607.02354)|null|null|
+|**2026-07-02**|**Quantum Limits to Ground-State Cooling of Traveling Hypersound Phonons**|Juntong Yang et.al.|[2607.02350](https://arxiv.org/abs/2607.02350)|null|null|
+|**2026-07-02**|**SkillFuzz: Fuzzing Skill Composition for Implicit Intents Discovery in Open Skill Marketplaces**|Jinwei Hu et.al.|[2607.02345](https://arxiv.org/abs/2607.02345)|null|null|
+|**2026-07-02**|**The VLA-COSMOS 3 GHz Large Project: Polarised source counts and catalogue**|S. Ranchod et.al.|[2607.02342](https://arxiv.org/abs/2607.02342)|null|null|
+|**2026-07-02**|**Graph-Based Nearest-Neighbor Search with Recall Guarantees Using Graph Spanners**|Minghao Li et.al.|[2607.02338](https://arxiv.org/abs/2607.02338)|null|null|
+|**2026-07-02**|**NEvo: Neural-Guided Evolutionary Video Synthesis for Dynamic Visual Selectivity**|Yingtian Tang et.al.|[2607.02317](https://arxiv.org/abs/2607.02317)|null|null|
+|**2026-07-02**|**Hybridizing a Grouping Metaheuristic with Reinforcement Learning for the One-Dimensional Bin Packing Problem**|Zitouni Rania et.al.|[2607.02315](https://arxiv.org/abs/2607.02315)|null|null|
+|**2026-07-02**|**Search-based Testing of Vision Language Models for In-Car Scene Understanding**|Lev Sorokin et.al.|[2607.02300](https://arxiv.org/abs/2607.02300)|null|null|
+|**2026-07-02**|**Differentiable inverse design of short-range order in high-entropy alloys: from target sro to target property**|Tiancheng Ding et.al.|[2607.02219](https://arxiv.org/abs/2607.02219)|null|null|
+|**2026-07-02**|**Complexity-Scalable Direct Geolocation and Cancellation of Terrestrial GNSS Jammers: Single-Satellite and Multi-Antenna Experiments in Low Earth Orbit**|Giacomo Pojani et.al.|[2607.02190](https://arxiv.org/abs/2607.02190)|null|null|
+|**2026-07-02**|**Searching for single production of a vector-like $Y$ quark decaying into $bW$ at the FCC-eh**|Liangliang Shang et.al.|[2607.02177](https://arxiv.org/abs/2607.02177)|null|null|
+|**2026-07-02**|**Faster Cache-Efficient Pattern Matching for Deterministic Wheeler Pangenome Graphs**|Riccardo Maso et.al.|[2607.02113](https://arxiv.org/abs/2607.02113)|null|null|
+|**2026-07-02**|**DeepGaze3.5-VL: Modeling Scanpaths via Autoregressive Token Prediction**|Susmit Agrawal et.al.|[2607.02083](https://arxiv.org/abs/2607.02083)|null|null|
+|**2026-07-02**|**Evolutionary Wave Function Collapse**|Dipika Rajesh et.al.|[2607.02082](https://arxiv.org/abs/2607.02082)|null|null|
+|**2026-07-02**|**WavePID: Low-energy flavor identification using single-PMT time series in IceCube**|The IceCube Collaboration et.al.|[2607.02078](https://arxiv.org/abs/2607.02078)|null|null|
+|**2026-07-02**|**Testing Gravity with Binary Pulsars in the SKA Era**|V. Venkatraman Krishnan et.al.|[2607.02064](https://arxiv.org/abs/2607.02064)|null|null|
+|**2026-07-02**|**Towards Load-Aware Prefill Deflection for Disaggregated LLM Serving**|Shrikara Arun et.al.|[2607.02043](https://arxiv.org/abs/2607.02043)|null|null|
+|**2026-07-02**|**Real-weighted Diameter and Eccentricity of Minor-free and Bounded VC-dimension Graphs in Truly Subquadratic Time**|Da Wei Zheng et.al.|[2607.01926](https://arxiv.org/abs/2607.01926)|null|null|
+|**2026-07-02**|**Dynamics of Self-Interacting Dark Sectors**|Esau Cervantes et.al.|[2607.01920](https://arxiv.org/abs/2607.01920)|null|null|
+|**2026-07-02**|**ContextSniper: AntTrail's Token-Efficient Code Memory for Repository-Level Program Repair**|Chiwang Luk et.al.|[2607.01916](https://arxiv.org/abs/2607.01916)|null|null|
+|**2026-07-02**|**CamoNAS: Neural Architecture Search for Enhanced Camouflaged Object Detection**|Dawei Ren et.al.|[2607.01870](https://arxiv.org/abs/2607.01870)|**[link](https://github.com/rendaweiSIMIT/CamoNAS)**|null|
+|**2026-07-02**|**Decoupling Code Complexity from Newcomer Participation: A Causal Study of AI Coding Agent Adoption in OSS**|Weiwei Xu et.al.|[2607.01810](https://arxiv.org/abs/2607.01810)|null|null|
+|**2026-07-02**|**KRCA: An Efficient Root Cause Analysis System in Hyper-scale Microservice Systems via Agentic AI**|Jiamin Jiang et.al.|[2607.01788](https://arxiv.org/abs/2607.01788)|null|null|
+|**2026-07-02**|**When Algebraic Symmetry Breaking Meets Solvers: An Experimental Study**|Madalina Erascu et.al.|[2607.01726](https://arxiv.org/abs/2607.01726)|null|null|
+|**2026-07-02**|**A global girth obstruction for Garg--Mineyev taiko product structures**|Henry Shin et.al.|[2607.01716](https://arxiv.org/abs/2607.01716)|null|null|
+|**2026-07-02**|**Self-Referential $K$-SAT and the Finite Analogue of Gödel's Incompleteness Theorem**|Wen Fang et.al.|[2607.01671](https://arxiv.org/abs/2607.01671)|null|null|
+|**2026-07-02**|**Periodic Radio Technosignature Search toward 3I/ATLAS with FAST**|Jian-Kang Li et.al.|[2607.01666](https://arxiv.org/abs/2607.01666)|null|null|
+|**2026-07-02**|**Substrate-Agnostic 3x: Biosignatures, Technosignatures, Ecologies**|Lukáš Likavčan et.al.|[2607.01664](https://arxiv.org/abs/2607.01664)|null|null|
+|**2026-07-02**|**Development of a Retrieval-Augmented Generation Virtual Assistant for Enhanced Information Discovery at Rubin Observatory**|Leanne P. Guy et.al.|[2607.01659](https://arxiv.org/abs/2607.01659)|null|null|
+|**2026-07-02**|**Study of ZZ and ZH production in the bb$ττ$ final state and search for high-mass spin-0 and spin-1 resonances in proton-proton collisions at $\sqrt{s}$ = 13 TeV**|CMS Collaboration et.al.|[2607.01589](https://arxiv.org/abs/2607.01589)|null|null|
+|**2026-07-02**|**Symbolic Discovery of Iterative Algorithms: A Continuous Latent Space Bayesian Optimization Framework**|Tongjia Liu et.al.|[2607.01552](https://arxiv.org/abs/2607.01552)|null|null|
+|**2026-07-02**|**MMAO: Mechanism and Stability Analysis of Metabolic Closed-Loop Metaheuristics**|Jinliang Xu et.al.|[2607.01551](https://arxiv.org/abs/2607.01551)|null|null|
+|**2026-07-02**|**Evolutionary Feature Engineering for Structured Data**|Ege Onur Taga et.al.|[2607.01548](https://arxiv.org/abs/2607.01548)|null|null|
 |**2026-07-01**|**MMAO-Cls: Metabolic Multi-Agent Optimization for Joint Feature Selection and Classifier Tuning**|Jinliang Xu et.al.|[2607.01539](https://arxiv.org/abs/2607.01539)|null|null|
 |**2026-07-01**|**IntentTune: Using user demand and personalization to resolve "unknown" query intents for e-commerce search**|Rachith Aiyappa et.al.|[2607.01530](https://arxiv.org/abs/2607.01530)|null|null|
 |**2026-07-01**|**Overthink-Triggered Slowdown Attacks on LVLM-Based Robotic Systems**|Qiang Han et.al.|[2607.01518](https://arxiv.org/abs/2607.01518)|null|null|
