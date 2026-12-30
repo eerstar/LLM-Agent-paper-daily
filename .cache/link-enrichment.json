@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 943,
-    "elapsed_seconds": 95.18,
-    "finished_at": 1798552783.486068,
-    "found": 4,
+    "deferred": 928,
+    "elapsed_seconds": 95.947,
+    "finished_at": 1798636310.1110773,
+    "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
     "updated_rows": 7
   },
-  "next_request_at": 1798552785.569706,
+  "next_request_at": 1798636312.1934125,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -16505,6 +16505,246 @@
       "result": null,
       "retry_after": 1798553683.4697032,
       "status": "transient_error"
+    },
+    "2603.06564": {
+      "last_attempt": 1798636217.689438,
+      "result": null,
+      "retry_after": 1801228217.9896805,
+      "status": "not_found"
+    },
+    "2603.06565": {
+      "last_attempt": 1798636220.0897837,
+      "result": null,
+      "retry_after": 1801228220.362191,
+      "status": "not_found"
+    },
+    "2603.06566": {
+      "last_attempt": 1798636222.4623327,
+      "result": null,
+      "retry_after": 1798637122.7596407,
+      "status": "transient_error"
+    },
+    "2603.06567": {
+      "last_attempt": 1798636224.8598003,
+      "result": null,
+      "retry_after": 1801228225.21973,
+      "status": "not_found"
+    },
+    "2603.06568": {
+      "last_attempt": 1798636227.3198764,
+      "result": null,
+      "retry_after": 1801228227.5822616,
+      "status": "not_found"
+    },
+    "2603.06570": {
+      "last_attempt": 1798636229.6824207,
+      "result": "https://github.com/aperezr20/sureon",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06572": {
+      "last_attempt": 1798636232.1328354,
+      "result": null,
+      "retry_after": 1801228232.4381077,
+      "status": "not_found"
+    },
+    "2603.06575": {
+      "last_attempt": 1798636234.538225,
+      "result": null,
+      "retry_after": 1801228234.7306135,
+      "status": "not_found"
+    },
+    "2603.06576": {
+      "last_attempt": 1798636236.8307555,
+      "result": null,
+      "retry_after": 1798637137.1186411,
+      "status": "transient_error"
+    },
+    "2603.06577": {
+      "last_attempt": 1798636239.218776,
+      "result": null,
+      "retry_after": 1798637139.583659,
+      "status": "transient_error"
+    },
+    "2603.06771": {
+      "last_attempt": 1798636241.6838062,
+      "result": null,
+      "retry_after": 1801228241.995923,
+      "status": "not_found"
+    },
+    "2603.06773": {
+      "last_attempt": 1798636244.0960464,
+      "result": null,
+      "retry_after": 1798637144.3935957,
+      "status": "transient_error"
+    },
+    "2603.06798": {
+      "last_attempt": 1798636246.4937208,
+      "result": null,
+      "retry_after": 1801228246.7058265,
+      "status": "not_found"
+    },
+    "2603.06801": {
+      "last_attempt": 1798636248.8059747,
+      "result": null,
+      "retry_after": 1801228249.0166106,
+      "status": "not_found"
+    },
+    "2603.06809": {
+      "last_attempt": 1798636251.1167648,
+      "result": null,
+      "retry_after": 1801228251.3099792,
+      "status": "not_found"
+    },
+    "2603.06810": {
+      "last_attempt": 1798636253.4101176,
+      "result": null,
+      "retry_after": 1801228253.6546588,
+      "status": "not_found"
+    },
+    "2603.06813": {
+      "last_attempt": 1798636255.7547886,
+      "result": null,
+      "retry_after": 1801228256.0315406,
+      "status": "not_found"
+    },
+    "2603.06828": {
+      "last_attempt": 1798636258.1316757,
+      "result": null,
+      "retry_after": 1801228258.3276253,
+      "status": "not_found"
+    },
+    "2603.06837": {
+      "last_attempt": 1798636260.427755,
+      "result": null,
+      "retry_after": 1801228260.656067,
+      "status": "not_found"
+    },
+    "2603.06855": {
+      "last_attempt": 1798636262.7561853,
+      "result": null,
+      "retry_after": 1801228263.0015554,
+      "status": "not_found"
+    },
+    "2603.06856": {
+      "last_attempt": 1798636265.1016884,
+      "result": null,
+      "retry_after": 1801228265.3236344,
+      "status": "not_found"
+    },
+    "2603.06859": {
+      "last_attempt": 1798636267.4237971,
+      "result": null,
+      "retry_after": 1798637167.821893,
+      "status": "transient_error"
+    },
+    "2603.06869": {
+      "last_attempt": 1798636269.9220264,
+      "result": null,
+      "retry_after": 1798637170.2046082,
+      "status": "transient_error"
+    },
+    "2603.06874": {
+      "last_attempt": 1798636272.3047662,
+      "result": null,
+      "retry_after": 1801228272.5278766,
+      "status": "not_found"
+    },
+    "2603.06902": {
+      "last_attempt": 1798636274.6280208,
+      "result": null,
+      "retry_after": 1801228274.8715725,
+      "status": "not_found"
+    },
+    "2603.06903": {
+      "last_attempt": 1798636276.9717212,
+      "result": "https://github.com/Bofill-De-Ros-Lab/HIDDENdb",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.06918": {
+      "last_attempt": 1798636279.3992107,
+      "result": null,
+      "retry_after": 1801228279.7383673,
+      "status": "not_found"
+    },
+    "2603.06926": {
+      "last_attempt": 1798636281.8385193,
+      "result": null,
+      "retry_after": 1801228282.0546381,
+      "status": "not_found"
+    },
+    "2603.06927": {
+      "last_attempt": 1798636284.1547909,
+      "result": null,
+      "retry_after": 1801228284.368866,
+      "status": "not_found"
+    },
+    "2603.06931": {
+      "last_attempt": 1798636286.4690025,
+      "result": null,
+      "retry_after": 1801228286.727743,
+      "status": "not_found"
+    },
+    "2603.06963": {
+      "last_attempt": 1798636288.8278792,
+      "result": null,
+      "retry_after": 1801228289.0278623,
+      "status": "not_found"
+    },
+    "2603.06964": {
+      "last_attempt": 1798636291.1279824,
+      "result": null,
+      "retry_after": 1801228291.3653092,
+      "status": "not_found"
+    },
+    "2603.06977": {
+      "last_attempt": 1798636293.465455,
+      "result": null,
+      "retry_after": 1798637193.763226,
+      "status": "transient_error"
+    },
+    "2603.06982": {
+      "last_attempt": 1798636295.8634095,
+      "result": null,
+      "retry_after": 1801228296.1812775,
+      "status": "not_found"
+    },
+    "2603.06983": {
+      "last_attempt": 1798636298.2813983,
+      "result": null,
+      "retry_after": 1801228298.5146415,
+      "status": "not_found"
+    },
+    "2603.06986": {
+      "last_attempt": 1798636300.6147885,
+      "result": null,
+      "retry_after": 1801228300.891898,
+      "status": "not_found"
+    },
+    "2603.06990": {
+      "last_attempt": 1798636302.9920187,
+      "result": null,
+      "retry_after": 1801228303.2191722,
+      "status": "not_found"
+    },
+    "2603.06996": {
+      "last_attempt": 1798636305.3193157,
+      "result": null,
+      "retry_after": 1801228305.5179482,
+      "status": "not_found"
+    },
+    "2603.07000": {
+      "last_attempt": 1798636307.618076,
+      "result": null,
+      "retry_after": 1801228307.7946448,
+      "status": "not_found"
+    },
+    "2603.07003": {
+      "last_attempt": 1798636309.894765,
+      "result": null,
+      "retry_after": 1801228310.0934098,
+      "status": "not_found"
     }
   },
   "retry_after": 1795622751.1325839,

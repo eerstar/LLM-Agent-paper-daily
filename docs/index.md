@@ -47627,7 +47627,7 @@ layout: default
 |**2026-03-06**|**Multimodal Large Language Models as Image Classifiers**|Nikita Kisel et.al.|[2603.06578](http://arxiv.org/abs/2603.06578)|**[link](https://github.com/dreamboxtech/AI-Assisted-Radiology-Reporting-System)**|null|
 |**2026-03-06**|**Omni-Diffusion: Unified Multimodal Understanding and Generation with Masked Discrete Diffusion**|Lijiang Li et.al.|[2603.06577](http://arxiv.org/abs/2603.06577)|null|null|
 |**2026-03-06**|**Fly360: Omnidirectional Obstacle Avoidance within Drone View**|Xiangkai Zhang et.al.|[2603.06573](http://arxiv.org/abs/2603.06573)|**[link](https://github.com/Insta360-Research-Team/Fly360)**|null|
-|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|null|null|
+|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|**[link](https://github.com/aperezr20/sureon)**|null|
 |**2026-03-06**|**Penguin-VL: Exploring the Efficiency Limits of VLM with LLM-based Vision Encoders**|Boqiang Zhang et.al.|[2603.06569](http://arxiv.org/abs/2603.06569)|**[link](https://github.com/tencent-ailab/Penguin-VL)**|null|
 |**2026-03-06**|**A recipe for scalable attention-based MLIPs: unlocking long-range accuracy with all-to-all node attention**|Eric Qu et.al.|[2603.06567](http://arxiv.org/abs/2603.06567)|null|null|
 |**2026-03-06**|**EgoReasoner: Learning Egocentric 4D Reasoning via Task-Adaptive Structured Thinking**|Fangrui Zhu et.al.|[2603.06561](http://arxiv.org/abs/2603.06561)|null|null|
@@ -52113,7 +52113,7 @@ layout: default
 |**2026-03-07**|**ADAS-TO: A Large-Scale Multimodal Naturalistic Dataset and Empirical Characterization of Human Takeovers during ADAS Engagement**|Yuhang Wang et.al.|[2603.06986](http://arxiv.org/abs/2603.06986)|null|null|
 |**2026-03-07**|**Different polarized components of the quasar 3C 286 revealed by FAST**|Pengfu Tian et.al.|[2603.06983](http://arxiv.org/abs/2603.06983)|null|null|
 |**2026-03-07**|**Qronecker: A Certifiable Kronecker Compression Primitive for Quantum-Chemistry Hamiltonians**|Yuqi Zhang et.al.|[2603.06963](http://arxiv.org/abs/2603.06963)|null|null|
-|**2026-03-06**|**HIDDENdb: Co-dependency database reveals a plethora of genetic and protein interactions**|Iresha De Silva et.al.|[2603.06903](http://arxiv.org/abs/2603.06903)|null|null|
+|**2026-03-06**|**HIDDENdb: Co-dependency database reveals a plethora of genetic and protein interactions**|Iresha De Silva et.al.|[2603.06903](http://arxiv.org/abs/2603.06903)|**[link](https://github.com/Bofill-De-Ros-Lab/HIDDENdb)**|null|
 |**2026-03-06**|**Step-Level Visual Grounding Faithfulness Predicts Out-of-Distribution Generalization in Long-Horizon Vision-Language Models**|Md Ashikur Rahman et.al.|[2603.06828](http://arxiv.org/abs/2603.06828)|null|null|
 |**2026-03-06**|**Effect of front surface engineering on high energy electron, X-ray and heavy ion generation from Relativistic laser interaction with thick high-Z targets**|J. Twardowski et.al.|[2603.06809](http://arxiv.org/abs/2603.06809)|null|null|
 |**2026-03-06**|**RAMoEA-QA: Hierarchical Specialization for Robust Respiratory Audio Question Answering**|Gaia A. Bertolino et.al.|[2603.06542](http://arxiv.org/abs/2603.06542)|null|**[link](https://huggingface.co/gab62-cam/RAMoEA-QA)**|
@@ -81765,7 +81765,7 @@ layout: default
 |**2026-03-06**|**Multimodal Large Language Models as Image Classifiers**|Nikita Kisel et.al.|[2603.06578](http://arxiv.org/abs/2603.06578)|**[link](https://github.com/dreamboxtech/AI-Assisted-Radiology-Reporting-System)**|null|
 |**2026-03-06**|**Omni-Diffusion: Unified Multimodal Understanding and Generation with Masked Discrete Diffusion**|Lijiang Li et.al.|[2603.06577](http://arxiv.org/abs/2603.06577)|null|null|
 |**2026-03-06**|**BEVLM: Distilling Semantic Knowledge from LLMs into Bird's-Eye View Representations**|Thomas Monninger et.al.|[2603.06576](http://arxiv.org/abs/2603.06576)|null|null|
-|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|null|null|
+|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|**[link](https://github.com/aperezr20/sureon)**|null|
 |**2026-03-06**|**Penguin-VL: Exploring the Efficiency Limits of VLM with LLM-based Vision Encoders**|Boqiang Zhang et.al.|[2603.06569](http://arxiv.org/abs/2603.06569)|**[link](https://github.com/tencent-ailab/Penguin-VL)**|null|
 |**2026-03-06**|**Data-Driven Trends and Subpopulations in the Gravitational Wave Binary Black Hole Merger Population with UMAP**|A. J. Amsellem et.al.|[2603.06566](http://arxiv.org/abs/2603.06566)|null|null|
 |**2026-03-06**|**Boosting deep Reinforcement Learning using pretraining with Logical Options**|Zihan Ye et.al.|[2603.06565](http://arxiv.org/abs/2603.06565)|null|null|
@@ -98125,7 +98125,7 @@ layout: default
 |**2026-03-06**|**MindfulAgents: Personalizing Mindfulness Meditation via an Expert-Aligned Multi-Agent System**|Mengyuan et.al.|[2603.06926](http://arxiv.org/abs/2603.06926)|null|null|
 |**2026-03-06**|**T2Nav Algebraic Topology Aware Temporal Graph Memory and Loop Detection for ZeroShot Visual Navigation**|Quang-Anh N. D. et.al.|[2603.06918](http://arxiv.org/abs/2603.06918)|null|null|
 |**2026-03-06**|**Empowering Locally Deployable Medical Agent via State Enhanced Logical Skills for FHIR-based Clinical Tasks**|Wanrong Yang et.al.|[2603.06902](http://arxiv.org/abs/2603.06902)|null|null|
-|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|null|null|
+|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|**[link](https://github.com/aperezr20/sureon)**|null|
 |**2026-03-06**|**Boosting deep Reinforcement Learning using pretraining with Logical Options**|Zihan Ye et.al.|[2603.06565](http://arxiv.org/abs/2603.06565)|null|null|
 |**2026-03-06**|**On a PDE model for Learning in Stochastic Market Entry Games**|Esther Bou Dagher et.al.|[2603.06514](http://arxiv.org/abs/2603.06514)|null|null|
 |**2026-03-06**|**Beyond Rows to Reasoning: Agentic Retrieval for Multimodal Spreadsheet Understanding and Editing**|Anmol Gulati et.al.|[2603.06503](http://arxiv.org/abs/2603.06503)|null|null|
@@ -127708,7 +127708,7 @@ layout: default
 |**2026-03-07**|**How to Steal Reasoning Without Reasoning Traces**|Tingwei Zhang et.al.|[2603.07267](http://arxiv.org/abs/2603.07267)|null|null|
 |**2026-03-07**|**Towards Network-Aware Operation of Integrated Energy Systems: A Comprehensive Review**|Alessandra Parisio et.al.|[2603.07266](http://arxiv.org/abs/2603.07266)|null|null|
 |**2026-03-06**|**BEVLM: Distilling Semantic Knowledge from LLMs into Bird's-Eye View Representations**|Thomas Monninger et.al.|[2603.06576](http://arxiv.org/abs/2603.06576)|null|null|
-|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|null|null|
+|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|**[link](https://github.com/aperezr20/sureon)**|null|
 |**2026-03-06**|**Penguin-VL: Exploring the Efficiency Limits of VLM with LLM-based Vision Encoders**|Boqiang Zhang et.al.|[2603.06569](http://arxiv.org/abs/2603.06569)|**[link](https://github.com/tencent-ailab/Penguin-VL)**|null|
 |**2026-03-06**|**The Prevalence of Turbulence-Regulated Multiphase Galactic Winds in Star-Forming Galaxies**|Zhihui Li et.al.|[2603.06568](http://arxiv.org/abs/2603.06568)|null|null|
 |**2026-03-06**|**Boosting deep Reinforcement Learning using pretraining with Logical Options**|Zihan Ye et.al.|[2603.06565](http://arxiv.org/abs/2603.06565)|null|null|
@@ -135592,7 +135592,7 @@ layout: default
 |**2026-03-06**|**Reinforcing the World's Edge: A Continual Learning Problem in the Multi-Agent-World Boundary**|Dane Malenfant et.al.|[2603.06813](http://arxiv.org/abs/2603.06813)|null|null|
 |**2026-03-06**|**Multi-Agent Reinforcement Learning with Submodular Reward**|Wenjing Chen et.al.|[2603.06810](http://arxiv.org/abs/2603.06810)|null|null|
 |**2026-03-06**|**Breaking the Martingale Curse: Multi-Agent Debate via Asymmetric Cognitive Potential Energy**|Yuhan Liu et.al.|[2603.06801](http://arxiv.org/abs/2603.06801)|null|null|
-|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|null|null|
+|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|**[link](https://github.com/aperezr20/sureon)**|null|
 |**2026-03-06**|**Beyond Rows to Reasoning: Agentic Retrieval for Multimodal Spreadsheet Understanding and Editing**|Anmol Gulati et.al.|[2603.06503](http://arxiv.org/abs/2603.06503)|null|null|
 |**2026-03-06**|**Learning Together: A Format for Reflective Turn-Based Sharing in Physics**|James Day et.al.|[2603.06490](http://arxiv.org/abs/2603.06490)|null|null|
 |**2026-03-06**|**Before You Hand Over the Wheel: Evaluating LLMs for Security Incident Analysis**|Sourov Jajodia et.al.|[2603.06422](http://arxiv.org/abs/2603.06422)|null|null|
@@ -156031,7 +156031,7 @@ layout: default
 |**2026-03-06**|**Omni-Diffusion: Unified Multimodal Understanding and Generation with Masked Discrete Diffusion**|Lijiang Li et.al.|[2603.06577](http://arxiv.org/abs/2603.06577)|null|null|
 |**2026-03-06**|**BEVLM: Distilling Semantic Knowledge from LLMs into Bird's-Eye View Representations**|Thomas Monninger et.al.|[2603.06576](http://arxiv.org/abs/2603.06576)|null|null|
 |**2026-03-06**|**Fly360: Omnidirectional Obstacle Avoidance within Drone View**|Xiangkai Zhang et.al.|[2603.06573](http://arxiv.org/abs/2603.06573)|**[link](https://github.com/Insta360-Research-Team/Fly360)**|null|
-|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|null|null|
+|**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|**[link](https://github.com/aperezr20/sureon)**|null|
 |**2026-03-06**|**Penguin-VL: Exploring the Efficiency Limits of VLM with LLM-based Vision Encoders**|Boqiang Zhang et.al.|[2603.06569](http://arxiv.org/abs/2603.06569)|**[link](https://github.com/tencent-ailab/Penguin-VL)**|null|
 |**2026-03-06**|**Causal Interpretation of Neural Network Computations with Contribution Decomposition**|Joshua Brendan Melander et.al.|[2603.06557](http://arxiv.org/abs/2603.06557)|null|null|
 |**2026-03-06**|**Uncertainty-Aware Adaptive Dynamics For Underwater Vehicle-Manipulator Robots**|Edward Morgan et.al.|[2603.06548](http://arxiv.org/abs/2603.06548)|null|null|
