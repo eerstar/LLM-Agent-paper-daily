@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 928,
-    "elapsed_seconds": 95.947,
-    "finished_at": 1798636310.1110773,
+    "deferred": 923,
+    "elapsed_seconds": 94.29,
+    "finished_at": 1798723833.973089,
     "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
-    "updated_rows": 7
+    "updated_rows": 2
   },
-  "next_request_at": 1798636312.1934125,
+  "next_request_at": 1798723836.0589983,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -16744,6 +16744,246 @@
       "last_attempt": 1798636309.894765,
       "result": null,
       "retry_after": 1801228310.0934098,
+      "status": "not_found"
+    },
+    "2603.07007": {
+      "last_attempt": 1798723742.5312326,
+      "result": null,
+      "retry_after": 1801315742.793842,
+      "status": "not_found"
+    },
+    "2603.07009": {
+      "last_attempt": 1798723744.8939788,
+      "result": null,
+      "retry_after": 1801315745.1598396,
+      "status": "not_found"
+    },
+    "2603.07016": {
+      "last_attempt": 1798723747.2599685,
+      "result": null,
+      "retry_after": 1801315747.4588294,
+      "status": "not_found"
+    },
+    "2603.07024": {
+      "last_attempt": 1798723749.5589342,
+      "result": null,
+      "retry_after": 1801315749.882023,
+      "status": "not_found"
+    },
+    "2603.07030": {
+      "last_attempt": 1798723751.9821393,
+      "result": null,
+      "retry_after": 1801315752.2982297,
+      "status": "not_found"
+    },
+    "2603.07032": {
+      "last_attempt": 1798723754.3983617,
+      "result": null,
+      "retry_after": 1801315754.6922023,
+      "status": "not_found"
+    },
+    "2603.07036": {
+      "last_attempt": 1798723756.7923107,
+      "result": null,
+      "retry_after": 1801315757.0627718,
+      "status": "not_found"
+    },
+    "2603.07038": {
+      "last_attempt": 1798723759.1628907,
+      "result": null,
+      "retry_after": 1801315759.3618488,
+      "status": "not_found"
+    },
+    "2603.07050": {
+      "last_attempt": 1798723761.4619837,
+      "result": null,
+      "retry_after": 1801315761.6945436,
+      "status": "not_found"
+    },
+    "2603.07061": {
+      "last_attempt": 1798723763.794661,
+      "result": null,
+      "retry_after": 1801315763.9903018,
+      "status": "not_found"
+    },
+    "2603.07065": {
+      "last_attempt": 1798723766.0904248,
+      "result": null,
+      "retry_after": 1801315766.2724137,
+      "status": "not_found"
+    },
+    "2603.07078": {
+      "last_attempt": 1798723768.3725228,
+      "result": null,
+      "retry_after": 1798724668.6546493,
+      "status": "transient_error"
+    },
+    "2603.07083": {
+      "last_attempt": 1798723770.7547672,
+      "result": "https://github.com/tesla-agi/DreamerCDP",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.07091": {
+      "last_attempt": 1798723773.1088364,
+      "result": null,
+      "retry_after": 1801315773.3262355,
+      "status": "not_found"
+    },
+    "2603.07094": {
+      "last_attempt": 1798723775.426352,
+      "result": null,
+      "retry_after": 1801315775.6549408,
+      "status": "not_found"
+    },
+    "2603.07096": {
+      "last_attempt": 1798723777.755054,
+      "result": null,
+      "retry_after": 1801315778.0216267,
+      "status": "not_found"
+    },
+    "2603.07102": {
+      "last_attempt": 1798723780.1217368,
+      "result": null,
+      "retry_after": 1801315780.3256729,
+      "status": "not_found"
+    },
+    "2603.07106": {
+      "last_attempt": 1798723782.425794,
+      "result": null,
+      "retry_after": 1801315782.5921986,
+      "status": "not_found"
+    },
+    "2603.07111": {
+      "last_attempt": 1798723784.6922889,
+      "result": null,
+      "retry_after": 1801315784.915586,
+      "status": "not_found"
+    },
+    "2603.07116": {
+      "last_attempt": 1798723787.015694,
+      "result": null,
+      "retry_after": 1801315787.2695837,
+      "status": "not_found"
+    },
+    "2603.07127": {
+      "last_attempt": 1798723789.3696954,
+      "result": null,
+      "retry_after": 1801315789.5441957,
+      "status": "not_found"
+    },
+    "2603.07130": {
+      "last_attempt": 1798723791.6443098,
+      "result": null,
+      "retry_after": 1798724692.004502,
+      "status": "transient_error"
+    },
+    "2603.07131": {
+      "last_attempt": 1798723794.10459,
+      "result": null,
+      "retry_after": 1801315794.3391914,
+      "status": "not_found"
+    },
+    "2603.07134": {
+      "last_attempt": 1798723796.43932,
+      "result": null,
+      "retry_after": 1801315796.6461174,
+      "status": "not_found"
+    },
+    "2603.07135": {
+      "last_attempt": 1798723798.7462084,
+      "result": null,
+      "retry_after": 1801315799.005152,
+      "status": "not_found"
+    },
+    "2603.07136": {
+      "last_attempt": 1798723801.1052873,
+      "result": null,
+      "retry_after": 1801315801.3027563,
+      "status": "not_found"
+    },
+    "2603.07140": {
+      "last_attempt": 1798723803.402869,
+      "result": null,
+      "retry_after": 1801315803.6264875,
+      "status": "not_found"
+    },
+    "2603.07141": {
+      "last_attempt": 1798723805.7265995,
+      "result": null,
+      "retry_after": 1801315805.944561,
+      "status": "not_found"
+    },
+    "2603.07143": {
+      "last_attempt": 1798723808.0446784,
+      "result": null,
+      "retry_after": 1801315808.2585459,
+      "status": "not_found"
+    },
+    "2603.07144": {
+      "last_attempt": 1798723810.3586814,
+      "result": null,
+      "retry_after": 1801315810.58435,
+      "status": "not_found"
+    },
+    "2603.07145": {
+      "last_attempt": 1798723812.6844788,
+      "result": "https://github.com/ZichengDuan/LiveWorld",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.07146": {
+      "last_attempt": 1798723815.1434746,
+      "result": null,
+      "retry_after": 1801315815.3459818,
+      "status": "not_found"
+    },
+    "2603.07148": {
+      "last_attempt": 1798723817.4461076,
+      "result": null,
+      "retry_after": 1798724717.7325816,
+      "status": "transient_error"
+    },
+    "2603.07149": {
+      "last_attempt": 1798723819.832696,
+      "result": null,
+      "retry_after": 1801315820.0665307,
+      "status": "not_found"
+    },
+    "2603.07150": {
+      "last_attempt": 1798723822.1666474,
+      "result": null,
+      "retry_after": 1801315822.3262632,
+      "status": "not_found"
+    },
+    "2603.07151": {
+      "last_attempt": 1798723824.4263532,
+      "result": null,
+      "retry_after": 1798724724.7488945,
+      "status": "transient_error"
+    },
+    "2603.07155": {
+      "last_attempt": 1798723826.8490164,
+      "result": null,
+      "retry_after": 1801315827.0567815,
+      "status": "not_found"
+    },
+    "2603.07156": {
+      "last_attempt": 1798723829.1568966,
+      "result": null,
+      "retry_after": 1801315829.324116,
+      "status": "not_found"
+    },
+    "2603.07163": {
+      "last_attempt": 1798723831.424232,
+      "result": null,
+      "retry_after": 1801315831.6493123,
+      "status": "not_found"
+    },
+    "2603.07165": {
+      "last_attempt": 1798723833.7494187,
+      "result": null,
+      "retry_after": 1801315833.9589963,
       "status": "not_found"
     }
   },

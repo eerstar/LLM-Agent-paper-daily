@@ -99949,7 +99949,7 @@
 |**2026-03-07**|**Enhancing Consistency of Werewolf AI through Dialogue Summarization and Persona Information**|Yoshiki Tanaka et.al.|[2603.07111](http://arxiv.org/abs/2603.07111)|null|null|
 |**2026-03-07**|**AutoUE: Automated Generation of 3D Games in Unreal Engine via Multi-Agent Systems**|Lei Yin et.al.|[2603.07106](http://arxiv.org/abs/2603.07106)|null|null|
 |**2026-03-07**|**Exploring the Reasoning Depth of Small Language Models in Software Architecture: A Multidimensional Evaluation Framework Towards Software Engineering 2.0**|Ha Vo et.al.|[2603.07091](http://arxiv.org/abs/2603.07091)|null|null|
-|**2026-03-07**|**Dreamer-CDP: Improving Reconstruction-free World Models Via Continuous Deterministic Representation Prediction**|Michael Hauri et.al.|[2603.07083](http://arxiv.org/abs/2603.07083)|null|null|
+|**2026-03-07**|**Dreamer-CDP: Improving Reconstruction-free World Models Via Continuous Deterministic Representation Prediction**|Michael Hauri et.al.|[2603.07083](http://arxiv.org/abs/2603.07083)|**[link](https://github.com/tesla-agi/DreamerCDP)**|null|
 |**2026-03-07**|**SSP: Safety-guaranteed Surgical Policy via Joint Optimization of Behavioral and Spatial Constraints**|Jianshu Hu et.al.|[2603.07032](http://arxiv.org/abs/2603.07032)|null|null|
 |**2026-03-07**|**Enhancing Web Agents with a Hierarchical Memory Tree**|Yunteng Tan et.al.|[2603.07024](http://arxiv.org/abs/2603.07024)|null|null|
 |**2026-03-07**|**NePPO: Near-Potential Policy Optimization for General-Sum Multi-Agent Reinforcement Learning**|Addison Kalanther et.al.|[2603.06977](http://arxiv.org/abs/2603.06977)|null|null|
@@ -175655,7 +175655,7 @@
 |**2026-03-07**|**Optimize discrete loss with finite-difference physics constraint and time-stepping for solving incompressible flow**|Yali Luo et.al.|[2603.07151](http://arxiv.org/abs/2603.07151)|null|null|
 |**2026-03-07**|**Quantum (quadratic) gravity: replacing the massive tensor ghost with an inverted harmonic oscillator-like instability**|K. Sravan Kumar et.al.|[2603.07150](http://arxiv.org/abs/2603.07150)|null|null|
 |**2026-03-07**|**Fine-Grained Table Retrieval Through the Lens of Complex Queries**|Wojciech Kosiuk et.al.|[2603.07146](http://arxiv.org/abs/2603.07146)|null|null|
-|**2026-03-07**|**LiveWorld: Simulating Out-of-Sight Dynamics in Generative Video World Models**|Zicheng Duan et.al.|[2603.07145](http://arxiv.org/abs/2603.07145)|null|null|
+|**2026-03-07**|**LiveWorld: Simulating Out-of-Sight Dynamics in Generative Video World Models**|Zicheng Duan et.al.|[2603.07145](http://arxiv.org/abs/2603.07145)|**[link](https://github.com/ZichengDuan/LiveWorld)**|null|
 |**2026-03-07**|**CanoVerse: 3D Object Scalable Canonicalization and Dataset for Generation and Pose**|Li Jin et.al.|[2603.07144](http://arxiv.org/abs/2603.07144)|null|null|
 |**2026-03-06**|**An ode to instantons**|Oliver Janssen et.al.|[2603.06575](http://arxiv.org/abs/2603.06575)|null|null|
 |**2026-03-06**|**SCOPE: Scene-Contextualized Incremental Few-Shot 3D Segmentation**|Vishal Thengane et.al.|[2603.06572](http://arxiv.org/abs/2603.06572)|null|null|
