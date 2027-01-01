@@ -3,8 +3,8 @@
     "failed_topics": [
       "LLM (General)"
     ],
-    "finished_at": "2027-01-01T08:15:47.125241+00:00",
-    "new_papers": 874,
+    "finished_at": "2027-01-01T20:51:46.262655+00:00",
+    "new_papers": 0,
     "status": "partial",
     "succeeded_topics": [
       "LLM Reasoning & Planning",
