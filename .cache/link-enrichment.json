@@ -2,15 +2,15 @@
   "last_run": {
     "attempted": 40,
     "cached": 0,
-    "deferred": 923,
-    "elapsed_seconds": 94.29,
-    "finished_at": 1798723833.973089,
+    "deferred": 919,
+    "elapsed_seconds": 94.103,
+    "finished_at": 1798811953.0511053,
     "found": 2,
     "invalid_rows": 0,
     "status": "max_papers",
     "updated_rows": 2
   },
-  "next_request_at": 1798723836.0589983,
+  "next_request_at": 1798811955.1334357,
   "papers": {
     "2602.01257": {
       "last_attempt": 1792500427.413485,
@@ -16984,6 +16984,246 @@
       "last_attempt": 1798723833.7494187,
       "result": null,
       "retry_after": 1801315833.9589963,
+      "status": "not_found"
+    },
+    "2603.07166": {
+      "last_attempt": 1798811862.437377,
+      "result": null,
+      "retry_after": 1801403862.662393,
+      "status": "not_found"
+    },
+    "2603.07169": {
+      "last_attempt": 1798811864.7625198,
+      "result": null,
+      "retry_after": 1801403864.9852853,
+      "status": "not_found"
+    },
+    "2603.07179": {
+      "last_attempt": 1798811867.0854044,
+      "result": null,
+      "retry_after": 1801403867.2731366,
+      "status": "not_found"
+    },
+    "2603.07181": {
+      "last_attempt": 1798811869.3732631,
+      "result": null,
+      "retry_after": 1798812769.5965195,
+      "status": "transient_error"
+    },
+    "2603.07184": {
+      "last_attempt": 1798811871.6966295,
+      "result": null,
+      "retry_after": 1801403871.837006,
+      "status": "not_found"
+    },
+    "2603.07188": {
+      "last_attempt": 1798811873.9371388,
+      "result": null,
+      "retry_after": 1801403874.1159568,
+      "status": "not_found"
+    },
+    "2603.07190": {
+      "last_attempt": 1798811876.2160761,
+      "result": null,
+      "retry_after": 1801403876.4309332,
+      "status": "not_found"
+    },
+    "2603.07191": {
+      "last_attempt": 1798811878.5310805,
+      "result": null,
+      "retry_after": 1801403878.8978734,
+      "status": "not_found"
+    },
+    "2603.07199": {
+      "last_attempt": 1798811880.9979992,
+      "result": null,
+      "retry_after": 1801403881.1478217,
+      "status": "not_found"
+    },
+    "2603.07202": {
+      "last_attempt": 1798811883.2479405,
+      "result": null,
+      "retry_after": 1801403883.457396,
+      "status": "not_found"
+    },
+    "2603.07204": {
+      "last_attempt": 1798811885.5575182,
+      "result": null,
+      "retry_after": 1801403885.7278655,
+      "status": "not_found"
+    },
+    "2603.07212": {
+      "last_attempt": 1798811887.827984,
+      "result": null,
+      "retry_after": 1801403887.9981136,
+      "status": "not_found"
+    },
+    "2603.07215": {
+      "last_attempt": 1798811890.0982327,
+      "result": null,
+      "retry_after": 1801403890.2862976,
+      "status": "not_found"
+    },
+    "2603.07217": {
+      "last_attempt": 1798811892.3864245,
+      "result": null,
+      "retry_after": 1801403892.5759885,
+      "status": "not_found"
+    },
+    "2603.07228": {
+      "last_attempt": 1798811894.6761184,
+      "result": "https://github.com/KAVYANSHTYAGI/LightMedSeg",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.07229": {
+      "last_attempt": 1798811897.0154767,
+      "result": null,
+      "retry_after": 1801403897.2069066,
+      "status": "not_found"
+    },
+    "2603.07233": {
+      "last_attempt": 1798811899.3070278,
+      "result": null,
+      "retry_after": 1801403899.5504587,
+      "status": "not_found"
+    },
+    "2603.07235": {
+      "last_attempt": 1798811901.6505802,
+      "result": null,
+      "retry_after": 1798812801.8567054,
+      "status": "transient_error"
+    },
+    "2603.07237": {
+      "last_attempt": 1798811903.9568288,
+      "result": null,
+      "retry_after": 1801403904.1313128,
+      "status": "not_found"
+    },
+    "2603.07241": {
+      "last_attempt": 1798811906.2314303,
+      "result": null,
+      "retry_after": 1801403906.4376936,
+      "status": "not_found"
+    },
+    "2603.07245": {
+      "last_attempt": 1798811908.5378165,
+      "result": null,
+      "retry_after": 1801403908.7145572,
+      "status": "not_found"
+    },
+    "2603.07252": {
+      "last_attempt": 1798811910.8146777,
+      "result": null,
+      "retry_after": 1801403911.0058885,
+      "status": "not_found"
+    },
+    "2603.07253": {
+      "last_attempt": 1798811913.10599,
+      "result": null,
+      "retry_after": 1801403913.2899845,
+      "status": "not_found"
+    },
+    "2603.07261": {
+      "last_attempt": 1798811915.390096,
+      "result": null,
+      "retry_after": 1798812815.6327028,
+      "status": "transient_error"
+    },
+    "2603.07263": {
+      "last_attempt": 1798811917.7328439,
+      "result": null,
+      "retry_after": 1801403917.9919987,
+      "status": "not_found"
+    },
+    "2603.07264": {
+      "last_attempt": 1798811920.092126,
+      "result": null,
+      "retry_after": 1801403920.3361945,
+      "status": "not_found"
+    },
+    "2603.07266": {
+      "last_attempt": 1798811922.436314,
+      "result": null,
+      "retry_after": 1801403922.5814328,
+      "status": "not_found"
+    },
+    "2603.07267": {
+      "last_attempt": 1798811924.681555,
+      "result": "https://github.com/redswimmer/trace-inversion",
+      "retry_after": 0,
+      "status": "found"
+    },
+    "2603.07268": {
+      "last_attempt": 1798811927.1134343,
+      "result": null,
+      "retry_after": 1801403927.3045094,
+      "status": "not_found"
+    },
+    "2603.07270": {
+      "last_attempt": 1798811929.4046285,
+      "result": null,
+      "retry_after": 1801403929.6337333,
+      "status": "not_found"
+    },
+    "2603.07271": {
+      "last_attempt": 1798811931.7338526,
+      "result": null,
+      "retry_after": 1801403931.9019585,
+      "status": "not_found"
+    },
+    "2603.07272": {
+      "last_attempt": 1798811934.0020754,
+      "result": null,
+      "retry_after": 1801403934.1859868,
+      "status": "not_found"
+    },
+    "2603.07278": {
+      "last_attempt": 1798811936.2861104,
+      "result": null,
+      "retry_after": 1798812836.5738864,
+      "status": "transient_error"
+    },
+    "2603.07279": {
+      "last_attempt": 1798811938.6740072,
+      "result": null,
+      "retry_after": 1801403938.8554382,
+      "status": "not_found"
+    },
+    "2603.07280": {
+      "last_attempt": 1798811940.955558,
+      "result": null,
+      "retry_after": 1798812841.4102397,
+      "status": "transient_error"
+    },
+    "2603.07281": {
+      "last_attempt": 1798811943.5103571,
+      "result": null,
+      "retry_after": 1801403943.6804562,
+      "status": "not_found"
+    },
+    "2603.07286": {
+      "last_attempt": 1798811945.780578,
+      "result": null,
+      "retry_after": 1801403946.0245585,
+      "status": "not_found"
+    },
+    "2603.07287": {
+      "last_attempt": 1798811948.1246755,
+      "result": null,
+      "retry_after": 1801403948.4004152,
+      "status": "not_found"
+    },
+    "2603.07291": {
+      "last_attempt": 1798811950.500532,
+      "result": null,
+      "retry_after": 1801403950.7867734,
+      "status": "not_found"
+    },
+    "2603.07293": {
+      "last_attempt": 1798811952.8868914,
+      "result": null,
+      "retry_after": 1801403953.0334334,
       "status": "not_found"
     }
   },

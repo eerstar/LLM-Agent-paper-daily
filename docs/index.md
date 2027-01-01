@@ -132248,7 +132248,7 @@ layout: default
 |**2026-03-07**|**Complexity Lower Bounds of Small Matrix Multiplication over Finite Fields via Backtracking and Substitution**|Chengu Wang et.al.|[2603.07280](http://arxiv.org/abs/2603.07280)|null|null|
 |**2026-03-07**|**LLM-FK: Multi-Agent LLM Reasoning for Foreign Key Detection in Large-Scale Complex Databases**|Zijian Tang et.al.|[2603.07278](http://arxiv.org/abs/2603.07278)|null|null|
 |**2026-03-07**|**VisualDeltas: Learning Preferences from Visual Quality Perturbations**|Hailiang Huang et.al.|[2603.07272](http://arxiv.org/abs/2603.07272)|null|null|
-|**2026-03-07**|**How to Steal Reasoning Without Reasoning Traces**|Tingwei Zhang et.al.|[2603.07267](http://arxiv.org/abs/2603.07267)|null|null|
+|**2026-03-07**|**How to Steal Reasoning Without Reasoning Traces**|Tingwei Zhang et.al.|[2603.07267](http://arxiv.org/abs/2603.07267)|**[link](https://github.com/redswimmer/trace-inversion)**|null|
 |**2026-03-07**|**Towards Network-Aware Operation of Integrated Energy Systems: A Comprehensive Review**|Alessandra Parisio et.al.|[2603.07266](http://arxiv.org/abs/2603.07266)|null|null|
 |**2026-03-06**|**BEVLM: Distilling Semantic Knowledge from LLMs into Bird's-Eye View Representations**|Thomas Monninger et.al.|[2603.06576](http://arxiv.org/abs/2603.06576)|null|null|
 |**2026-03-06**|**SUREON: A Benchmark and Vision-Language-Model for Surgical Reasoning**|Alejandra Perez et.al.|[2603.06570](http://arxiv.org/abs/2603.06570)|**[link](https://github.com/aperezr20/sureon)**|null|
@@ -178729,7 +178729,7 @@ layout: default
 |**2026-03-07**|**HY-WU (Part I): An Extensible Functional Neural Memory Framework and An Instantiation in Text-Guided Image Editing**|Tencent HY Team et.al.|[2603.07236](http://arxiv.org/abs/2603.07236)|**[link](https://github.com/Tencent-Hunyuan/HY-WU)**|null|
 |**2026-03-07**|**Novel Table Search [Technical Report]**|Besat Kassaie et.al.|[2603.07235](http://arxiv.org/abs/2603.07235)|null|null|
 |**2026-03-07**|**Retrieval-Augmented Generation for Predicting Cellular Responses to Gene Perturbation**|Andrea Giuseppe Di Francesco et.al.|[2603.07233](http://arxiv.org/abs/2603.07233)|null|null|
-|**2026-03-07**|**LightMedSeg: Lightweight 3D Medical Image Segmentation with Learned Spatial Anchors**|Kavyansh Tyagi et.al.|[2603.07228](http://arxiv.org/abs/2603.07228)|null|null|
+|**2026-03-07**|**LightMedSeg: Lightweight 3D Medical Image Segmentation with Learned Spatial Anchors**|Kavyansh Tyagi et.al.|[2603.07228](http://arxiv.org/abs/2603.07228)|**[link](https://github.com/KAVYANSHTYAGI/LightMedSeg)**|null|
 |**2026-03-07**|**A Miniature Brain Transformer: Thalamic Gating, Hippocampal Lateralization, Amygdaloid Salience, and Prefrontal Working Memory in Attention-Coupled Latent Memory**|Hong Jeong et.al.|[2603.07217](http://arxiv.org/abs/2603.07217)|null|null|
 |**2026-03-07**|**Boundary-Driven Exceptional Points in Photonic Waveguide Lattices**|Stefano Longhi et.al.|[2603.07212](http://arxiv.org/abs/2603.07212)|null|null|
 |**2026-03-07**|**Detecting Cryptographically Relevant Software Packages with Collaborative LLMs**|Eduard Hirsch et.al.|[2603.07204](http://arxiv.org/abs/2603.07204)|null|null|
